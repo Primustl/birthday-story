@@ -1,0 +1,669 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0E2038">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Happy Birthday, sayank!">
+  <meta property="og:description" content="Sebuah kejutan kecil dan potongan cerita ulang tahun spesial untukmu.">
+  <title>Happy Birthday, sayank!</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- BACKGROUND MUSIC -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/audio/musik.mp3" type="audio/mpeg">
+    <source src="assets/audio/videoplayback.weba" type="audio/webm">
+  </audio>
+
+  <div class="app">
+
+    <!-- TOP BAR -->
+    <div class="topbar">
+      <button
+        type="button"
+        class="music"
+        id="musicBtn"
+        aria-label="Putar atau jeda musik">
+        ♪
+      </button>
+    </div>
+
+    <!-- PROGRESS -->
+    <div class="progress">
+      <i id="progress"></i>
+    </div>
+
+    <main>
+
+      <!-- ROOM 0: BIRTHDAY GREETING -->
+      <!-- ROOM 0: BIRTHDAY GREETING -->
+        <section class="room room-cover active" data-room="0">
+          <div class="card">
+           <div class="content" style="text-align: center;">
+            <p class="eyebrow">A Little Surprise For You</p>
+
+            <div class="profile">
+              <img
+                id="profileImg"
+                src="assets/images/Profile-02.jpg"
+                alt="Foto Aku & Kamu"
+                title="Klik untuk lihat foto penuh">
+            </div>
+
+            <h1 class="hero-title">
+              Happy Birthday,<em>Sayank.</em>
+            </h1>
+
+            <div class="divider"></div>
+
+            <p class="subtitle">
+              Hari ini bukan hanya tentang bertambahnya usia,
+              tetapi tentang merayakan seseorang yang begitu berarti.
+            </p>
+
+            <div class="countdown" id="countdown">
+              <div class="time"><b>00</b><span>Hari</span></div>
+              <div class="time"><b>00</b><span>Jam</span></div>
+              <div class="time"><b>00</b><span>Menit</span></div>
+              <div class="time"><b>00</b><span>Detik</span></div>
+            </div>
+
+            <div class="actions">
+              <button type="button" class="btn btn-primary" data-next>
+                Mulai Ceritanya
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+      
+
+
+<!-- ROOM 1: MAKE A WISH -->
+<section class="room" data-room="1">
+  <div class="card">
+
+    <!-- TAMPILAN MAKE A WISH -->
+    <div class="content" id="wishMainView">
+
+      <p class="section-kicker">Make a Wish</p>
+
+      <h2 class="section-title">
+        Satu harapan untuk hari ini.
+      </h2>
+
+      <p class="section-copy">
+        Sayang sebelum lanjut, Aku mau kamu pikirkan satu doa yang paling kamu inginkan.
+        kalo sudah sekarang kamu tutup matannya dan Berdoa.
+        Setelah itu tekan cahaya lilin kecil di bawah ini ya.🌹😘❤️❤️
+      </p>
+
+      <div class="wish" id="wishCircle">
+        <button
+          type="button"
+          class="wish-trigger"
+          id="wishBtn"
+          aria-label="Nyalakan lilin">
+
+          <div class="flame">🕯️</div>
+          <small>klik lilinnya ya sayang❤️</small>
+        </button>
+
+        <video
+          class="wish-circle-video"
+          id="wishVideo"
+          src="assets/videos/wish-pantai.mp4"
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          title="Tekan untuk tampil penuh">
+        </video>
+      </div>
+
+      <p class="wish-hint" id="wishHint"></p>
+
+      <div class="actions">
+        <button
+          type="button"
+          class="btn btn-primary"
+          id="wishDone">
+          Buat Pesan/Harapanmu
+        </button>
+      </div>
+
+    </div>
+    <!-- AKHIR MAKE A WISH -->
+
+
+    <!-- SUB-ROOM KOLEKSI PESAN -->
+    <div class="content wish-message-view" id="wishMessageView" hidden>
+
+      <div class="wish-message-heading">
+        <p class="section-kicker">Our Little Memories</p>
+
+        <h2 class="section-title">
+          Pesan dan Harapan untukmu.
+        </h2>
+
+        <p class="section-copy">
+          Setiap pesan menyimpan doa, harapan, dan cinta.
+          Simpan satu pesan kecil untuk menjadi kenangan kita. ❤️
+        </p>
+      </div>
+
+      <div class="wish-message-toolbar">
+        <button
+          type="button"
+          class="btn btn-primary"
+          id="wishMessageAdd">
+          + Tambah Pesan
+        </button>
+      </div>
+
+      <!-- DAFTAR KARTU PESAN -->
+      <div
+        class="wish-message-grid"
+        id="wishMessageGrid">
+      </div>
+
+      <div class="actions wish-message-footer">
+        <button
+          type="button"
+          class="btn btn-secondary"
+          id="wishMessageBack">
+          Kembali
+        </button>
+      </div>
+
+    </div>
+    <!-- AKHIR KOLEKSI PESAN -->
+
+
+    <!-- EDITOR PESAN FULLSCREEN -->
+    <div
+      class="wish-message-editor"
+      id="wishMessageEditor"
+      hidden>
+
+      <!-- BAR ATAS EDITOR -->
+      <div class="wish-message-editor-header">
+
+        <button
+          type="button"
+          class="wish-editor-back"
+          id="wishEditorBack">
+          ← Kembali
+        </button>
+
+        <p class="wish-editor-heading">
+          A Little Letter For You
+        </p>
+
+        <div class="wish-editor-actions">
+
+          <button
+            type="button"
+            class="wish-editor-save"
+            id="wishMessageSave">
+            Simpan
+          </button>
+
+          <button
+            type="button"
+            class="wish-editor-delete"
+            id="wishMessageDelete"
+            hidden
+            aria-label="Hapus pesan">
+            🗑
+          </button>
+
+        </div>
+
+      </div>
+      <!-- AKHIR BAR ATAS -->
+
+
+      <!-- KERTAS SURAT -->
+      <div class="wish-message-paper">
+
+        <input
+          type="text"
+          class="wish-message-title"
+          id="wishMessageTitle"
+          placeholder="Judul pesan..."
+          maxlength="60"
+          autocomplete="off">
+
+        <input
+          type="text"
+          class="wish-message-sender"
+          id="wishMessageSender"
+          placeholder="Dari: namamu"
+          maxlength="40"
+          autocomplete="off">
+
+        <textarea
+          class="wish-message-input"
+          id="wishMessageInput"
+          placeholder="Tuliskan pesan dan harapanmu di sini..."
+          maxlength="1200"></textarea>
+
+        <p
+          class="wish-message-counter"
+          id="wishMessageCounter">
+          0 / 1200
+        </p>
+
+      </div>
+      <!-- AKHIR KERTAS SURAT -->
+
+    </div>
+    <!-- AKHIR EDITOR PESAN -->
+
+  </div>
+</section>
+<!-- AKHIR ROOM 1 -->
+
+    
+<!-- ROOM 2: SELFIE STUDIO -->
+<section class="room" data-room="2">
+  <div class="card">
+    <div class="content">
+
+      
+      <p class="section-kicker">Selfie Studio</p>
+
+      <h2 class="section-title">
+        Simpan senyum hari ini.
+      </h2>
+      <div class="selfie-divider"></div>
+      <p class="section-copy">
+        Ambil potretmu. Hasilnya akan muncul di bawah, bisa dilihat penuh,
+        dihapus jika kurang cocok, atau disimpan ke galeri lalu
+        dikosongkan dari sesi potret.
+      </p>
+
+      <div class="camera">
+
+        <video id="video" autoplay playsinline muted></video>
+
+        <button
+          type="button"
+          class="camera-flip"
+          id="cameraFlip"
+          aria-label="Tukar kamera"
+          title="Tukar kamera">
+
+          <svg
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true">
+
+            <path d="M14.5 4h-5L7.8 6.2H4.5A2.5 2.5 0 0 0 2 8.7v9.8A2.5 2.5 0 0 0 4.5 21h15a2.5 2.5 0 0 0 2.5-2.5V8.7a2.5 2.5 0 0 0-2.5-2.5h-3.3L14.5 4Z"/>
+
+            <circle cx="12" cy="13.5" r="3.2"/>
+
+          </svg>
+        </button>
+
+        <div class="camera-ui">
+          <button
+            type="button"
+            class="shutter"
+            id="capture"
+            aria-label="Ambil foto">
+          </button>
+        </div>
+
+      </div>
+
+      <canvas id="canvas" hidden></canvas>
+
+      <div class="selfie-preview" id="preview">
+
+        <div class="selfie-preview-label">
+          <span>Hasil Potret</span>
+          <span>Ketuk foto untuk lihat penuh</span>
+        </div>
+
+        <img id="previewImg" alt="Hasil potret">
+
+        <div class="actions" style="margin-top:14px">
+
+          <button type="button" class="btn btn-primary" id="saveSelfie">
+            Simpan ke Galeri
+          </button>
+
+          <button type="button" class="btn btn-secondary" id="viewFullPortrait">
+            Lihat Penuh
+          </button>
+
+          <button type="button" class="btn btn-danger" id="retake">
+            Hapus Potret
+          </button>
+
+        </div>
+
+      </div>
+
+      <div class="actions" style="margin-top:14px">
+        <button type="button" class="btn btn-secondary" id="cameraToggle">
+          Aktifkan Kamera
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+  
+
+      <!-- ROOM 3: SAVED PORTRAIT STORY -->
+      <section class="room" data-room="3">
+        <div class="card">
+          <div class="content">
+
+            <p class="section-kicker">Saved Portrait Story</p>
+
+            <h2 class="section-title">
+              Potongan cerita potretmu.
+            </h2>
+
+            <p class="section-copy">
+              Setiap potret tersusun sebagai potongan cerita yang bisa
+              kamu unduh atau hapus satu per satu.
+            </p>
+
+            <div class="memory-grid portrait-grid" id="gallery"></div>
+
+            <div class="actions" style="margin-top:22px">
+
+              <button type="button" class="btn btn-secondary" data-next>
+                Lanjut ke Cerita Kita →
+              </button>
+
+              <button type="button" class="btn btn-danger" id="clearSelfies">
+                Hapus Semua Foto
+              </button>
+
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ROOM 4: OUR MEMORIES -->
+      <section class="room" data-room="4">
+        <div class="card">
+          <div class="content">
+
+            <p class="section-kicker">Our Memories</p>
+
+            <h2 class="section-title">
+              Potongan cerita kita.
+            </h2>
+
+            <p class="section-copy">
+              Beberapa momen sederhana yang membuat perjalanan ini
+              terasa istimewa.
+            </p>
+
+            <div class="media-subhead">Foto Cerita</div>
+
+            <div class="memory-grid" id="memories"></div>
+
+            <div
+              class="story-separator"
+              role="separator"
+              aria-label="Pemisah foto dan video">
+            </div>
+
+            <div class="media-subhead">Video Cerita</div>
+
+            <div class="video-grid" id="videos"></div>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ROOM 5: LOVE LETTER -->
+      <section class="room" data-room="5">
+        <div class="card">
+          <div class="content">
+
+            <p class="section-kicker">Love Letter</p>
+
+            <h2 class="section-title">
+              Untuk kamu, yang selalu berarti.
+            </h2>
+
+            <div class="divider"></div>
+
+            <div class="letter">
+              <p id="letter"></p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+
+<!-- ROOM 6: LOVE QUEST -->
+<section class="room" data-room="6">
+  <div class="card">
+    <div class="content">
+
+      <!-- TAMPILAN DAFTAR LEVEL -->
+      <div id="loveQuestListView">
+
+        <p class="section-kicker">LOVE QUEST · 30 LEVEL</p>
+
+        <h2 class="section-title">
+          Kunci Kecil, Cerita Kita.
+        </h2>
+
+        <p class="section-copy">
+          Ada banyak hal yang ingin aku ceritakan.
+          Tapi kali ini, kamu harus membukanya satu per satu.
+        </p>
+
+        <div class="love-progress">
+          <div class="love-progress-info">
+            <span>Perjalanan Cerita Kita</span>
+            <span id="loveProgressText">0 / 30</span>
+          </div>
+
+          <div class="love-progress-track">
+            <div id="loveProgressBar"></div>
+          </div>
+        </div>
+
+        <div class="love-level-grid" id="loveLevelGrid"></div>
+
+        <p class="love-footer">
+          Tidak perlu terburu-buru. Setiap cerita punya waktunya sendiri. ♥
+        </p>
+
+      </div>
+
+
+      <!-- KONFIRMASI MEMBUKA LEVEL -->
+      <div class="love-confirm" id="loveConfirm" hidden>
+
+        <p class="section-kicker">LOVE QUEST</p>
+
+        <h2 class="section-title">
+          Buka cerita ini?
+        </h2>
+
+        <p class="section-copy" id="loveConfirmText">
+          Ada pesan kecil yang menunggumu.
+        </p>
+
+        <div class="love-confirm-actions">
+
+          <button type="button" id="loveCancelBtn">
+            Batal
+          </button>
+
+          <button type="button" id="loveOpenBtn">
+            Buka ♥
+          </button>
+
+        </div>
+
+      </div>
+
+
+      <!-- TAMPILAN KARTU BACAAN -->
+      <div id="loveQuestReadingView" hidden>
+
+        <div class="love-letter" id="loveLetter">
+
+          <div class="love-letter-top">
+            <span id="loveLetterLevel">LEVEL 01</span>
+            <span>♥</span>
+          </div>
+
+          <div class="love-letter-icon">💌</div>
+
+          <p class="love-letter-kicker">
+            SEBUAH PESAN UNTUKMU
+          </p>
+
+          <h3 id="loveLetterTitle">
+            Khusus untuk kamu...
+          </h3>
+
+          <p id="loveLetterText"></p>
+
+          <div class="love-letter-bottom">
+            <span>Dengan penuh sayang ♥</span>
+          </div>
+
+          <div class="love-letter-actions">
+
+            <button type="button" id="loveBackBtn">
+              ← Kembali ke Level
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+      <!-- ROOM 7: FINAL NOTE -->
+      <section class="room" data-room="7">
+        <div class="card">
+          <div class="content final-note">
+
+            <p class="section-kicker">One Last Thing</p>
+
+            <div class="heart">◇</div>
+
+            <h2 class="section-title">
+              Selamat ulang tahun, Sayank.
+            </h2>
+
+            <p class="section-copy">
+              Semoga setiap langkahmu dipenuhi damai, sukacita,
+              kesehatan, dan orang-orang yang tulus menyayangimu.
+              Terima kasih sudah menjadi bagian indah dari cerita ini.
+            </p>
+
+            <div class="actions">
+
+              <a
+                class="btn btn-primary"
+                id="waLink"
+                href="#"
+                target="_blank"
+                rel="noopener">
+                Kirim Balasan via WhatsApp
+              </a>
+
+              <button
+                type="button"
+                class="btn btn-secondary"
+                id="restart">
+                Ulangi dari Awal
+              </button>
+
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+
+    <!-- ROOM NAVIGATION -->
+    <div class="nav hidden" id="roomNav">
+
+      <button type="button" class="btn btn-secondary" id="prev">
+        ← Kembali
+      </button>
+
+      <button type="button" class="btn btn-primary" id="next">
+        Lanjut →
+      </button>
+
+    </div>
+
+  </div>
+
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+
+  <!-- MODAL -->
+  <div class="modal" id="modal">
+
+    <button type="button" class="close" id="closeModal">
+      ×
+    </button>
+
+    <img
+      id="modalImg"
+      alt="Tampilan penuh"
+      style="display:none">
+
+    <video
+      id="modalVideo"
+      controls
+      playsinline
+      style="display:none">
+    </video>
+
+  </div>
+
+
+  <!-- MAIN JAVASCRIPT -->
+  <script type="module" src="js/app.js"></script>
+
+</body>
+</html>

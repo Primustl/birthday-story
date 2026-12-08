@@ -1,0 +1,187 @@
+﻿<!-- ROOM 1: MAKE A WISH -->
+<section class="room" data-room="1">
+  <div class="card">
+
+    <!-- TAMPILAN MAKE A WISH -->
+    <div class="content" id="wishMainView">
+
+      <p class="section-kicker">Make a Wish</p>
+
+      <h2 class="section-title">
+        Satu harapan untuk hari ini.
+      </h2>
+
+      <p class="section-copy">
+        Sayang sebelum lanjut, Aku mau kamu pikirkan satu doa yang paling kamu inginkan.
+        kalo sudah sekarang kamu tutup matannya dan Berdoa.
+        Setelah itu tekan cahaya lilin kecil di bawah ini ya.ðŸŒ¹ðŸ˜˜â¤ï¸â¤ï¸
+      </p>
+
+      <div class="wish" id="wishCircle">
+        <button
+          type="button"
+          class="wish-trigger"
+          id="wishBtn"
+          aria-label="Nyalakan lilin">
+
+          <div class="flame">ðŸ•¯ï¸</div>
+          <small>klik lilinnya ya sayangâ¤ï¸</small>
+        </button>
+
+        <video
+          class="wish-circle-video"
+          id="wishVideo"
+          src="assets/videos/wish-pantai.mp4"
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          title="Tekan untuk tampil penuh">
+        </video>
+      </div>
+
+      <p class="wish-hint" id="wishHint"></p>
+
+      <div class="actions">
+        <button
+          type="button"
+          class="btn btn-primary"
+          id="wishDone">
+          Buat Pesan/Harapanmu
+        </button>
+      </div>
+
+    </div>
+    <!-- AKHIR MAKE A WISH -->
+
+
+    <!-- SUB-ROOM KOLEKSI PESAN -->
+    <div class="content wish-message-view" id="wishMessageView" hidden>
+
+      <div class="wish-message-heading">
+        <p class="section-kicker">Our Little Memories</p>
+
+        <h2 class="section-title">
+          Pesan dan Harapan untukmu.
+        </h2>
+
+        <p class="section-copy">
+          Setiap pesan menyimpan doa, harapan, dan cinta.
+          Simpan satu pesan kecil untuk menjadi kenangan kita. â¤ï¸
+        </p>
+      </div>
+
+      <div class="wish-message-toolbar">
+        <button
+          type="button"
+          class="btn btn-primary"
+          id="wishMessageAdd">
+          + Tambah Pesan
+        </button>
+      </div>
+
+      <!-- DAFTAR KARTU PESAN -->
+      <div
+        class="wish-message-grid"
+        id="wishMessageGrid">
+      </div>
+
+      <div class="actions wish-message-footer">
+        <button
+          type="button"
+          class="btn btn-secondary"
+          id="wishMessageBack">
+          Kembali
+        </button>
+      </div>
+
+    </div>
+    <!-- AKHIR KOLEKSI PESAN -->
+
+
+    <!-- EDITOR PESAN FULLSCREEN -->
+    <div
+      class="wish-message-editor"
+      id="wishMessageEditor"
+      hidden>
+
+      <!-- BAR ATAS EDITOR -->
+      <div class="wish-message-editor-header">
+
+        <button
+          type="button"
+          class="wish-editor-back"
+          id="wishEditorBack">
+          â† Kembali
+        </button>
+
+        <p class="wish-editor-heading">
+          A Little Letter For You
+        </p>
+
+        <div class="wish-editor-actions">
+
+          <button
+            type="button"
+            class="wish-editor-save"
+            id="wishMessageSave">
+            Simpan
+          </button>
+
+          <button
+            type="button"
+            class="wish-editor-delete"
+            id="wishMessageDelete"
+            hidden
+            aria-label="Hapus pesan">
+            ðŸ—‘
+          </button>
+
+        </div>
+
+      </div>
+      <!-- AKHIR BAR ATAS -->
+
+
+      <!-- KERTAS SURAT -->
+      <div class="wish-message-paper">
+
+        <input
+          type="text"
+          class="wish-message-title"
+          id="wishMessageTitle"
+          placeholder="Judul pesan..."
+          maxlength="60"
+          autocomplete="off">
+
+        <input
+          type="text"
+          class="wish-message-sender"
+          id="wishMessageSender"
+          placeholder="Dari: namamu"
+          maxlength="40"
+          autocomplete="off">
+
+        <textarea
+          class="wish-message-input"
+          id="wishMessageInput"
+          placeholder="Tuliskan pesan dan harapanmu di sini..."
+          maxlength="1200"></textarea>
+
+        <p
+          class="wish-message-counter"
+          id="wishMessageCounter">
+          0 / 1200
+        </p>
+
+      </div>
+      <!-- AKHIR KERTAS SURAT -->
+
+    </div>
+    <!-- AKHIR EDITOR PESAN -->
+
+  </div>
+</section>
+<!-- AKHIR ROOM 1 -->
+
+    

@@ -885,12 +885,12 @@ body:has(.room[data-room="1"].active){
 
 .room[data-room="1"] #wishMainView .section-kicker{
   text-align:center;
-  transform:translateY(-40px);
+  transform:translateY(40px);
   font-size:20px;
 }
 
 .room[data-room="1"] #wishMainView .section-title{
-  transform:translateY(-50px);
+  transform:translateY(50px);
   font-size:15px;
   display:block;
   width:85%;
@@ -901,7 +901,7 @@ body:has(.room[data-room="1"].active){
 }
 
 .room[data-room="1"] #wishMainView .section-copy{
-  transform:translateY(-50px);
+  transform:translateY(50px);
      text-align:justify;
 }
 
@@ -909,7 +909,7 @@ body:has(.room[data-room="1"].active){
   width:clamp(150px,24vh,190px);
   height:clamp(150px,24vh,190px);
   margin:clamp(14px,3vh,25px) auto;
-  transform:translateX(0) translateY(-50px);
+  transform:translateX(0) translateY(40px);
 }
 
 .room[data-room="1"] #wishMainView .wish-hint{
@@ -918,7 +918,7 @@ body:has(.room[data-room="1"].active){
 }
 
 .room[data-room="1"] #wishMainView .actions{
-  transform:translateY(-50px);
+  transform:translateY(10px);
   gap:12px;
   width:100%;
   justify-content:center;

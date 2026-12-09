@@ -452,8 +452,7 @@ updateRoomNavigation();
 }
   
 
-function toast(t){const el=document.querySelector('#toast');el.textContent=t;el.classList.add('show');clearTimeout(window.__toast);window.__toast=setTimeout(()=>el.classList.remove('show'),5000)}
-
+function toast(t){const el=document.querySelector('#toast');el.textContent=t;el.classList.add('show');clearTimeout(window.__toast);window.__toast=setTimeout(()=>el.classList.remove('show'),900)}
 function getCountdownAlertEl(){
   const startBtn=document.querySelector('[data-room="0"] [data-next]');
   if(!startBtn)return null;

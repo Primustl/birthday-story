@@ -183,22 +183,118 @@ body:has(#wishMessageEditor:not([hidden])) #roomNav {
 @media(min-width:700px){.app{padding-top:30px}.card{padding:50px 46px}.memory-grid{grid-template-columns:repeat(3,1fr)}.hero-title{font-size:82px}.room{min-height:calc(100vh - 80px)}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
-
-
 /* =====================================
    ROOM 3 - SAVED PORTRAIT GALLERY
    ===================================== */
 
-/* GRID SAMA DENGAN ROOM 4 */
+
+   /* =====================================
+   ROOM 3 - CARD MENGIKUTI KONTEN
+   ===================================== */
+
+.room[data-room="3"]{
+  display:none;
+  min-height:0;
+  height:auto;
+  align-items:flex-start;
+  justify-content:flex-start;
+  padding:18px 0;
+  overflow:visible;
+}
+
+.room[data-room="3"].active{
+  display:flex;
+}
+
+.room[data-room="3"] .card{
+  position:relative;
+  width:100%;
+  height:auto;
+  min-height:0;
+  max-height:none;
+  overflow:visible;
+}
+
+.room[data-room="3"] .content{
+  position:relative;
+  height:auto;
+  min-height:0;
+  overflow:visible;
+}
+
+.room[data-room="3"] #gallery{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+  width:100%;
+  height:auto;
+  max-height:none;
+  overflow:visible;
+}
+/* ROOM 3 - CARD DAN SCROLL */
+.room[data-room="3"].active{
+  display:flex;
+  align-items:flex-start;
+  justify-content:flex-start;
+  height:auto;
+  min-height:calc(100vh - 70px);
+  overflow:visible;
+  padding:18px 0;
+}
+
+.room[data-room="3"] .card{
+  height:auto;
+  min-height:0;
+  max-height:none;
+  overflow:visible;
+}
+
+.room[data-room="3"] .content{
+  height:auto;
+  min-height:0;
+  overflow:visible;
+}
+
+/* GRID ROOM 3 MENGIKUTI ROOM 4 */
 .portrait-grid{
-  margin-top:22px;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+  margin: top 0;
   align-items:start;
+  width:100%;
+  min-width:0;
+  height:auto;
+  max-height:none;
+  overflow:visible;
+.portrait-memory img{
+  display:block;
+  width:100%;
+  aspect-ratio:1;
+  object-fit:cover;
+}
+
 }
 
 /* KARTU SAMA DENGAN ROOM 4 */
 .portrait-memory{
   position:relative;
   min-width:0;
+  border:1px solid var(--line);
+  border-top-color:var(--shine);
+  border-radius:18px;
+  overflow:hidden;
+  background:rgba(25,58,97,.36);
+  backdrop-filter:blur(16px);
+  cursor:default;
+}
+
+/* FOTO SAMA DENGAN ROOM 4 */
+.portrait-memory img{
+  display:block;
+  width:100%;
+  aspect-ratio:1;
+  object-fit:cover;
 }
 
 /* NOMOR DAN TANGGAL OVERLAY */
@@ -234,17 +330,20 @@ body:has(#wishMessageEditor:not([hidden])) #roomNav {
 }
 
 /* TOMBOL OVERLAY */
+/* POSISI SIMBOL SIMPAN DAN HAPUS */
 .portrait-memory-actions{
   position:absolute;
-  right:8px;
-  bottom:42px;
+  right: 5px;
+  bottom:50px;
+  left:auto;
+  top:auto;
   z-index:2;
   display:flex;
   align-items:center;
   gap:5px;
   padding:0;
+  transform:translate(0,-20);
 }
-
 .portrait-icon-btn{
   width:25px;
   height:25px;
@@ -274,9 +373,8 @@ body:has(#wishMessageEditor:not([hidden])) #roomNav {
 /* PESAN KOSONG */
 .portrait-empty{
   grid-column:1/-1;
+  
 }
-
-
 
 /* =====================================
    ROOM 6 - LOVE QUEST
@@ -2032,13 +2130,126 @@ body:has(#modal.show) .nav{
 
 /* KUNCI HALAMAN SAAT ROOM 2 AKTIF */
 
-html:has(.room[data-room="2"].active),
-body:has(.room[data-room="2"].active){
+
+/* =====================================
+   ROOM 3 - NATURAL PAGE SCROLL
+   ===================================== */
+
+.room[data-room="3"]{
+  min-height:0;
+  height:auto;
+  padding:18px 0;
+  align-items:flex-start;
+  justify-content:flex-start;
+  overflow:visible;
+}
+
+.room[data-room="3"].active{
+  display:flex;
+}
+
+.room[data-room="3"] .card{
   width:100%;
-  height:100%;
+  height:auto;
+  min-height:0;
+  max-height:none;
+  flex:none;
+  overflow:visible;
+}
+
+.room[data-room="3"] .content{
+  width:100%;
+  height:auto;
+  min-height:0;
+  overflow:visible;
+}
+
+.room[data-room="3"] #gallery{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+  width:100%;
+  height:auto;
+  max-height:none;
+  overflow:visible;
+}
+/* ROOM 3 - FIX HORIZONTAL SCROLL */
+.room[data-room="3"]{
+  width:100%;
+  max-width:100%;
+  box-sizing:border-box;
+  overflow-x:hidden;
+  overflow-y:visible;
+}
+
+.room[data-room="3"] .card{
+  width:100%;
+  max-width:100%;
+  min-width:0;
+  box-sizing:border-box;
+}
+
+.room[data-room="3"] .content,
+.room[data-room="3"] #gallery{
+  width:100%;
+  max-width:100%;
+  min-width:0;
+  box-sizing:border-box;
+}
+
+.room[data-room="3"] .portrait-memory{
+  min-width:0;
+  max-width:100%;
+}
+/* ROOM 3 - LEBAR CARD SAMA DENGAN ROOM 4 */
+.room[data-room="3"]{
+  width:100%;
+  box-sizing:border-box;
+  overflow-x:hidden;
+}
+
+.room[data-room="3"] .card{
+  width:100%;
+  max-width:100%;
+  box-sizing:border-box;
+}
+
+.room[data-room="3"] .portrait-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  width:100%;
+  min-width:0;
+}
+
+.room[data-room="3"] .portrait-memory{
+  min-width:0;
+  width:100%;
+}
+
+/* ROOM 3 - KUNCI LEBAR CARD */
+.room[data-room="3"]{
+  width:100%;
+  max-width:100%;
+  min-width:0;
+  box-sizing:border-box;
+  overflow-x:hidden;
+}
+
+.room[data-room="3"] .card{
+  width:100%;
+  max-width:100%;
+  min-width:0;
+  box-sizing:border-box;
   overflow:hidden;
 }
 
+.room[data-room="3"] .content,
+.room[data-room="3"] #gallery,
+.room[data-room="3"] .portrait-grid,
+.room[data-room="3"] .portrait-memory{
+  max-width:100%;
+  min-width:0;
+  box-sizing:border-box;
+}
 /* AREA APLIKASI */
 
 .app:has(.room[data-room="2"].active){

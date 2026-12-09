@@ -11,7 +11,7 @@
  radial-gradient(circle at 50% 88%,rgba(22,50,84,.42),transparent 42%),
  linear-gradient(150deg,#060E18 0%,#122A48 52%,#091627 100%);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
 body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(120deg,transparent 0 44%,rgba(138,192,248,.06) 50%,transparent 56%)}
-button{font:inherit}button,a{touch-action:manipulation;text-decoration:none}.app{width:min(100%,620px);margin:auto;padding:22px 16px 70px}.topbar{position:sticky;top:12px;z-index:20;display:flex;justify-content:flex-end;margin-bottom:18px}.music{width:44px;height:44px;border:1px solid var(--line);border-top-color:var(--shine);border-radius:50%;background:rgba(14,32,56,.56);color:var(--champ);backdrop-filter:blur(20px);box-shadow:0 12px 30px rgba(3,8,15,.48),inset 0 1px 0 var(--shine);cursor:pointer;font-weight:700;transition:.25s var(--ease)}.music:hover{transform:translateY(-2px);background:rgba(25,58,97,.68)}.music.playing{border-color:var(--peach);box-shadow:0 0 0 4px rgba(138,192,248,.16),0 12px 30px rgba(3,8,15,.48)}.room{display:none;min-height:calc(100vh - 70px);align-items:center;justify-content:center;padding:18px 0}.room.active{display:flex;animation:roomIn .7s var(--ease)}
+button{font:inherit}button,a{touch-action:manipulation;text-decoration:none}.app{width:min(100%,620px);margin:auto;padding:22px 16px 70px}.topbar{position:relative!important;top:20px!important;z-index:20;display:flex;justify-content:flex-end;margin-bottom:18px}.music{width:44px;height:44px;border:1px solid var(--line);border-top-color:var(--shine);border-radius:50%;background:rgba(14,32,56,.56);color:var(--champ);backdrop-filter:blur(20px);box-shadow:0 12px 30px rgba(3,8,15,.48),inset 0 1px 0 var(--shine);cursor:pointer;font-weight:700;transition:.25s var(--ease);position:fixed;right:20px;bottom:85px;z-index:999}.music:hover{transform:translateY(-2px);background:rgba(25,58,97,.68)}.music.playing{border-color:var(--peach);box-shadow:0 0 0 4px rgba(138,192,248,.16),0 12px 30px rgba(3,8,15,.48)}.room{display:none;min-height:calc(100vh - 70px);align-items:center;justify-content:center;padding:18px 0}.room.active{display:flex;animation:roomIn .7s var(--ease)}
 .card{position:relative;width:100%;padding:38px 26px;border:1px solid var(--line);border-top-color:var(--shine);border-left-color:rgba(185,217,252,.34);border-radius:var(--radius);background:linear-gradient(145deg,rgba(28,64,106,.46),rgba(8,19,33,.64) 55%,rgba(16,38,66,.50));box-shadow:var(--shadow),inset 0 1px 0 var(--shine);overflow:hidden;backdrop-filter:blur(24px) saturate(135%)}.card:before{content:"";position:absolute;width:260px;height:260px;right:-130px;top:-140px;border-radius:50%;background:radial-gradient(circle,rgba(138,192,248,.22),transparent 70%);pointer-events:none}.card:after{content:"";position:absolute;width:240px;height:240px;left:-130px;bottom:-130px;border-radius:50%;background:radial-gradient(circle,rgba(78,137,206,.22),transparent 70%);pointer-events:none}
 .content{position:relative;z-index:2}.eyebrow{margin:0 0 13px;color:var(--champ);font-size:10px;font-weight:700;letter-spacing:.34em;text-transform:uppercase}.hero-title{margin:0;font-family:'Cormorant Garamond',serif;font-size:clamp(48px,13vw,76px);line-height:.86;font-weight:600;letter-spacing:-.035em;color:var(--cream);text-shadow:0 8px 34px rgba(3,8,15,.48)}.hero-title em{display:block;color:var(--peach);font-style:italic}.subtitle{margin:18px auto 0;max-width:430px;color:var(--muted);font-size:14px;line-height:1.75}.divider{width:110px;height:1px;margin:25px auto;background:linear-gradient(90deg,transparent,var(--peach),transparent)}
 .profile{width:104px;height:104px;margin:28px auto 22px;border-radius:50%;padding:4px;background:linear-gradient(135deg,var(--champ),var(--rose2),var(--rose));box-shadow:0 0 0 7px rgba(138,192,248,.14),0 18px 42px rgba(3,8,15,.45);transition:.25s var(--ease)}.profile:hover{transform:scale(1.04)}.profile img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;background:#163254;cursor:zoom-in}.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:24px 0}.time{padding:12px 5px;border:1px solid var(--line);border-top-color:var(--shine);border-radius:16px;background:rgba(25,58,97,.36);backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(185,217,252,.20)}.time b{display:block;font-family:'Cormorant Garamond',serif;font-size:27px;color:var(--cream);line-height:1}.time span{font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
@@ -125,11 +125,13 @@ button{font:inherit}button,a{touch-action:manipulation;text-decoration:none}.app
 .app:has(.room-cover.active) .progress,
 .app:has(.room[data-room="1"].active) .progress,
 .app:has(.room[data-room="2"].active) .progress,
-.app:has(.room[data-room="3"].active) .progress{
-  margin-top:-37px;
-  margin-bottom:10px;
+.app:has(.room[data-room="3"].active) .progress,
+.app:has(.room[data-room="4"].active) .progress,
+.app:has(.room[data-room="5"].active) .progress,
+.app:has(.room[data-room="6"].active) .progress{
+  margin-top:0px;
+  margin-bottom:-30px;
 }
-
 /* ISI PROGRESS */
 .progress i{
   display:block;
@@ -683,7 +685,7 @@ body:has(.room-cover.active){
   flex:1 1 auto;
   width:100%;
   min-height:0;
-  padding:0;
+ padding:35px 0 0;
   align-items:stretch;
   justify-content:center;
 }
@@ -693,11 +695,11 @@ body:has(.room-cover.active){
   position:relative;
   flex:1 1 auto;
   width:100%;
-  height:auto;
-  min-height:100%;
-  max-height:none;
+  height:100%;
+  min-height:0;
+  max-height:100%;
+  box-sizing:border-box;
   margin:0;
-  transform:translateY(-4px);
   display:flex;
   align-items:center;
   justify-content:center;
@@ -712,7 +714,10 @@ body:has(.room-cover.active){
 }
 
 .room-cover .eyebrow{
+  font-size:20px;
   margin-bottom:clamp(8px, 1.5vh, 13px);
+  transform:translateY(-150px);
+  border-bottom:1px solid var(--shine);
 }
 
 .room-cover .profile{
@@ -827,7 +832,7 @@ body:has(.room[data-room="1"].active){
   height:100vh;
   height:100svh;
   min-height:0;
-  padding:6px 16px 76px;
+  padding:6px 16px 12px;
   display:flex;
   flex-direction:column;
   overflow:hidden;
@@ -846,17 +851,12 @@ body:has(.room[data-room="1"].active){
   margin-bottom:0;
 }
 
-.app:has(.room[data-room="1"].active) .progress{
-  margin-top:-37px;
-  margin-bottom:10px;
-}
-
 .room[data-room="1"].active{
   display:flex;
   flex:1 1 auto;
   width:100%;
   min-height:0;
-  padding:0;
+ padding:35px 0 0;
   align-items:stretch;
   justify-content:center;
 }

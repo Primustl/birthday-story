@@ -911,9 +911,9 @@ body:has(.room[data-room="1"].active){
   margin:clamp(14px,3vh,25px) auto;
   transform:translateX(0) translateY(40px);
 }
-
+  /*tekan aja*/
 .room[data-room="1"] #wishMainView .wish-hint{
-  transform:translateY(-50px);
+  transform:translateY(-75px);
   font-size:14px;
 }
 

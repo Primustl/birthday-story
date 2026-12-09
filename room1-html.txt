@@ -36,7 +36,7 @@
           loop
           playsinline
           preload="metadata"
-          title="Tekan untuk tampil penuh">
+          title="Tekan ajahh">
         </video>
       </div>
 

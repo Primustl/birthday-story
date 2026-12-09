@@ -109,7 +109,7 @@ function showWishVideo(keepTime=false){
   wishVideo.loop=true;
   wishVideo.controls=false;
   wishCircle.classList.add('video-active');
-  wishHint.textContent='Tekan lingkaran untuk melihatnnya';
+  wishHint.textContent='Tekan ajahh';
   if(!keepTime){
     try{wishVideo.currentTime=0;}catch{}
   }

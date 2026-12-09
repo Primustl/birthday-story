@@ -890,7 +890,7 @@ body:has(.room[data-room="1"].active){
 }
 
 .room[data-room="1"] #wishMainView .section-title{
-  transform:translateY(50px);
+  transform:translateY(40px);
   font-size:15px;
   display:block;
   width:85%;
@@ -929,7 +929,7 @@ body:has(.room[data-room="1"].active){
 
 
 /* =====================================
-   3. KOLEKSI PESAN - FULLSCREEN
+   anak room buat pesan. KOLEKSI PESAN - FULLSCREEN
    ===================================== */
 
 .room[data-room="1"] #wishMessageView[hidden],
@@ -939,42 +939,35 @@ body:has(.room[data-room="1"].active){
 
 .room[data-room="1"] #wishMessageView{
   position:fixed;
- inset:-21px 0 0 0;
+  inset:0;
   z-index:1000;
-
-width:100%;
-height:100dvh;
-min-height:-10dvh;
+  width:100%;
+  height:100dvh;
+  min-height:0;
 
   display:flex;
   flex-direction:column;
   align-items:stretch;
-  
-  padding:40px 18px 120px;;
+
+  padding:40px 18px 120px;
   box-sizing:border-box;
   overflow:hidden;
-
-color:#EAF3FF;
-background:
-  radial-gradient(ellipse at 15% 12%, rgba(89,153,218,.20), transparent 42%),
-  radial-gradient(ellipse at 85% 88%, rgba(44,91,145,.22), transparent 45%),
-  linear-gradient(145deg, #081321 0%, #0E2038 55%, #102744 100%);
 }
-
 /* JUDUL KOLEKSI */
 
 .room[data-room="1"] .wish-message-heading{
   width:100%;
   flex-shrink:0;
   text-align:center;
+  margin-top:100px;
 }
 
 .room[data-room="1"] #wishMessageView .section-kicker{
   margin:0 0 8px;
   text-align:center;
-  transform:none;
+  transform:translateY(-50px);
   color:#ffb5ca;
-  font-size:12px;
+  font-size:20px;
   letter-spacing:3px;
   text-transform:uppercase;
 }
@@ -984,26 +977,32 @@ background:
   margin:0 auto 8px;
   padding:0;
   border:0;
-  transform:none;
 
-  color:#fff0f4;
+  color:#ffffff;
   font-family:'Great Vibes',cursive;
-  font-size:clamp(32px,8vw,45px);
+font-size:clamp(18px,5vw,28px);
   font-weight:400;
   line-height:1.25;
   text-align:center;
+  font-size:16px;
+  transform:translateY(-60px);
+  border-bottom:1px solid var(--shine);
+  padding-bottom:10px;
+  
+ 
 }
 
 .room[data-room="1"] #wishMessageView .section-copy{
   max-width:420px;
   margin:0 auto;
-  transform:none;
+  transform:translateY(-60px);
 
-  color:#e3b5c8;
+  color:#15c5d1;
   font-size:12px;
   line-height:1.7;
   text-align:center;
 }
+
 
 
 /* =====================================
@@ -1020,7 +1019,7 @@ background:
 
 .room[data-room="1"] #wishMessageAdd{
   min-height:40px;
-  padding:10px 22px;
+  padding:9px 9px;
   border:1px solid rgba(255,190,210,.45);
   border-radius:30px;
 
@@ -1033,10 +1032,12 @@ background:
 
   box-shadow:0 5px 18px rgba(0,0,0,.2);
   transition:.25s ease;
+  transform:translate(0px, -60px);
 }
 
-.room[data-room="1"] #wishMessageAdd:hover{
-  transform:translateY(-2px);
+.room[data-room="1"] #wishMessageAdd:hover,
+.room[data-room="1"] #wishMessageAdd:active{
+  transform:translate(150px, -60px);
   box-shadow:0 7px 22px rgba(255,157,184,.25);
   filter:brightness(1.1);
 }
@@ -1049,26 +1050,22 @@ background:
 .room[data-room="1"] .wish-message-grid{
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));
-  grid-auto-rows:max-content;
+  grid-auto-rows:minmax(210px,auto);
   align-content:start;
 
   gap:16px;
 
   width:100%;
   min-width:0;
-  flex:1 1 auto;
-  min-height:0;
+  flex:0 0 auto;
+  min-height:auto;
 
-  overflow-y:auto;
-  overflow-x:hidden;
-  overscroll-behavior:contain;
+  overflow:visible;
 
   padding:12px 5px 18px;
   box-sizing:border-box;
-
-  scrollbar-width:thin;
-  scrollbar-color:rgba(255,157,184,.5) transparent;
 }
+
 
 /* KARTU KOSONG */
 

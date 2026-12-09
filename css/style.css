@@ -890,7 +890,7 @@ body:has(.room[data-room="1"].active){
 }
 
 .room[data-room="1"] #wishMainView .section-title{
-  transform:translateY(40px);
+  transform:translateY(30px);
   font-size:15px;
   display:block;
   width:85%;
@@ -901,7 +901,7 @@ body:has(.room[data-room="1"].active){
 }
 
 .room[data-room="1"] #wishMainView .section-copy{
-  transform:translateY(50px);
+  transform:translateY(20px);
      text-align:justify;
 }
 
@@ -909,16 +909,16 @@ body:has(.room[data-room="1"].active){
   width:clamp(150px,24vh,190px);
   height:clamp(150px,24vh,190px);
   margin:clamp(14px,3vh,25px) auto;
-  transform:translateX(0) translateY(40px);
+  transform:translateX(0) translateY(10px);
 }
   /*tekan aja*/
 .room[data-room="1"] #wishMainView .wish-hint{
-  transform:translateY(-75px);
+  transform:translateY(-70px);
   font-size:14px;
 }
 
 .room[data-room="1"] #wishMainView .actions{
-  transform:translateY(10px);
+  transform:translateY(-25px);
   gap:12px;
   width:100%;
   justify-content:center;
@@ -1293,21 +1293,29 @@ font-size:clamp(18px,5vw,28px);
 
 
 /* =====================================
-   7. TOMBOL KEMBALI KOLEKSI
+   7. TOMBOL KEMBALI DI LUAR KARTU
    ===================================== */
 
 .room[data-room="1"] #wishMessageView .actions{
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:20px;
+  z-index:20;
+
   display:flex;
   justify-content:center;
   width:100%;
-  margin:12px 0 0;
-  padding-top:5px;
+
+  margin:0;
+  padding:0;
   flex-shrink:0;
 }
 
 .room[data-room="1"] #wishMessageBack{
   min-height:36px;
   padding:8px 24px;
+
   border:1px solid rgba(255,190,210,.35);
   border-radius:25px;
 
@@ -1320,7 +1328,44 @@ font-size:clamp(18px,5vw,28px);
 
 .room[data-room="1"] #wishMessageBack:hover{
   background:rgba(255,255,255,.17);
-  transform:translateY(-2px);
+}
+
+/* =====================================
+   7. TOMBOL KEMBALI DI LUAR KARTU
+   ===================================== */
+
+.room[data-room="1"] #wishMessageView .actions{
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:20px;
+  z-index:20;
+
+  display:flex;
+  justify-content:center;
+  width:100%;
+
+  margin:0;
+  padding:0;
+  flex-shrink:0;
+}
+
+.room[data-room="1"] #wishMessageBack{
+  min-height:36px;
+  padding:8px 24px;
+
+  border:1px solid rgba(255,190,210,.35);
+  border-radius:25px;
+
+  background:rgba(255,255,255,.08);
+  color:#ffe8ef;
+
+  font-size:12px;
+  transition:.25s ease;
+}
+
+.room[data-room="1"] #wishMessageBack:hover{
+  background:rgba(255,255,255,.17);
 }
 
 

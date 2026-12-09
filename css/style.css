@@ -68,21 +68,23 @@ button{font:inherit}button,a{touch-action:manipulation;text-decoration:none}.app
 .final-note{text-align:center}
 .heart{font-size:45px;color:var(--peach);filter:drop-shadow(0 0 22px rgba(138,192,248,.45));margin:8px}
 
-/* ROOM NAVIGATION - FIXED BOTTOM */
+
+/* ROOM NAVIGATION - DI BAWAH CARD */
 .nav{
   display:flex;
   justify-content:space-between;
   align-items:center;
   gap:12px;
-  position:fixed;
-  left:50%;
-  bottom:14px;
-  transform:translateX(-50%);
+  position:relative;
+  left:auto;
+  bottom:auto;
+  transform:none;
   width:calc(100% - 56px);
   max-width:440px;
-  margin:0;
-  z-index:95;
+  margin:12px auto 0;
+  z-index:10;
   box-sizing:border-box;
+  flex-shrink:0;
 }
 
 .nav.hidden{display:none}
@@ -95,17 +97,16 @@ button{font:inherit}button,a{touch-action:manipulation;text-decoration:none}.app
   font-size:11px;
 }
 
-/* RUANG UNTUK NAVIGASI */
-.app{padding-bottom:110px}
-
 /* TAMPILAN HP */
 @media(max-width:480px){
   .nav{
     width:calc(100% - 28px);
-    bottom:14px;
     gap:10px;
   }
-  .nav .btn{min-height:46px}
+
+  .nav .btn{
+    min-height:46px;
+  }
 }
 
 
@@ -883,12 +884,12 @@ body:has(.room[data-room="1"].active){
 
 .room[data-room="1"] #wishMainView .section-kicker{
   text-align:center;
-  transform:translateY(-20px);
+  transform:translateY(-40px);
   font-size:20px;
 }
 
 .room[data-room="1"] #wishMainView .section-title{
-  transform:translateY(-25px);
+  transform:translateY(-50px);
   font-size:15px;
   display:block;
   width:85%;
@@ -899,23 +900,23 @@ body:has(.room[data-room="1"].active){
 }
 
 .room[data-room="1"] #wishMainView .section-copy{
-  transform:translateY(-20px);
+  transform:translateY(-50px);
 }
 
 .room[data-room="1"] .wish{
   width:clamp(150px,24vh,190px);
   height:clamp(150px,24vh,190px);
   margin:clamp(14px,3vh,25px) auto;
-  transform:translateX(0) translateY(-10px);
+  transform:translateX(0) translateY(-50px);
 }
 
 .room[data-room="1"] #wishMainView .wish-hint{
-  transform:translateY(-70px);
+  transform:translateY(-50px);
   font-size:14px;
 }
 
 .room[data-room="1"] #wishMainView .actions{
-  transform:translateY(-20px);
+  transform:translateY(-50px);
   gap:12px;
   width:100%;
   justify-content:center;

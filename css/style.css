@@ -926,7 +926,7 @@ body:has(.room[data-room="1"].active){
 }
   /*tekan aja*/
 .room[data-room="1"] #wishMainView .wish-hint{
-  transform:translateY(-70px);
+  transform:translateY(-110px);
   font-size:14px;
 }
 

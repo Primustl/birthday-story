@@ -714,9 +714,9 @@ body:has(.room-cover.active){
 }
 
 .room-cover .eyebrow{
-  font-size:45px;
+  font-size:20px;
   margin-bottom:clamp(8px, 1.5vh, 13px);
-  transform:translateY(-1px);
+  transform:translateY(-20px);
   border-bottom:1px solid var(--shine);
 }
 

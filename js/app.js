@@ -20,9 +20,13 @@ const musicBtn=document.querySelector('#musicBtn');
 const wishCircle=document.querySelector('#wishCircle');
 const wishVideo=document.querySelector('#wishVideo');
 const wishHint=document.querySelector('#wishHint');
-const cameraVideoEl=document.querySelector('#video');
-const cameraFlipBtn=document.querySelector('#cameraFlip');
-const camera=createCameraController({ videoElement: cameraVideoEl, toggleButton: document.querySelector('#cameraToggle'), toast: message => toast(message) });
+const cameraVideoEl = document.querySelector('#v');
+const cameraFlipBtn = document.querySelector('#fl');
+const camera = createCameraController({
+  videoElement: cameraVideoEl,
+  toggleButton: null,
+  toast: message => toast(message)
+});
 const storyVideos=new Set();
 let musicEnabledByUser=false;
 let pausedByVideo=false;
@@ -265,14 +269,8 @@ document.querySelector('#profileImg').onclick=()=>{
   if(src)openFullModal(src,'Foto Aku & Kamu');
 };
 
-function clearPendingPortrait(){
-  pendingPhoto=null;
-  const imgEl=document.querySelector('#previewImg');
-  const canvasEl=document.querySelector('#canvas');
-  imgEl.removeAttribute('src');
-  imgEl.src='';
-  canvasEl.getContext('2d').clearRect(0,0,canvasEl.width,canvasEl.height);
-  document.querySelector('#preview').style.display='none';
+function clearPendingPortrait() {
+  pendingPhoto = null;
 }
 
 function generatePortraitCaption(existingPhotos = []) {
@@ -313,96 +311,59 @@ function generatePortraitCaption(existingPhotos = []) {
 // =====================================
 // ROOM 2 - AMBIL, ULANGI, DAN SIMPAN FOTO
 // =====================================
-
-const captureBtn = document.querySelector('#capture');
 const saveSelfieBtn = document.querySelector('#saveSelfie');
 const retakeBtn = document.querySelector('#retake');
 const previewEl = document.querySelector('#preview');
 const previewImgEl = document.querySelector('#previewImg');
 const canvasEl = document.querySelector('#canvas');
+// AMBIL DAN SIMPAN FOTO ROOM 2
+const captureBtn = document.querySelector('#sh');
 
-// AMBIL FOTO
 if (captureBtn) {
   captureBtn.addEventListener('click', () => {
-    if (
-      !camera.stream ||
-      !cameraVideoEl.videoWidth ||
-      !cameraVideoEl.videoHeight
-    ) {
+    if (!camera.stream || !cameraVideoEl.videoWidth) {
       toast('Kamera belum siap');
       return;
     }
 
-    const ctx = canvasEl.getContext('2d');
+    const canvas = document.createElement('canvas');
+    canvas.width = cameraVideoEl.videoWidth;
+    canvas.height = cameraVideoEl.videoHeight;
 
+    const ctx = canvas.getContext('2d');
     if (!ctx) {
       toast('Foto gagal diproses');
       return;
     }
 
-    canvasEl.width = cameraVideoEl.videoWidth;
-    canvasEl.height = cameraVideoEl.videoHeight;
-
-    ctx.drawImage(
-      cameraVideoEl,
-      0,
-      0,
-      canvasEl.width,
-      canvasEl.height
-    );
-
-    pendingPhoto = canvasEl.toDataURL('image/jpeg', 0.92);
-
-    previewImgEl.src = pendingPhoto;
-    previewEl.style.display = 'block';
-  });
-}
-
-// ULANGI FOTO
-if (retakeBtn) {
-  retakeBtn.addEventListener('click', () => {
-    clearPendingPortrait();
-  });
-}
-
-// SIMPAN FOTO
-if (saveSelfieBtn) {
-  saveSelfieBtn.addEventListener('click', () => {
-    if (!pendingPhoto) {
-      toast('Ambil foto terlebih dahulu');
-      return;
-    }
+    ctx.drawImage(cameraVideoEl, 0, 0, canvas.width, canvas.height);
 
     const existingPhotos = getPhotos();
-
     const newPhoto = {
       id: Date.now(),
-      src: pendingPhoto,
+      src: canvas.toDataURL('image/jpeg', 0.92),
       caption: generatePortraitCaption(existingPhotos)
     };
 
     if (savePhotos([newPhoto, ...existingPhotos], toast)) {
-      clearPendingPortrait();
+      pendingPhoto = null;
       toast('Potret berhasil disimpan');
     }
   });
 }
 
-
-
-
-if(cameraFlipBtn) cameraFlipBtn.onclick=()=>camera.flip();
-const cameraToggleBtn=document.querySelector('#cameraToggle');
-
-if(cameraToggleBtn){
-  cameraToggleBtn.onclick=async()=>{
-    if(camera.stream){
-      camera.stop();
-    }else{
-      await camera.start();
-    }
-  };
+// GANTI KAMERA
+if (cameraFlipBtn) {
+  cameraFlipBtn.onclick = () => camera.flip();
 }
+// BUKA ROOM 3 DARI KAMERA
+['nx', 'th'].forEach(id => {
+  const btn = document.querySelector(`#${id}`);
+  if (btn) {
+    btn.addEventListener('click', () => showRoom(3));
+  }
+});
+
 // =====================================
 // LOVE QUEST - ROOM NAVIGATION CONTROL
 // =====================================
@@ -613,6 +574,7 @@ document.querySelector('#wishBtn').onclick=()=>{
 };
 
 
+
 // =====================================
 // ROOM 1 - NAVIGASI SUB-ROOM PESAN
 // =====================================
@@ -657,60 +619,42 @@ function saveWishMessages(){
 }
 
 
-// FORMAT TANGGAL
-function formatWishDate(date){
-  if(!date) return '';
+// BUKA KOLEKSI PESAN
+function showWishMessageView(){
+  wishMainView.hidden = true;
+  wishMessageEditor.hidden = true;
+  wishMessageView.hidden = false;
 
-  const parsed = new Date(date);
-
-  if(Number.isNaN(parsed.getTime())) return '';
-
-  return parsed.toLocaleDateString('id-ID', {
-    day: 'numeric',
-    month: 'long',
-    year: 'numeric'
-  });
+  renderWishMessages();
 }
 
+// BUKA EDITOR
+function showWishMessageEditor(){
+  wishMessageView.hidden = true;
+  wishMessageEditor.hidden = false;
 
-// AMANKAN TEKS
-function escapeWishText(value){
-  return String(value).replace(/[&<>"']/g, char => ({
-    '&': '&amp;',
-    '<': '&lt;',
-    '>': '&gt;',
-    '"': '&quot;',
-    "'": '&#39;'
-  })[char]);
+  document.querySelector('#roomNav').classList.add('hidden');
 }
 
 
 // BUKA SUB-ROOM PESAN
 document.querySelector('#wishDone').onclick = () => {
-  wishMainView.hidden = true;
-  wishMessageEditor.hidden = true;
-  wishMessageView.hidden = false;
-
-  document.querySelector('.nav').classList.add('hidden');
-
-  renderWishMessages();
+  showWishMessageView();
+  document.querySelector('#roomNav').classList.add('hidden');
 };
 
 
 // KEMBALI KE MAKE A WISH
 wishMessageBack.onclick = () => {
   wishMessageView.hidden = true;
+  wishMessageEditor.hidden = true;
   wishMainView.hidden = false;
 
-  document.querySelector('.nav').classList.remove('hidden');
+  document.querySelector('#roomNav').classList.remove('hidden');
 };
 
-
-// BUKA EDITOR PESAN BARU
+// TAMBAH PESAN BARU
 wishMessageAdd.onclick = () => {
-  wishMessageView.hidden = true;
-  wishMessageEditor.hidden = false;
-
   wishMessageTitle.value = '';
   wishMessageSender.value = '';
   wishMessageInput.value = '';
@@ -720,201 +664,158 @@ wishMessageAdd.onclick = () => {
 
   wishMessageDelete.hidden = true;
 
+  document.querySelector('#roomNav').classList.add('hidden');
+
+  showWishMessageEditor();
+
   wishMessageTitle.focus();
 };
 
 
 // KEMBALI DARI EDITOR
 wishEditorBack.onclick = () => {
-  wishMessageEditor.hidden = true;
-  wishMessageView.hidden = false;
-
-  renderWishMessages();
+  document.querySelector('#roomNav').classList.add('hidden');
+  showWishMessageView();
 };
 
-
-// HITUNG KARAKTER
-wishMessageInput.addEventListener('input', () => {
-  wishMessageCounter.textContent =
-    `${wishMessageInput.value.length} / 1200`;
-});
-
+// =====================================
+// ROOM 1 - SIMPAN, TAMPILKAN, EDIT, HAPUS
+// =====================================
 
 // TAMPILKAN KOLEKSI PESAN
 function renderWishMessages(){
+  wishMessageGrid.innerHTML = '';
 
-  if(!wishMessages.length){
-    wishMessageGrid.innerHTML = `
-      <div class="empty">
-        Belum ada pesan tersimpan.
-        <br>
-        Yuk, buat pesan pertamamu. ❤️
-      </div>
-    `;
+  if(wishMessages.length === 0){
+    const empty = document.createElement('p');
+    empty.className = 'wish-message-empty';
+    empty.textContent = 'Belum ada pesan yang tersimpan.';
+    wishMessageGrid.appendChild(empty);
     return;
   }
 
-  wishMessageGrid.innerHTML = wishMessages.map(message => `
-    <article class="wish-message-card" data-id="${message.id}">
+  wishMessages.forEach(item => {
+    const card = document.createElement('div');
+    card.className = 'wish-message-card';
 
-      <h3>${escapeWishText(message.title || 'Pesan kecil')}</h3>
+    const title = document.createElement('h3');
+    title.className = 'wish-message-card-title';
+    title.textContent = item.title || 'Pesan untukmu';
 
-      <p class="wish-message-sender">
-        ${escapeWishText(message.sender || 'Dari seseorang')}
-      </p>
+    const sender = document.createElement('p');
+    sender.className = 'wish-message-card-sender';
+    sender.textContent = item.sender || '';
 
-      <div class="wish-message-preview">
-        ${escapeWishText(message.body || '').replace(/\n/g, '<br>')}
-      </div>
+    const message = document.createElement('p');
+    message.className = 'wish-message-card-text';
+    message.textContent = item.message || '';
 
-      <p class="wish-message-date">
-        ${escapeWishText(formatWishDate(message.date))}
-      </p>
+    const editButton = document.createElement('button');
+    editButton.type = 'button';
+    editButton.className = 'wish-message-open';
+    editButton.textContent = 'Buka Pesan';
 
-      <div class="wish-message-card-actions">
-        <button type="button" class="wish-message-open">
-          Baca Pesan
-        </button>
+    editButton.onclick = () => {
+      wishMessageTitle.value = item.title || '';
+      wishMessageSender.value = item.sender || '';
+      wishMessageInput.value = item.message || '';
 
-        <button type="button" class="wish-message-delete">
-          Hapus
-        </button>
-      </div>
+      wishMessageCounter.textContent =
+        `${wishMessageInput.value.length} / 1200`;
 
-    </article>
-  `).join('');
+      wishMessageSave.dataset.editId = String(item.id);
+      wishMessageDelete.hidden = false;
 
-
-  // BACA PESAN
-  wishMessageGrid.querySelectorAll('.wish-message-open').forEach(button => {
-    button.onclick = () => {
-      const id = Number(button.closest('[data-id]').dataset.id);
-      openWishMessage(id);
+      showWishMessageEditor();
     };
-  });
 
-
-  // HAPUS PESAN DARI KARTU
-  wishMessageGrid.querySelectorAll('.wish-message-delete').forEach(button => {
-    button.onclick = () => {
-      const id = Number(button.closest('[data-id]').dataset.id);
-      deleteWishMessage(id);
-    };
+    card.append(title, sender, message, editButton);
+    wishMessageGrid.appendChild(card);
   });
 }
 
 
-// BUKA PESAN UNTUK DIBACA / DIEDIT
-
- // BUKA PESAN UNTUK DIBACA / DIEDIT
-function openWishMessage(id){
-
-  const message = wishMessages.find(item => item.id === id);
-
-  if(!message) return;
-
-  wishMessageView.hidden = true;
-  wishMessageEditor.hidden = false;
-
-  wishMessageTitle.value = message.title || '';
-  wishMessageSender.value = message.sender || '';
-  wishMessageInput.value = message.body || '';
-
-  wishMessageCounter.textContent =
-    `${wishMessageInput.value.length} / 1200`;
-
-  wishMessageSave.dataset.editId = String(id);
-  wishMessageDelete.hidden = false;
-
-  wishMessageInput.scrollTop = 0;
-}
-
-
-// SIMPAN PESAN
+// SIMPAN PESAN BARU ATAU PERUBAHAN
 wishMessageSave.onclick = () => {
-
   const title = wishMessageTitle.value.trim();
   const sender = wishMessageSender.value.trim();
-  const body = wishMessageInput.value.trim();
+  const message = wishMessageInput.value.trim();
 
-  if(!body){
-    toast('Tuliskan pesan terlebih dahulu');
-    wishMessageInput.focus();
+  if(!message){
+    toast('Pesan belum diisi');
     return;
   }
 
   const editId = wishMessageSave.dataset.editId;
 
   if(editId){
-
-    const message = wishMessages.find(
-      item => item.id === Number(editId)
+    const index = wishMessages.findIndex(
+      item => String(item.id) === editId
     );
 
-    if(message){
-      message.title = title;
-      message.sender = sender;
-      message.body = body;
+    if(index !== -1){
+      wishMessages[index] = {
+        ...wishMessages[index],
+        title,
+        sender,
+        message
+      };
     }
-
   }else{
-
     wishMessages.unshift({
-      id: Date.now(),
+      id: String(Date.now()),
       title,
       sender,
-      body,
-      date: new Date().toISOString()
+      message,
+      createdAt: Date.now()
     });
-
   }
 
-  saveWishMessages();
-
-  wishMessageEditor.hidden = true;
-  wishMessageView.hidden = false;
-
-  renderWishMessages();
-
-  toast('Pesan berhasil disimpan');
+  try{
+    saveWishMessages();
+    toast('Berhasil tersimpan');
+    wishMessageSave.dataset.editId = '';
+    wishMessageDelete.hidden = true;
+    showWishMessageView();
+  }catch(error){
+    console.error(error);
+    toast('Gagal menyimpan pesan');
+  }
 };
 
 
 // HAPUS PESAN
-function deleteWishMessage(id){
-
-  if(!confirm('Yakin ingin menghapus pesan ini?')) return;
-
-  wishMessages = wishMessages.filter(
-    message => message.id !== id
-  );
-
-  saveWishMessages();
-
-  wishMessageEditor.hidden = true;
-  wishMessageView.hidden = false;
-
-  renderWishMessages();
-
-  toast('Pesan berhasil dihapus');
-}
-
-
-// HAPUS PESAN DARI DALAM EDITOR
 wishMessageDelete.onclick = () => {
-
   const editId = wishMessageSave.dataset.editId;
 
   if(!editId) return;
 
-  deleteWishMessage(Number(editId));
+  if(!confirm('Hapus pesan ini?')) return;
+
+  wishMessages = wishMessages.filter(
+    item => String(item.id) !== editId
+  );
+
+  try{
+    saveWishMessages();
+    toast('Pesan berhasil dihapus');
+
+    wishMessageSave.dataset.editId = '';
+    wishMessageDelete.hidden = true;
+
+    showWishMessageView();
+  }catch(error){
+    console.error(error);
+    toast('Gagal menghapus pesan');
+  }
 };
 
 
-// TAMPILKAN PESAN SAAT HALAMAN DIMUAT
-renderWishMessages();
-
-
+// HITUNG KARAKTER PESAN
+wishMessageInput.addEventListener('input', () => {
+  wishMessageCounter.textContent =
+    `${wishMessageInput.value.length} / 1200`;
+});
 // =====================================
 // ROOM 3 - SAVED PORTRAIT GALLERY
 // GRID MENGIKUTI ROOM 4
@@ -976,6 +877,9 @@ function renderGallery() {
     img.loading = 'lazy';
     img.decoding = 'async';
     img.onclick = () => openFullModal(img.src, photo.caption);
+
+
+
 
     // CAPTION MENGIKUTI ROOM 4
     const caption = document.createElement('p');
@@ -1148,6 +1052,8 @@ function renderGallery() {
 
       renderPhotoBatch();
     }
+
+    
 
     // =====================================
     // VIDEO OUR MEMORIES
@@ -1574,7 +1480,20 @@ function openLoveLevel(level) {
   });
 }
 
+// ATUR NAVIGASI GLOBAL
+function hideWishGlobalNav(){
+  const nav = document.querySelector('#roomNav');
+  if(!nav) return;
 
+  nav.style.setProperty('display', 'none', 'important');
+}
+
+function showWishGlobalNav(){
+  const nav = document.querySelector('#roomNav');
+  if(!nav) return;
+
+  nav.style.removeProperty('display');
+}
  // =====================================
   // INITIALIZE BIRTHDAY STORY
   // =====================================

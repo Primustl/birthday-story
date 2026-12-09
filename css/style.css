@@ -397,6 +397,7 @@ button{font:inherit}button,a{touch-action:manipulation;text-decoration:none}.app
 
 .love-confirm .section-copy{
   max-width:280px;
+  
 }
 
 .love-confirm-actions{
@@ -901,6 +902,7 @@ body:has(.room[data-room="1"].active){
 
 .room[data-room="1"] #wishMainView .section-copy{
   transform:translateY(-50px);
+     text-align:justify;
 }
 
 .room[data-room="1"] .wish{

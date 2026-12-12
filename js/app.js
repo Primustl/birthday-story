@@ -354,10 +354,7 @@ if (captureBtn) {
       return;
     }
 
-<<<<<<< HEAD
 
-=======
->>>>>>> c07c1a75934bcf827211e90170a45dfbf1a7b971
     ctx.drawImage(cameraVideoEl, 0, 0, canvas.width, canvas.height);
 
     const existingPhotos = getPhotos();
@@ -369,10 +366,9 @@ if (captureBtn) {
 
     if (savePhotos([newPhoto, ...existingPhotos], toast)) {
       pendingPhoto = null;
-<<<<<<< HEAD
+
       playShutterSound();
-=======
->>>>>>> c07c1a75934bcf827211e90170a45dfbf1a7b971
+
       toast('Potret berhasil disimpan');
     }
   });

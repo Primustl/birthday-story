@@ -7,10 +7,16 @@ import { createCameraController } from './modules/camera.js';
 
 // Nomor WhatsApp dibaca dari file privat yang tidak ikut di-commit (lihat js/config/private-config.example.js).
 let waNumber = '';
+
 try {
   ({ WA_NUMBER: waNumber } = await import('./config/private-config.js'));
-} catch { /* File privat belum dibuat; tombol WhatsApp dinonaktifkan. */ }
-
+} catch {
+  try {
+    ({ WA_NUMBER: waNumber } = await import('./config/private-config.example.js'));
+  } catch {
+    console.warn('Konfigurasi WhatsApp tidak ditemukan.');
+  }
+}
 const waLinkEl = document.querySelector('#waLink');
 if (waNumber) {
   waLinkEl.href = `https://wa.me/${waNumber}?text=${encodeURIComponent(WA_CONFIG.message)}`;

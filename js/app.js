@@ -5,7 +5,19 @@ import { getPhotos, savePhotos, formatPhotoTime, downloadPhoto } from './utils/p
 import { getAudioContext, playShutterSound } from './utils/audio-context.js';
 import { createCameraController } from './modules/camera.js';
 
-document.querySelector('#waLink').href = `https://wa.me/${WA_CONFIG.number}?text=${encodeURIComponent(WA_CONFIG.message)}`;
+// Nomor WhatsApp dibaca dari file privat yang tidak ikut di-commit (lihat js/config/private-config.example.js).
+let waNumber = '';
+try {
+  ({ WA_NUMBER: waNumber } = await import('./config/private-config.js'));
+} catch { /* File privat belum dibuat; tombol WhatsApp dinonaktifkan. */ }
+
+const waLinkEl = document.querySelector('#waLink');
+if (waNumber) {
+  waLinkEl.href = `https://wa.me/${waNumber}?text=${encodeURIComponent(WA_CONFIG.message)}`;
+} else {
+  waLinkEl.removeAttribute('href');
+  waLinkEl.setAttribute('aria-disabled', 'true');
+}
 
 
 const rooms=[...document.querySelectorAll('.room')];
@@ -452,7 +464,7 @@ updateRoomNavigation();
 }
   
 
-function toast(t){const el=document.querySelector('#toast');el.textContent=t;el.classList.add('show');clearTimeout(window.__toast);window.__toast=setTimeout(()=>el.classList.remove('show'),900)}
+function toast(t,duration=900){const el=document.querySelector('#toast');el.textContent=t;el.classList.add('show');clearTimeout(window.__toast);window.__toast=setTimeout(()=>el.classList.remove('show'),duration)}
 function getCountdownAlertEl(){
   const startBtn=document.querySelector('[data-room="0"] [data-next]');
   if(!startBtn)return null;
@@ -569,7 +581,7 @@ setInterval(tick,1000);
 
 document.querySelector('#wishBtn').onclick=()=>{
   showWishVideo(false);
-  toast('Yeayyy! 🥳✨ Semoga semua doa dan harapanmu segera menjadi nyata, sayangku. 💖🕯️');
+    toast('Yeayyy! 🥳✨ Semoga semua doa dan harapanmu segera menjadi nyata, sayangku. 💖🕯️', 5000);
 };
 
 
@@ -978,7 +990,7 @@ function renderGallery() {
     if (!photoItems.length) {
       g.innerHTML = `<div class="media-empty">
         Letakkan foto di <b>${MEDIA_PATHS.photoFolder}</b>
-        lalu daftarkan namanya di <b>js/media-config.js</b>.
+        lalu daftarkan namanya di <b>js/config/media-config.js</b>.
       </div>`;
     } else {
       let loadedPhotos = 0;
@@ -1074,7 +1086,7 @@ function renderGallery() {
     if (!videoItems.length) {
       vg.innerHTML = `<div class="media-empty">
         Letakkan video di <b>${MEDIA_PATHS.videoFolder}</b>
-        lalu daftarkan namanya di <b>js/media-config.js</b>.
+        lalu daftarkan namanya di <b>js/config/media-config.js</b>.
       </div>`;
     } else {
       let loadedVideos = 0;
@@ -1270,38 +1282,71 @@ Seseorang yang selalu menyayangimu. ❤️`;
  // =====================================
 // ROOM 6 - LOVE QUEST
 // =====================================
+ 
+// =====================================
+// ROOM LEVEL - 30 PESAN ROMANTIS & LUCU
+// =====================================
 
 const LOVE_QUEST_MESSAGES = [
-  'Aku tuh kadang bingung, kok bisa ya sesayang ini sama kamu. Padahal kerjaan kamu cuma bikin aku senyum dan kesel bergantian.',
-  'Kamu memang bukan orang yang sempurna. Tapi entah kenapa, aku selalu menemukan alasan untuk tetap memilih kamu.',
-  'Jangan bosan sama aku, ya. Soalnya aku masih punya banyak cerita dan tingkah aneh yang mau aku tunjukkan ke kamu.',
-  'Awalnya cuma mau foto biasa. Tapi kalau sama kamu, semuanya mendadak terasa istimewa.',
-  'Kamu itu kadang nyebelin banget. Tapi kalau sehari nggak ada kamu, rasanya ada yang kurang.',
-  'Aku nggak tahu siapa yang paling beruntung di antara kita. Yang jelas, aku senang bisa punya kamu.',
-  'Kalau kita lagi bertengkar, jangan lama-lama, ya. Aku bisa kangen, tapi gengsi buat bilang duluan.',
-  'Senyum kamu itu berbahaya. Bisa bikin aku lupa kalau tadi niatnya mau marah.',
-  'Aku memang nggak selalu romantis. Tapi kalau soal sayang sama kamu, aku serius setiap hari.',
-  'Katanya cinta itu buta. Pantas saja aku tetap sayang meskipun kamu kadang suka bikin pusing.',
-  'Kalau nanti kita sudah tua, aku tetap mau mengganggu kamu. Bedanya, mungkin aku harus pakai kacamata dulu.',
-  'Kita memang sering beda pendapat. Tapi semoga jangan pernah beda tujuan untuk tetap bersama.',
-  'Aku suka melihat kamu bahagia. Apalagi kalau penyebabnya aku, wah rasanya bangga sekali.',
-  'Jangan terlalu sering bikin aku jatuh cinta. Aku sudah capek pura-pura biasa saja setiap melihat kamu.',
-  'Foto ini mungkin sederhana. Tapi orang di dalamnya punya tempat yang luar biasa di hati aku.',
-  'Aku nggak minta kamu selalu mengerti aku. Tapi kalau aku lapar, tolong jangan ajak debat dulu.',
-  'Kamu boleh menang kalau kita sedang berdebat. Asalkan setelah itu tetap mau peluk aku.',
-  'Ternyata bahagia itu nggak harus mahal. Kadang cukup jalan bareng kamu dan makan sesuatu yang enak.',
-  'Aku mungkin suka jahil sama kamu. Tapi jangan salah, kamu tetap orang yang paling aku sayang.',
-  'Kalau ada lomba bikin aku senyum, kamu pasti juaranya. Soalnya tanpa usaha pun kamu sudah berhasil.',
-  'Kita ini memang kadang nggak jelas. Tapi justru itu yang bikin hubungan kita punya banyak cerita.',
-  'Aku harap kamu nggak pernah bosan melihat wajahku. Karena sepertinya aku bakal sering muncul di hidup kamu.',
-  'Kalau suatu hari aku jadi makin cerewet, harap maklum. Itu tandanya aku masih ingin ikut campur dalam hidup kamu.',
-  'Aku nggak janji setiap hari akan sempurna. Tapi aku mau terus belajar jadi pasangan yang lebih baik buat kamu.',
-  'Tolong tetap jadi orang yang suka aku ganggu. Karena sepertinya mengganggu kamu sudah jadi hobiku.',
-  'Bersamamu, hal kecil saja bisa jadi kenangan besar. Apalagi kalau kita punya waktu lebih banyak untuk bersama.',
-  'Aku suka semua versi kamu. Termasuk versi ngantuk, lapar, ngambek, dan yang suka bilang nggak apa-apa padahal ada apa-apa.',
-  'Kalau boleh memilih lagi, aku tetap mau kenal kamu. Walaupun aku sudah tahu betapa seringnya kamu bikin aku geleng-geleng.',
-  'Kamu itu rumah paling ramai sekaligus paling nyaman. Kadang bikin pusing, tapi tetap jadi tempat yang ingin aku tuju.',
-  'Jangan pernah merasa sendirian, ya. Ada aku yang siap menemani, mendengarkan, dan sesekali mengganggu kamu.'
+  '🥰 Kamu itu aneh, ya. Aku sudah tahu semua tingkahmu, sudah hafal kebiasaanmu, bahkan sudah tahu kalau kamu kadang menyebalkan. Tapi anehnya, bukannya bosan, aku malah semakin sayang. Ini hati apa lem super kuat, sih? Sekali nempel sama kamu, susah banget dilepas! 😂',
+
+  '😘 Kalau setiap kali aku memikirkanmu mendapatkan uang, mungkin sekarang aku sudah jadi miliarder. Soalnya kamu muncul terus di pikiranku, bahkan saat aku sedang sibuk sekalipun. Jadi kalau suatu hari aku kaya raya, jangan lupa kamu punya saham terbesar di hatiku! 🤣💗',
+
+  '🧸 Aku sebenarnya ingin marah kalau kamu bikin aku kesal, tetapi setiap melihat wajahmu, niat marahku langsung berubah menjadi ingin mencubit pipimu. Kamu beruntung sekali punya wajah selucu itu, karena kalau tidak, mungkin sudah kena ceramah panjang dariku! 🤭',
+
+  '💋 Aku nggak butuh alarm mahal untuk bangun pagi, cukup ingat kalau ada kamu yang harus aku sayangi setiap hari. Tapi kalau boleh jujur, aku juga butuh notifikasi darimu supaya semangatku nggak kesiangan. 😂❤️',
+
+  '🥺 Kalau kamu merasa dirimu biasa saja, coba pinjam mataku sebentar. Biar kamu tahu bagaimana seseorang bisa terlihat begitu istimewa hanya karena senyumnya. Tapi hati-hati, jangan lama-lama, nanti kamu malah jatuh cinta lagi sama dirimu sendiri! 😆💕',
+
+  '🍓 Kamu itu seperti makanan kesukaanku, selalu berhasil membuatku bahagia meskipun dinikmati berulang kali. Bedanya, kalau makanan bisa bikin kenyang, kamu bisa bikin hatiku penuh. Walaupun kadang tingkahmu juga bikin kepalaku penuh! 🤣',
+
+  '🐻 Aku punya cita-cita sederhana, yaitu menjadi alasan kamu tersenyum setiap hari. Kalau bisa, aku juga ingin menjadi alasan kamu tertawa sampai sakit perut. Tapi jangan sampai tertawa melihat wajahku, ya, aku maunya kamu tertawa karena candaan, bukan karena kasihan! 😂',
+
+  '💗 Kadang aku berpikir, mungkin aku harus berterima kasih kepada semesta karena sudah mempertemukan kita. Sebab kalau tidak, siapa lagi yang akan aku ganggu setiap hari, siapa lagi yang akan aku rindukan, dan siapa lagi yang akan menjadi korban rayuan recehku? 🤭',
+
+  '😍 Kamu tahu apa bedanya kamu dengan bintang? Bintang memang indah dilihat dari jauh, tetapi kamu lebih indah ketika berada dekat denganku. Jadi jangan jauh-jauh, ya. Aku belum punya teleskop untuk melihatmu setiap saat! 🔭💕',
+
+  '🫶 Aku nggak janji akan selalu membuatmu tertawa setiap detik, karena kadang aku juga bisa jadi manusia paling menyebalkan sedunia. Tapi aku janji akan terus berusaha membuatmu merasa dicintai, bahkan pada hari-hari ketika senyummu sedang sulit muncul. ❤️',
+
+  '🤣 Sepertinya kamu harus mengganti nama kontakmu di HP-ku menjadi "Penyebab Senyum Mendadak". Soalnya setiap namamu muncul, bibirku langsung tersenyum sendiri. Kalau ada yang bertanya kenapa aku senyum-senyum, ya salahkan saja kamu! 😂',
+
+  '🌷 Aku suka caramu membuat hal sederhana terasa istimewa. Bahkan obrolan nggak penting sekalipun bisa menjadi momen yang ingin aku ulang. Ternyata bahagia itu nggak harus mahal, terkadang cukup kamu, aku, dan percakapan absurd yang nggak ada ujungnya. 🥰',
+
+  '😚 Kalau aku punya mesin waktu, aku nggak akan menggunakannya untuk mengubah masa lalu. Aku justru ingin mengulang momen pertama kali mengenalmu, supaya bisa merasakan lagi bagaimana rasanya jatuh hati kepada orang yang sekarang menjadi kesayanganku. 💞',
+
+  '🐣 Aku ingin mengajukan komplain kepada kamu. Sejak kapan kamu boleh membuat seseorang sekangen ini? Belum juga lama berpisah, rasanya sudah ingin bertemu lagi. Tolong segera bertanggung jawab dengan memberikan satu pelukan panjang! 🤗',
+
+  '💝 Kamu nggak perlu menjadi orang paling sempurna di dunia, karena aku juga bukan manusia sempurna. Kita cukup menjadi dua manusia yang kadang lucu, kadang menyebalkan, kadang salah paham, tetapi tetap mau saling memahami. Asalkan jangan sama-sama keras kepala, nanti siapa yang mengalah? 😂',
+
+  '🥹 Aku suka ketika kamu tertawa lepas. Rasanya seperti melihat matahari muncul setelah hujan panjang. Jadi kalau suatu hari aku melakukan hal konyol hanya untuk membuatmu tertawa, jangan heran. Harga diri boleh turun sedikit, yang penting senyummu naik! 🤣💗',
+
+  '💌 Kalau rindu bisa diukur, mungkin rinduku sudah melewati batas maksimal alat ukur. Kalau sayang bisa ditimbang, mungkin timbangan sudah menyerah. Dan kalau cinta bisa dihitung, kalkulatorku pasti sudah minta pensiun karena kamu! 😂❤️',
+
+  '🧁 Aku ingin menjadi orang yang kamu cari ketika sedang bahagia maupun sedih. Tapi ada satu syarat tambahan: kalau sedang makan enak, jangan lupa ajak aku juga. Aku ingin menjadi pasangan yang romantis sekaligus teman menghabiskan makananmu! 🤭',
+
+  '🌙 Aku nggak tahu apakah aku bisa menjadi orang paling hebat dalam hidupmu, tetapi aku ingin menjadi orang yang selalu berusaha membuatmu merasa berharga. Dan kalau kamu sedang merasa kurang percaya diri, tenang saja, aku siap menjadi penggemar nomor satumu dengan tepuk tangan paling heboh! 👏💕',
+
+  '😆 Katanya cinta itu buta, tetapi cintaku kepadamu sepertinya punya mata yang sangat tajam. Soalnya aku bisa melihat semua kebiasaan kecilmu, bahkan kebiasaan menyebalkan yang kadang kamu sembunyikan. Tenang, semuanya tetap aku sayang, meskipun kadang ingin aku laporkan ke pihak berwajib! 🤣',
+
+  '🎀 Aku ingin mengoleksi banyak hal bersamamu: foto-foto lucu, cerita memalukan, kenangan indah, dan momen-momen kecil yang mungkin suatu hari membuat kita tertawa ketika mengingatnya. Pokoknya aku ingin punya album kehidupan yang isinya banyak sekali cerita tentang kita. 💗',
+
+  '🥰 Kalau suatu hari kamu bertanya apakah aku masih menyayangimu, jawabanku tetap iya. Bahkan kalau kamu bertanya seratus kali, aku akan menjawab seratus kali juga. Walaupun setelah pertanyaan ke-101, mungkin aku akan menjawab sambil membawa papan bertuliskan: "MASIH SAYANG, SAYANGKU!" 😂',
+
+  '🐼 Kamu itu seperti boneka kesayangan, rasanya ingin selalu dekat, ingin dipeluk, dan kadang ingin dicubit karena terlalu menggemaskan. Bedanya, kamu bisa membalas cubitanku, jadi aku harus berhati-hati agar tidak kalah dalam pertandingan manja! 🤣',
+
+  '💞 Aku berharap kita selalu punya waktu untuk saling menggoda, saling bercerita, dan saling membuat tertawa. Karena aku nggak ingin hubungan kita hanya dipenuhi kata-kata romantis, tetapi juga dipenuhi tawa yang membuat kita lupa sejenak pada beratnya dunia. 🫂',
+
+  '🍒 Kalau kamu merasa hari ini kurang menyenangkan, sini aku kasih sedikit rayuan. Kamu itu tetap cantik atau tampan meskipun rambut berantakan, tetap menggemaskan meskipun sedang ngambek, dan tetap menjadi favoritku meskipun sedang banyak maunya. Nah, sekarang senyum dulu, dong! 😘',
+
+  '😂 Aku kadang iri dengan HP-ku. Dia bisa melihat fotomu kapan saja, bisa menyimpan banyak kenanganmu, bahkan bisa menerima pesan darimu lebih cepat daripada aku. Tapi tenang, HP-ku hanya tempat menyimpan fotomu, sedangkan tempat paling istimewa untukmu tetap ada di hatiku! ❤️',
+
+  '🌻 Aku ingin terus mengenalmu, bahkan ketika rambut kita nanti mulai berubah warna dan langkah kita tidak secepat sekarang. Aku ingin tetap bisa menggoda kamu, mengajakmu tertawa, dan bilang bahwa kamu masih menjadi orang paling manis di mataku. Walaupun mungkin nanti kita sudah harus pakai kacamata untuk membaca pesan cinta! 🤓💗',
+
+  '🥺 Jangan pernah berpikir bahwa kamu harus selalu terlihat bahagia di depanku. Kamu boleh mengeluh, boleh menangis, boleh bercerita tentang hari yang buruk. Aku nggak akan meminta kamu selalu tersenyum. Tapi kalau sudah selesai menangis, izinkan aku mencoba membuatmu tertawa lagi dengan lelucon recehku. 🤗',
+
+  '💍 Kalau cinta adalah sebuah perjalanan, aku nggak ingin hanya menikmati bagian jalannya yang mulus. Aku juga ingin tetap berjalan bersamamu ketika ada tanjakan, hujan, dan jalan yang berliku. Walaupun kalau tersesat, kita harus sepakat tidak saling menyalahkan dan segera mencari jalan sambil tetap bergandengan tangan. 😂❤️',
+
+  '🎂 Sayangku, aku cuma ingin kamu tahu bahwa kehadiranmu adalah salah satu hal yang paling aku syukuri. Terima kasih sudah menjadi orang yang bisa membuatku tersenyum, tertawa, kesal, rindu, dan jatuh cinta berkali-kali dalam waktu yang bersamaan. Tetaplah menjadi dirimu sendiri, ya. Jangan terlalu berubah, karena aku sudah terlanjur jatuh cinta dengan versi kamu yang sekarang. Tapi kalau mau berubah, berubah jadi semakin sayang sama aku juga boleh! 🤣🥰💗'
 ];
 
 const LOVE_QUEST_STORAGE = 'birthday_love_quest_v1';

@@ -42,8 +42,8 @@ export const STORY_MEDIA = Object.freeze({
   ]
 });
 
+/** Nomor tujuan ada di js/config/private-config.js (tidak ikut di-commit). */
 export const WA_CONFIG = Object.freeze({
-  number: '6281276886123',
   message: 'Makasih banyak ya Sayank buat kejutannya! Luv you too! ❤️'
 });
 

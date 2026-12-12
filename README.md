@@ -44,6 +44,10 @@ Birthday-Story/
 
 Tanggal pembukaan saat ini diatur ke **15 Desember 2026 pukul 00.00 waktu lokal perangkat pengunjung**.
 
+## Konfigurasi privat
+
+Salin `js/config/private-config.example.js` menjadi `js/config/private-config.js`, lalu isi nomor WhatsApp. File ini diabaikan git. Jika situs di-hosting (mis. GitHub Pages), file ini harus ikut diunggah ke hosting secara manual.
+
 ## Penyimpanan foto
 
 Foto selfie masih disimpan pada `localStorage` dengan key `birthdaySelfies`. Modul penyimpanan sudah dipisahkan agar migrasi ke IndexedDB dapat dilakukan pada tahap berikutnya. Foto tersimpan hanya pada browser/perangkat yang sama.

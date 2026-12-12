@@ -1,0 +1,48 @@
+/* ROOM NAVIGATION - DI BAWAH CARD */
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  position:relative;
+  left:auto;
+  bottom:auto;
+  transform:none;
+  width:calc(100% - 56px);
+  max-width:440px;
+  margin:12px auto 0;
+  z-index:10;
+  box-sizing:border-box;
+  flex-shrink:0;
+}
+
+.nav.hidden{display:none}
+
+.nav .btn{
+  flex:0 1 150px;
+  min-width:0;
+  min-height:40px;
+  padding:10px 16px;
+  font-size:11px;
+}
+
+/* TAMPILAN HP */
+@media(max-width:480px){
+  .nav{
+    width:calc(100% - 28px);
+    gap:10px;
+  }
+
+  .nav .btn{
+    min-height:46px;
+  }
+}
+
+
+/* SEMBUNYIKAN NAVIGASI GLOBAL DI ANAK ROOM 1 */
+body:has(#wishMessageView:not([hidden])) #roomNav,
+body:has(#wishMessageEditor:not([hidden])) #roomNav {
+  display: none !important;
+}
+
+

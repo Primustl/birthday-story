@@ -1,0 +1,184 @@
+
+/* =====================================
+   ROOM 0 - FIXED RESPONSIVE COVER
+   ===================================== */
+
+/* KUNCI HALAMAN SAAT ROOM 0 AKTIF */
+html:has(.room-cover.active),
+body:has(.room-cover.active){
+  width:100%;
+  height:100%;
+  overflow:hidden;
+}
+
+/* AREA APLIKASI */
+.app:has(.room-cover.active){
+  width:min(100%,620px);
+  height:100vh;
+  height:100svh;
+  min-height:0;
+  padding:6px 16px 12px;
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+}
+
+/* AREA MAIN */
+.app:has(.room-cover.active) main{
+  flex:1 1 auto;
+  min-height:0;
+  width:100%;
+  display:flex;
+  flex-direction:column;
+}
+
+/* RAPATKAN AREA ATAS */
+.app:has(.room-cover.active) .topbar{
+  top:0;
+  margin-bottom:0;
+}
+
+/* POSISI COVER */
+.room-cover.active{
+  display:flex;
+  flex:1 1 auto;
+  width:100%;
+  min-height:0;
+  padding:35px 0 0;
+  align-items:stretch;
+  justify-content:center;
+}
+
+/* KARTU COVER */
+.room-cover .card{
+  position:relative;
+  flex:1 1 auto;
+  width:100%;
+  height:100%;
+  min-height:0;
+  max-height:100%;
+  box-sizing:border-box;
+  margin:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:clamp(14px,3vh,30px)
+          clamp(16px,4vw,26px);
+}
+
+/* ISI COVER */
+.room-cover .content{
+  width:100%;
+  text-align:center;
+}
+
+/* JUDUL KECIL + BORDER */
+.room-cover .eyebrow{
+  display:table;
+  width:auto;
+  max-width:100%;
+  margin:0 auto clamp(8px,1.5vh,13px);
+  font-size:30px;
+  transform:translateY(-20px);
+  border-bottom:1px solid var(--shine);
+  padding-bottom:8px;
+}
+
+/* FOTO PROFIL */
+.room-cover .profile{
+  width:clamp(60px,11vh,104px);
+  height:clamp(60px,11vh,104px);
+  margin:clamp(8px,2vh,22px) auto;
+}
+
+/* JUDUL UTAMA */
+.room-cover .hero-title{
+  font-size:clamp(40px,10vw,76px);
+  line-height:.9;
+}
+
+/* PEMBATAS */
+.room-cover .divider{
+  margin:clamp(10px,2vh,22px) auto;
+}
+
+/* SUBTITLE */
+.room-cover .subtitle{
+  margin-top:0;
+  font-size:clamp(12px,2.5vw,14px);
+  line-height:1.6;
+}
+
+/* COUNTDOWN */
+.room-cover .countdown{
+  margin:clamp(10px,2vh,20px) 0;
+  gap:8px;
+}
+
+.room-cover .time{
+  padding:clamp(8px,1.5vh,12px) 5px;
+}
+
+.room-cover .time b{
+  font-size:clamp(21px,4vw,27px);
+}
+
+/* HP KECIL */
+@media(max-width:380px){
+  .love-letter{
+    height:calc(100svh - 500px);
+    min-height:0;
+    max-height:none;
+    padding:18px 13px;
+  }
+
+  .love-letter h3{
+    font-size:23px;
+  }
+
+  .room-cover .hero-title{
+    font-size:40px;
+  }
+
+  .room-cover .countdown{
+    gap:5px;
+  }
+}
+
+/* LAYAR PENDEK */
+@media(max-height:650px){
+  .room-cover .card{
+    padding:10px 18px;
+  }
+
+  .room-cover .profile{
+    width:54px;
+    height:54px;
+    margin:6px auto;
+  }
+
+  .room-cover .divider{
+    margin:8px auto;
+  }
+
+  .room-cover .countdown{
+    margin:8px 0;
+  }
+}
+
+/* HP LANDSCAPE */
+@media(max-height:500px) and (orientation:landscape){
+  .room-cover .hero-title{
+    font-size:36px;
+  }
+
+  .room-cover .profile{
+    width:44px;
+    height:44px;
+    margin:4px auto;
+  }
+
+  .room-cover .card{
+    padding:8px 16px;
+  }
+}

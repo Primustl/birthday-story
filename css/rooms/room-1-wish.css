@@ -1,0 +1,1179 @@
+/* =====================================
+   ROOM 1 - MAKE A WISH
+   ===================================== */
+
+/* DINONAKTIFKAN: @import di tengah file tidak pernah bekerja di browser. Lihat catatan Bagian 3.
+   @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Great+Vibes&display=swap'); */
+
+
+/* =====================================
+   1. PENGATURAN HALAMAN DAN CARD
+   ===================================== */
+
+html:has(.room[data-room="1"].active),
+body:has(.room[data-room="1"].active){
+  width:100%;
+  height:100%;
+  overflow:hidden;
+}
+
+.app:has(.room[data-room="1"].active){
+  width:min(100%,620px);
+  height:100vh;
+  height:100svh;
+  min-height:0;
+  padding:6px 16px 12px;
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+}
+
+.app:has(.room[data-room="1"].active) main{
+  flex:1 1 auto;
+  min-height:0;
+  width:100%;
+  display:flex;
+  flex-direction:column;
+}
+
+.app:has(.room[data-room="1"].active) .topbar{
+  top:0;
+  margin-bottom:0;
+}
+
+.room[data-room="1"].active{
+  display:flex;
+  flex:1 1 auto;
+  width:100%;
+  min-height:0;
+ padding:35px 0 0;
+  align-items:stretch;
+  justify-content:center;
+}
+
+.room[data-room="1"] .card{
+  position:relative;
+  flex:1 1 auto;
+  width:100%;
+  height:auto;
+  min-height:0;
+  max-height:520;
+  margin:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:clamp(14px,3vh,30px) clamp(16px,4vw,26px);
+  box-sizing:border-box;
+}
+
+
+/* =====================================
+   2. TAMPILAN UTAMA MAKE A WISH
+   ===================================== */
+
+.room[data-room="1"] #wishMainView .section-kicker{
+  text-align:center;
+  transform:translateY(40px);
+  font-size:30px;
+}
+
+.room[data-room="1"] #wishMainView .section-title{
+  transform:translateY(30px);
+  font-size:25px;
+  display:table;
+  width:auto;
+  max-width:100%;
+  margin-left:auto;
+  margin-right:auto;
+  border-bottom:1px solid var(--shine);
+  padding-bottom:10px;
+}
+
+.room[data-room="1"] #wishMainView .section-copy{
+  transform:translateY(20px);
+  font-size:13px;
+  line-height:1.7;
+  text-align:justify;
+}
+
+.room[data-room="1"] .wish{
+  width:clamp(150px,24vh,190px);
+  height:clamp(150px,24vh,190px);
+  margin:clamp(14px,3vh,25px) auto;
+  transform:translateX(0) translateY(10px);
+}
+
+/* TEKS PETUNJUK */
+.room[data-room="1"] #wishMainView .wish-hint{
+  transform:translateY(-110px);
+  font-size:14px;
+}
+
+/* TOMBOL AKSI */
+.room[data-room="1"] #wishMainView .actions{
+  transform:translateY(-25px);
+  gap:12px;
+  width:100%;
+  justify-content:center;
+}
+
+.room[data-room="1"] #wishMainView .actions .btn{
+  font-size:14px;
+}
+
+
+/* =====================================
+   anak room buat pesan. KOLEKSI PESAN - FULLSCREEN
+   ===================================== */
+
+.room[data-room="1"] #wishMessageView[hidden],
+.room[data-room="1"] #wishMessageEditor[hidden]{
+  display:none !important;
+}
+
+.room[data-room="1"] #wishMessageView{
+  position:fixed;
+  inset:0;
+  z-index:1000;
+
+  width:100%;
+  height:100vh;
+  height:100dvh;
+  min-height:0;
+
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+
+  padding:65px 18px 30px;
+  box-sizing:border-box;
+
+  overflow-x:hidden;
+  overflow-y:auto;
+  -webkit-overflow-scrolling:touch;
+  overscroll-behavior-y:contain;
+}
+
+/* JUDUL KOLEKSI */
+
+/* JUDUL KOLEKSI */
+
+.room[data-room="1"] .wish-message-heading{
+  width:100%;
+  flex-shrink:0;
+  text-align:center;
+  margin:20px 0 0;
+}
+
+.room[data-room="1"] #wishMessageView .section-kicker{
+  margin:0 0 8px;
+  text-align:center;
+  color:#ffb5ca;
+  font-size:20px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+}
+
+.room[data-room="1"] #wishMessageView .section-title{
+  width:100%;
+  margin:0 auto 8px;
+  padding:0 0 10px;
+
+  color:#ffffff;
+  font-family:'Great Vibes',cursive;
+  font-size:clamp(18px,5vw,28px);
+  font-weight:400;
+  line-height:1.25;
+  text-align:center;
+
+  border-bottom:1px solid var(--shine);
+}
+
+.room[data-room="1"] #wishMessageView .section-copy{
+  max-width:420px;
+  margin:0 auto;
+
+  color:#15c5d1;
+  font-size:12px;
+  line-height:1.7;
+  text-align:center;
+}
+
+
+/* =====================================
+   4. TOOLBAR KOLEKSI
+   ===================================== */
+
+/* =====================================
+   4. TOOLBAR KOLEKSI
+   ===================================== */
+
+.room[data-room="1"] .wish-message-toolbar{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  width:100%;
+  margin:16px 0 14px;
+  flex-shrink:0;
+}
+
+.room[data-room="1"] #wishMessageAdd{
+  min-height:40px;
+  padding:9px 16px;
+
+  border:1px solid rgba(255,190,210,.45);
+  border-radius:30px;
+
+  background:linear-gradient(135deg,#b94e78,#8d315d);
+  color:#fff5f8;
+
+  font-family:'DM Sans',sans-serif;
+  font-size:12px;
+  font-weight:600;
+
+  box-shadow:0 5px 18px rgba(0,0,0,.2);
+  transition:.25s ease;
+}
+
+.room[data-room="1"] #wishMessageAdd:hover{
+  box-shadow:0 7px 22px rgba(255,157,184,.25);
+  filter:brightness(1.1);
+}
+
+.room[data-room="1"] #wishMessageAdd:active{
+  transform:scale(.96);
+}
+/* =====================================
+   5. GRID KARTU PESAN
+   ===================================== */
+
+.room[data-room="1"] .wish-message-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  grid-auto-rows:minmax(210px,auto);
+  align-content:start;
+
+  gap:16px;
+
+  width:100%;
+  min-width:0;
+  flex:0 0 auto;
+  min-height:auto;
+
+  overflow:visible;
+
+  padding:12px 5px 25px;
+  box-sizing:border-box;
+}
+
+/* KARTU KOSONG */
+
+.room[data-room="1"] .wish-message-grid .empty{
+  grid-column:1/-1;
+  padding:35px 15px;
+
+  border:1px dashed rgba(255,170,200,.35);
+  border-radius:18px;
+
+  color:#e3b5c8;
+  font-family:'Caveat',cursive;
+  font-size:20px;
+  line-height:1.5;
+  text-align:center;
+}
+
+/*
+
+
+/* =====================================
+   6. DESAIN KARTU PASTEL
+   ===================================== */
+
+/* DASAR KARTU */
+
+.room[data-room="1"] .wish-message-card{
+  --note-bg:#fff0d9;
+
+  position:relative;
+  isolation:isolate;
+
+  width:100%;
+  height:210px;
+  min-height:210px;
+  max-height:210px;
+  min-width:0;
+
+  padding:27px 13px 12px;
+
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  justify-content:flex-start;
+  gap:7px;
+
+  box-sizing:border-box;
+  overflow:hidden;
+
+  border:1px solid rgba(255,255,255,.65);
+  border-radius:5px 4px 6px 3px;
+
+  background:var(--note-bg);
+  color:#563b43;
+
+  box-shadow:
+    0 3px 8px rgba(0,0,0,.12),
+    0 9px 20px rgba(0,0,0,.10),
+    inset 0 1px 0 rgba(255,255,255,.65);
+
+  transform:rotate(-1.5deg);
+
+  transition:
+    transform .3s ease,
+    box-shadow .3s ease;
+}
+
+/* VARIASI WARNA */
+
+.room[data-room="1"] .wish-message-card:nth-child(4n+1){
+  --note-bg:#ffe4e5;
+  transform:rotate(-1.5deg);
+}
+
+.room[data-room="1"] .wish-message-card:nth-child(4n+2){
+  --note-bg:#fff0d9;
+  transform:rotate(1.3deg);
+}
+
+.room[data-room="1"] .wish-message-card:nth-child(4n+3){
+  --note-bg:#e4f0e5;
+  transform:rotate(-1deg);
+}
+
+.room[data-room="1"] .wish-message-card:nth-child(4n+4){
+  --note-bg:#e5e9f7;
+  transform:rotate(1.6deg);
+}
+
+/* SELOTIP KERTAS */
+
+.room[data-room="1"] .wish-message-card::before{
+  content:"";
+  position:absolute;
+  top:7px;
+  left:50%;
+  z-index:2;
+
+  width:48px;
+  height:14px;
+
+  background:rgba(255,220,180,.65);
+
+  border-left:1px solid rgba(255,255,255,.5);
+  border-right:1px solid rgba(255,255,255,.5);
+
+  transform:translateX(-50%) rotate(-3deg);
+  pointer-events:none;
+}
+
+/* HIASAN HATI */
+
+.room[data-room="1"] .wish-message-card::after{
+  content:"♥";
+
+  position:absolute;
+  top:15px;
+  right:11px;
+
+  color:rgba(183,87,112,.35);
+  font-size:17px;
+  line-height:1;
+
+  pointer-events:none;
+}
+
+/* NAMA / JUDUL */
+
+.room[data-room="1"] .wish-message-card h3{
+  flex:0 0 38px;
+
+  width:100%;
+  height:38px;
+  min-width:0;
+
+  margin:4px 0 0;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  color:#704854;
+
+  font-family:'Great Vibes',cursive;
+  font-size:24px;
+  font-weight:400;
+  line-height:1.2;
+  text-align:center;
+
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+/* SEMBUNYIKAN PREVIEW ISI PESAN */
+
+.room[data-room="1"] .wish-message-card .wish-message-preview{
+  display:none !important;
+}
+
+/* SEMBUNYIKAN PARAGRAF PESAN LAIN */
+
+.room[data-room="1"] .wish-message-card > p:not(.wish-message-date){
+  display:none !important;
+}
+
+/* TANGGAL */
+
+.room[data-room="1"] .wish-message-card .wish-message-date{
+  flex:0 0 18px;
+
+  width:100%;
+  height:18px;
+  min-width:0;
+
+  margin:0;
+
+  color:#a17d83;
+
+  font-family:'DM Sans',sans-serif;
+  font-size:9px;
+  font-weight:500;
+  line-height:18px;
+  text-align:center;
+
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+/* =====================================
+   AREA TOMBOL
+   ===================================== */
+
+.room[data-room="1"] .wish-message-card .actions,
+.room[data-room="1"] .wish-message-card .wish-message-actions{
+  flex:0 0 30px;
+
+  width:100%;
+  height:30px;
+  min-height:30px;
+
+  margin-top:auto;
+  padding:0;
+
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+
+  box-sizing:border-box;
+}
+
+/* SEMUA TOMBOL */
+
+.room[data-room="1"] .wish-message-card button{
+  position:static !important;
+
+  flex:0 1 74px;
+
+  width:74px;
+  min-width:0;
+  max-width:calc(50% - 4px);
+
+  height:27px;
+  min-height:27px;
+
+  margin:0;
+  padding:4px 5px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  box-sizing:border-box;
+
+  border:1px solid rgba(150,112,100,.22);
+  border-radius:20px;
+
+  background:rgba(255,255,255,.65);
+  color:#704854;
+
+  font-family:'DM Sans',sans-serif;
+  font-size:9px;
+  font-weight:600;
+  line-height:1;
+
+  white-space:nowrap;
+  cursor:pointer;
+
+  transition:
+    background .25s ease,
+    transform .25s ease,
+    box-shadow .25s ease;
+}
+/* KEDUA TOMBOL - TENGAH DAN TIDAK KELUAR KARTU */
+.room[data-room="1"] .wish-message-card button{
+  position:absolute !important;
+  bottom:13px !important;
+
+  width:76px;
+  max-width:calc(50% - 12px);
+  min-width:0;
+  height:28px;
+
+  padding:5px 4px;
+  box-sizing:border-box;
+  margin:0 !important;
+}
+
+/* BACA PESAN */
+.room[data-room="1"] .wish-message-card button:nth-of-type(1){
+  left:calc(50% - 5px) !important;
+  transform:translateX(-100%);
+}
+
+/* HAPUS */
+.room[data-room="1"] .wish-message-card button:nth-of-type(2){
+  left:calc(50% + 5px) !important;
+  transform:none;
+}
+
+/* =====================================
+   HOVER
+   ===================================== */
+
+@media(hover:hover){
+
+  .room[data-room="1"] .wish-message-card:hover{
+    transform:rotate(0) translateY(-2px) scale(1.025);
+    z-index:3;
+
+    box-shadow:
+      0 8px 16px rgba(0,0,0,.16),
+      0 14px 26px rgba(0,0,0,.12);
+  }
+
+  .room[data-room="1"] .wish-message-card button:hover{
+  background:#fff;
+  box-shadow:0 3px 8px rgba(0,0,0,.08);
+}
+}
+
+/* EFEK TEKAN - POSISI TOMBOL TETAP */
+.room[data-room="1"] .wish-message-card button:active{
+  transform:translateX(-100%) !important;
+  transition:none !important;
+  animation:none !important;
+  filter:none !important;
+}
+/* AKSESIBILITAS */
+
+@media(prefers-reduced-motion:reduce){
+
+  .room[data-room="1"] .wish-message-card,
+  .room[data-room="1"] .wish-message-card button{
+    transition:none;
+  }
+}
+
+
+/* =====================================
+   7. TOMBOL KEMBALI - DI BAWAH KONTEN
+   ===================================== */
+
+/* =====================================
+   7. TOMBOL KEMBALI - SETELAH KOLEKSI
+   ===================================== */
+
+.room[data-room="1"] .wish-message-footer{
+  position:static !important;
+  display:flex !important;
+  justify-content:center;
+  width:100%;
+  margin:24px auto 20px;
+  padding:0 0 20px;
+  clear:both;
+}
+
+.room[data-room="1"] #wishMessageBack{
+  position:static !important;
+  inset:auto !important;
+  transform:none !important;
+
+  display:block !important;
+  width:180px;
+  min-height:42px;
+  margin:0 auto;
+  padding:9px 20px;
+  box-sizing:border-box;
+
+  border:1px solid rgba(185,217,252,.35);
+  border-radius:25px;
+  background:rgba(14,32,56,.95);
+  color:#fff;
+
+  font-family:'DM Sans',sans-serif;
+  font-size:12px;
+  font-weight:600;
+
+  cursor:pointer;
+  transition:background .25s ease;
+}
+
+.room[data-room="1"] #wishMessageBack:hover{
+  background:rgba(25,58,97,.98);
+}
+/* =====================================
+   8. EDITOR PESAN FULLSCREEN
+   ===================================== */
+
+.room[data-room="1"] #wishMessageEditor{
+  position:fixed;
+  inset:0;
+  z-index:1100;
+
+  width:100%;
+  height:100vh;
+  height:100svh;
+  height:100dvh;
+
+  min-width:0;
+  min-height:0;
+
+  display:flex;
+  flex-direction:column;
+  gap:0;
+
+  margin:0;
+  padding:0;
+
+  overflow:hidden;
+  box-sizing:border-box;
+
+  background:#2a0e1f;
+  color:#fff0f4;
+
+  animation:wishMessageEnter .3s ease both;
+}
+/* =====================================
+   9. HEADER EDITOR
+   ===================================== */
+
+.room[data-room="1"] .wish-message-editor-header{
+  position:relative;
+
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+  align-items:center;
+
+  width:100%;
+  min-width:0;
+  height:62px;
+  min-height:62px;
+  flex:0 0 62px;
+
+  gap:4px;
+  padding:0 10px;
+
+  background:#3b1429;
+  border-bottom:1px solid rgba(255,170,200,.2);
+  box-sizing:border-box;
+}
+
+/* TOMBOL KEMBALI */
+
+.room[data-room="1"] #wishEditorBack{
+  justify-self:start;
+
+  width:auto;
+  min-width:0;
+  padding:8px 8px;
+
+  border:0;
+  border-radius:20px;
+  background:transparent;
+
+  color:#ffe8ef;
+  font-family:'DM Sans',sans-serif;
+  font-size:11px;
+  white-space:nowrap;
+}
+
+/* JUDUL HEADER */
+
+.room[data-room="1"] .wish-editor-heading{
+  justify-self:center;
+
+  margin:0;
+  min-width:0;
+
+  color:#ffb5ca;
+  font-family:'Great Vibes',cursive;
+  font-size:22px;
+  text-align:center;
+  white-space:nowrap;
+}
+
+/* AREA TOMBOL SIMPAN DAN HAPUS */
+
+.room[data-room="1"] .wish-editor-actions{
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  gap:5px;
+
+  min-width:0;
+}
+
+/* TOMBOL SIMPAN */
+
+.room[data-room="1"] #wishMessageSave{
+  padding:8px 10px;
+
+  border:1px solid rgba(255,190,210,.35);
+  border-radius:20px;
+
+  background:#a63d68;
+  color:#fff;
+
+  font-family:'DM Sans',sans-serif;
+  font-size:11px;
+  font-weight:600;
+  white-space:nowrap;
+}
+
+/* TOMBOL HAPUS */
+
+.room[data-room="1"] #wishMessageDelete{
+  flex:0 0 32px;
+
+  width:32px;
+  height:32px;
+  padding:0;
+
+  border:1px solid rgba(255,120,140,.3);
+  border-radius:50%;
+
+  background:rgba(255,100,120,.12);
+  color:#ff9ca8;
+
+  font-size:15px;
+  cursor:pointer;
+}
+
+.room[data-room="1"] #wishMessageDelete[hidden]{
+  display:none !important;
+}
+
+/* TRANSISI */
+
+.room[data-room="1"] #wishEditorBack,
+.room[data-room="1"] #wishMessageSave,
+.room[data-room="1"] #wishMessageDelete{
+  transition:.25s ease;
+}
+
+/* HOVER */
+
+.room[data-room="1"] #wishEditorBack:hover{
+  background:rgba(255,255,255,.1);
+}
+
+.room[data-room="1"] #wishMessageSave:hover{
+  filter:brightness(1.15);
+  transform:translateY(-1px);
+}
+
+.room[data-room="1"] #wishMessageDelete:hover{
+  background:rgba(255,100,120,.25);
+}
+/* =====================================
+   10. KERTAS SURAT
+   ===================================== */
+
+.room[data-room="1"] .wish-message-paper{
+  position:relative;
+
+  width:calc(100% - 12px);
+  max-width:none;
+
+  flex:1 1 0;
+  min-width:0;
+  min-height:0;
+  height:0;
+
+  margin:6px auto 6px;
+  padding:25px 16px 22px 43px;
+
+  overflow-y:auto;
+  overflow-x:hidden;
+  overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+
+  border-radius:3px;
+  border:1px solid #e6d4c0;
+
+  background:
+    linear-gradient(
+      to right,
+      transparent 0,
+      transparent 29px,
+      rgba(220,105,115,.65) 30px,
+      rgba(220,105,115,.65) 31px,
+      transparent 32px
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      #fff9ed 0,
+      #fff9ed 31px,
+      #d9e0e9 32px,
+      #d9e0e9 33px
+    );
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,.25),
+    inset 0 0 25px rgba(190,150,110,.08);
+
+  box-sizing:border-box;
+}
+
+/* INPUT SURAT */
+
+.room[data-room="1"] .wish-message-title,
+.room[data-room="1"] .wish-message-sender,
+.room[data-room="1"] .wish-message-input{
+  display:block;
+  width:100%;
+
+  border:0;
+  outline:none;
+  border-radius:0;
+
+  background:transparent;
+  color:#493b35;
+
+  box-sizing:border-box;
+}
+
+/* JUDUL SURAT */
+
+.room[data-room="1"] .wish-message-title{
+  min-height:45px;
+  margin:0 0 8px;
+  padding:0;
+
+  font-family:'Great Vibes',cursive;
+  font-size:32px;
+  font-weight:400;
+  line-height:1.4;
+}
+
+/* NAMA PENGIRIM */
+
+.room[data-room="1"] .wish-message-sender{
+  min-height:35px;
+  margin:0 0 12px;
+  padding:0;
+
+  font-family:'Caveat',cursive;
+  font-size:21px;
+  font-weight:600;
+}
+
+/* ISI SURAT */
+
+.room[data-room="1"] .wish-message-input{
+  min-height:550px;
+  height:550px;
+  padding:0;
+
+  resize:none;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+
+  font-family:'Caveat',cursive;
+  font-size:21px;
+  line-height:33px;
+}
+
+/* PLACEHOLDER */
+
+.room[data-room="1"] .wish-message-title::placeholder,
+.room[data-room="1"] .wish-message-sender::placeholder,
+.room[data-room="1"] .wish-message-input::placeholder{
+  color:#a99a8d;
+  opacity:1;
+}
+
+/* COUNTER */
+
+.room[data-room="1"] .wish-message-counter{
+  margin:10px 0 0;
+
+  color:#8d7c70;
+  font-family:'DM Sans',sans-serif;
+  font-size:10px;
+  text-align:right;
+}
+/* =====================================
+   11. ANIMASI
+   ===================================== */
+
+@keyframes wishMessageEnter{
+  from{
+    opacity:0;
+    transform:translateY(12px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* AKSESIBILITAS ANIMASI */
+
+@media(prefers-reduced-motion:reduce){
+  .room[data-room="1"] #wishMessageEditor{
+    animation:none;
+  }
+}
+
+/* =====================================
+   12. RESPONSIVE HP
+   ===================================== */
+
+/* =====================================
+   HP DAN LAYAR KECIL
+   ===================================== */
+
+@media(max-width:460px){
+
+  /* TAMPILAN DAFTAR PESAN */
+  .room[data-room="1"] #wishMessageView{
+    padding:17px 12px 18px;
+  }
+
+  .room[data-room="1"] .wish-message-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:13px;
+    padding:10px 5px 15px;
+  }
+
+  /* UKURAN CARD PESAN */
+  .room[data-room="1"] .wish-message-card{
+    height:190px;
+    min-height:190px;
+    max-height:190px;
+    padding:23px 10px 12px;
+  }
+
+  .room[data-room="1"] .wish-message-card h3{
+    font-size:22px;
+  }
+
+  .room[data-room="1"] .wish-message-card p{
+    font-size:15px;
+  }
+
+  /* HEADER EDITOR */
+  .room[data-room="1"] .wish-message-editor-header{
+    grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+    padding:0 8px;
+    gap:3px;
+  }
+
+  .room[data-room="1"] .wish-editor-heading{
+    font-size:19px;
+  }
+
+  .room[data-room="1"] #wishEditorBack{
+    padding:7px 5px;
+    font-size:10px;
+  }
+
+  .room[data-room="1"] .wish-editor-actions{
+    gap:4px;
+  }
+
+  .room[data-room="1"] #wishMessageSave{
+    padding:7px 8px;
+    font-size:10px;
+  }
+
+  .room[data-room="1"] #wishMessageDelete{
+    width:30px;
+    height:30px;
+    flex-basis:30px;
+  }
+
+  /* KERTAS SURAT */
+  .room[data-room="1"] .wish-message-paper{
+    width:calc(100% - 12px);
+
+    flex:1 1 0;
+    height:0;
+    min-height:0;
+    max-height:none;
+
+    margin:6px auto;
+    padding:18px 13px 18px 30px;
+
+    overflow-y:auto;
+    overflow-x:hidden;
+    overscroll-behavior:contain;
+    -webkit-overflow-scrolling:touch;
+
+    box-sizing:border-box;
+  }
+
+  /* JUDUL SURAT */
+  .room[data-room="1"] .wish-message-title{
+    font-size:29px;
+  }
+
+  /* NAMA PENGIRIM */
+  .room[data-room="1"] .wish-message-sender{
+    font-size:20px;
+  }
+
+  /* ISI SURAT */
+  .room[data-room="1"] .wish-message-input{
+    font-size:20px;
+    line-height:32px;
+  }
+
+}
+
+
+/* =====================================
+   HP SANGAT KECIL
+   ===================================== */
+
+@media(max-width:350px){
+
+  .room[data-room="1"] #wishMessageView .section-title{
+    font-size:30px;
+  }
+
+  .room[data-room="1"] #wishMessageView .section-copy{
+    font-size:11px;
+  }
+
+  .room[data-room="1"] .wish-message-grid{
+    gap:10px;
+  }
+
+  /* UKURAN CARD HP SANGAT KECIL */
+  .room[data-room="1"] .wish-message-card{
+    height:175px;
+    min-height:175px;
+    max-height:175px;
+    padding:21px 8px 10px;
+  }
+
+  .room[data-room="1"] .wish-message-card h3{
+    font-size:19px;
+  }
+
+  /* HEADER EDITOR */
+  .room[data-room="1"] .wish-editor-heading{
+    font-size:17px;
+  }
+
+  .room[data-room="1"] #wishEditorBack{
+    font-size:9px;
+    padding:7px 3px;
+  }
+
+  .room[data-room="1"] #wishMessageSave{
+    font-size:9px;
+    padding:7px 6px;
+  }
+
+  .room[data-room="1"] .wish-editor-actions{
+    gap:3px;
+  }
+
+  /* KERTAS SURAT */
+  .room[data-room="1"] .wish-message-paper{
+    width:calc(100% - 10px);
+    padding:16px 10px 16px 28px;
+  }
+
+}
+
+
+/* =====================================
+   LAYAR PENDEK
+   ===================================== */
+
+@media(max-height:650px){
+
+  .room[data-room="1"] .card{
+    padding:10px 16px;
+  }
+
+  .room[data-room="1"] .wish{
+    width:140px;
+    height:140px;
+    margin:10px auto;
+  }
+
+  .room[data-room="1"] #wishMainView .section-copy{
+    margin-bottom:12px;
+  }
+
+  .room[data-room="1"] #wishMessageView{
+    padding-top:12px;
+    padding-bottom:12px;
+  }
+
+  .room[data-room="1"] .wish-message-toolbar{
+    margin:10px 0;
+  }
+
+}
+
+
+/* =====================================
+   13. NAVIGASI SAAT MODAL VIDEO TERBUKA
+   ===================================== */
+
+body:has(#modal.show) .nav{
+  display:none;
+}
+
+
+/* =====================================
+   14. FIX HIDDEN
+   ===================================== */
+
+.room[data-room="1"] #wishMainView[hidden],
+.room[data-room="1"] #wishMessageView[hidden],
+.room[data-room="1"] #wishMessageEditor[hidden]{
+  display:none !important;
+}
+
+
+.room[data-room="1"] .wish-message-card .wish-message-open,
+.room[data-room="1"] .wish-message-card .wish-message-open:hover,
+.room[data-room="1"] .wish-message-card .wish-message-open:active,
+.room[data-room="1"] .wish-message-card .wish-message-open:focus,
+.room[data-room="1"] .wish-message-card .wish-message-open:focus-visible{
+  animation:none !important;
+  transition:none !important;
+  translate:none !important;
+  scale:1 !important;
+  box-shadow:none !important;
+}

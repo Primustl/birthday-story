@@ -1,0 +1,100 @@
+/* =====================================
+   GLOBAL PROGRESS BAR
+   ===================================== */
+
+.progress{
+  height:6px;
+  background:rgba(138,192,248,.18);
+  border-radius:9px;
+  overflow:hidden;
+  margin:0 0 18px;
+}
+
+/* PROGRESS TETAP TERLIHAT SAAT SCROLL */
+
+
+#progress{
+  display:block;
+  width:0%;
+  height:100%;
+  background:linear-gradient(90deg,#8AC0F8,#D8E9FF);
+  border-radius:9px;
+  transition:width .4s ease;
+}
+
+/* POSISI PROGRESS SETIAP ROOM */
+.app:has(.room-cover.active) .progress,
+.app:has(.room[data-room="1"].active) .progress,
+.app:has(.room[data-room="2"].active) .progress,
+.app:has(.room[data-room="3"].active) .progress,
+.app:has(.room[data-room="4"].active) .progress,
+.app:has(.room[data-room="5"].active) .progress,
+.app:has(.room[data-room="6"].active) .progress,
+.app:has(.room[data-room="7"].active) .progress{
+  margin-top:0px;
+  margin-bottom:-30px;
+}
+
+/* SAMAKAN POSISI TOPBAR ROOM 3 DAN ROOM 4 DENGAN ROOM 1 */
+.app:has(.room[data-room="3"].active) .topbar,
+.app:has(.room[data-room="4"].active) .topbar{
+  top:0!important;
+  margin-bottom:0;
+}
+/* POSISI PROGRESS ROOM 2 */
+.app:has(.room[data-room="2"].active) .progress{
+  transform:translateY(-34px);
+}
+
+/* POSISI PROGRESS ROOM 3 */
+.app:has(.room[data-room="3"].active) .progress{
+  transform:translateY(-15px);
+  position:relative;
+  z-index:30;
+}
+/* POSISI PROGRESS ROOM 4 */
+.app:has(.room[data-room="4"].active) .progress{
+  transform:translateY(-15px);
+  position:relative;
+  z-index:30;
+}
+
+/* POSISI PROGRESS ROOM 4 */
+.app:has(.room[data-room="4"].active) .progress{
+  transform:translateY(-15px);
+  position:relative;
+  z-index:30;
+}
+/* POSISI PROGRESS ROOM 5 */
+.app:has(.room[data-room="5"].active) .progress{
+  transform:translateY(-32px);
+  position:relative;
+  z-index:30;
+}
+.app:has(.room[data-room="5"].active) .card{
+  transform:translateY(-15px);
+}
+
+/* SAMAKAN TOPBAR ROOM 6 */
+.app:has(.room[data-room="6"].active) .topbar{
+  top:0!important;
+  margin-bottom:0;
+}
+
+/* POSISI PROGRESS ROOM 6 */
+.app:has(.room[data-room="6"].active) .progress{
+  transform:translateY(-16px);
+  position:relative;
+  z-index:30;
+}
+/* SAMAKAN TOPBAR ROOM 7 */
+.app:has(.room[data-room="7"].active) .topbar{
+  top:0!important;
+  margin-bottom:0;
+}
+/* POSISI PROGRESS ROOM 7 */
+.app:has(.room[data-room="7"].active) .progress{
+  transform:translateY(-15px);
+  position:relative;
+  z-index:30;
+}

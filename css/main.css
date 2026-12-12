@@ -1,0 +1,15 @@
+/* Urutan impor = urutan aturan asli. Jangan diubah tanpa menguji. */
+@import url('base/base.css');
+@import url('base/legacy-components.css');
+@import url('components/nav.css');
+@import url('components/progress.css');
+@import url('components/toast.css');
+@import url('base/global-overrides.css');
+@import url('rooms/room-0-cover.css');
+@import url('rooms/room-1-wish.css');
+@import url('rooms/room-2-camera.css');
+@import url('rooms/room-3-gallery.css');
+@import url('rooms/room-4-memories.css');
+@import url('rooms/room-5-love-letter.css');
+@import url('rooms/room-6-love-quest.css');
+@import url('rooms/room-7-final-note.css');

@@ -1,0 +1,16 @@
+# Konfigurasi pribadi (nomor, token, dsb.)
+js/config/private-config.js
+
+# Sistem & editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+
+# Berkas catatan sementara
+*-audit.txt
+*-html.txt
+
+# Cadangan foto asli & dependensi alat
+assets/images/_original/
+node_modules/

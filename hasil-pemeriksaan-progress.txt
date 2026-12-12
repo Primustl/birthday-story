@@ -1,0 +1,1921 @@
+﻿
+  css\base\base.css:12: linear-gradient(150d
+eg,#060E18 0%,#122A48 52%,#091627 100%);colo
+r:var(--cream);font-family:'DM Sans',sans-se
+rif;overflow-x:hidden}
+  css\base\base.css:13:body:before{content:"
+";position:fixed;inset:0;pointer-events:none
+;z-index:-1;background:linear-gradient(120de
+g,transparent 0 44%,rgba(138,192,248,.06) 50
+%,transparent 56%)}
+> css\base\base.css:14:button{font:inherit}b
+utton,a{touch-action:manipulation;text-decor
+ation:none}.app{width:min(100%,620px);margin
+:auto;padding:22px 16px 70px}.topbar{positio
+n:relative!important;top:20px!important;z-in
+dex:20;display:flex;justify-content:flex-end
+;margin-bottom:18px}.music{width:44px;height
+:44px;border:1px solid var(--line);border-to
+p-color:var(--shine);border-radius:50%;backg
+round:rgba(14,32,56,.56);color:var(--champ);
+backdrop-filter:blur(20px);box-shadow:0 12px
+ 30px rgba(3,8,15,.48),inset 0 1px 0 var(--s
+hine);cursor:pointer;font-weight:700;transit
+ion:.25s var(--ease);position:fixed;right:20
+px;bottom:85px;z-index:999}.music:hover{tran
+sform:translateY(-2px);background:rgba(25,58
+,97,.68)}.music.playing{border-color:var(--p
+each);box-shadow:0 0 0 4px rgba(138,192,248,
+.16),0 12px 30px rgba(3,8,15,.48)}.room{disp
+lay:none;min-height:calc(100vh - 70px);align
+-items:center;justify-content:center;padding
+:18px 0}.room.active{display:flex;animation:
+roomIn .7s var(--ease)}
+> css\base\base.css:15:.card{position:relati
+ve;width:100%;padding:38px 26px;border:1px s
+olid var(--line);border-top-color:var(--shin
+e);border-left-color:rgba(185,217,252,.34);b
+order-radius:var(--radius);background:linear
+-gradient(145deg,rgba(28,64,106,.46),rgba(8,
+19,33,.64) 55%,rgba(16,38,66,.50));box-shado
+w:var(--shadow),inset 0 1px 0 var(--shine);o
+verflow:hidden;backdrop-filter:blur(24px) sa
+turate(135%)}.card:before{content:"";positio
+n:absolute;width:260px;height:260px;right:-1
+30px;top:-140px;border-radius:50%;background
+:radial-gradient(circle,rgba(138,192,248,.22
+),transparent 70%);pointer-events:none}.card
+:after{content:"";position:absolute;width:24
+0px;height:240px;left:-130px;bottom:-130px;b
+order-radius:50%;background:radial-gradient(
+circle,rgba(78,137,206,.22),transparent 70%)
+;pointer-events:none}
+> css\base\base.css:16:.content{position:rel
+ative;z-index:2}.eyebrow{margin:0 0 13px;col
+or:var(--champ);font-size:10px;font-weight:7
+00;letter-spacing:.34em;text-transform:upper
+case}.hero-title{margin:0;font-family:'Cormo
+rant Garamond',serif;font-size:clamp(48px,13
+vw,76px);line-height:.86;font-weight:600;let
+ter-spacing:-.035em;color:var(--cream);text-
+shadow:0 8px 34px rgba(3,8,15,.48)}.hero-tit
+le em{display:block;color:var(--peach);font-
+style:italic}.subtitle{margin:18px auto 0;ma
+x-width:430px;color:var(--muted);font-size:1
+4px;line-height:1.75}.divider{width:110px;he
+ight:1px;margin:25px auto;background:linear-
+gradient(90deg,transparent,var(--peach),tran
+sparent)}
+> css\base\base.css:17:.profile{width:104px;
+height:104px;margin:28px auto 22px;border-ra
+dius:50%;padding:4px;background:linear-gradi
+ent(135deg,var(--champ),var(--rose2),var(--r
+ose));box-shadow:0 0 0 7px rgba(138,192,248,
+.14),0 18px 42px rgba(3,8,15,.45);transition
+:.25s var(--ease)}.profile:hover{transform:s
+cale(1.04)}.profile img{width:100%;height:10
+0%;border-radius:50%;object-fit:cover;displa
+y:block;background:#163254;cursor:zoom-in}.c
+ountdown{display:grid;grid-template-columns:
+repeat(4,1fr);gap:8px;margin:24px 0}.time{pa
+dding:12px 5px;border:1px solid var(--line);
+border-top-color:var(--shine);border-radius:
+16px;background:rgba(25,58,97,.36);backdrop-
+filter:blur(14px);box-shadow:inset 0 1px 0 r
+gba(185,217,252,.20)}.time b{display:block;f
+ont-family:'Cormorant Garamond',serif;font-s
+ize:27px;color:var(--cream);line-height:1}.t
+ime span{font-size:8px;letter-spacing:.14em;
+text-transform:uppercase;color:var(--muted);
+font-weight:600}
+> css\base\base.css:18:.btn{border:0;border-
+radius:999px;padding:13px 19px;cursor:pointe
+r;transition:.25s var(--ease);font-weight:70
+0;display:inline-flex;align-items:center;jus
+tify-content:center;gap:8px;font-size:12.5px
+}.btn-primary{color:var(--cream);background:
+linear-gradient(135deg,#2F68A8 0%,#173961 10
+0%);border:1px solid rgba(185,217,252,.34);b
+ox-shadow:0 12px 28px rgba(23,57,97,.38),ins
+et 0 1px 0 rgba(185,217,252,.36)}.btn-second
+ary{color:var(--cream);background:rgba(25,58
+,97,.38);border:1px solid var(--line);backdr
+op-filter:blur(14px);box-shadow:inset 0 1px 
+0 rgba(185,217,252,.22)}.btn-danger{color:va
+r(--champ);background:rgba(10,23,41,.60);bor
+der:1px solid rgba(138,192,248,.28)}.btn:hov
+er{transform:translateY(-2px);filter:brightn
+ess(1.08)}.btn.is-locked{opacity:.88}.action
+s{display:flex;justify-content:center;gap:10
+px;flex-wrap:wrap}.section-title{text-align:
+center;margin:0;font-family:'Cormorant Garam
+ond',serif;font-size:43px;font-weight:600;co
+lor:var(--cream)}.section-kicker{text-align:
+center;color:var(--champ);font-size:10px;fon
+t-weight:700;letter-spacing:.3em;text-transf
+orm:uppercase;margin-bottom:9px}.section-cop
+y{text-align:center;color:var(--muted);line-
+height:1.75;font-size:13px;margin:12px auto 
+25px;max-width:430px}
+  css\base\base.css:19:
+> css\base\global-overrides.css:1:.modal{pos
+ition:fixed;inset:0;background:rgba(3,8,15,.
+90);display:none;align-items:center;justify-
+content:center;padding:20px;z-index:80;backd
+rop-filter:blur(12px)}.modal.show{display:fl
+ex}.modal img,.modal video{max-width:100%;ma
+x-height:88vh;width:auto;height:auto;object-
+fit:contain;border-radius:20px;border:2px so
+lid var(--line);box-shadow:0 30px 80px #0009
+}.modal video{cursor:pointer}.close{position
+:absolute;right:20px;top:18px;border:1px sol
+id var(--line);background:rgba(14,32,56,.85)
+;color:var(--cream);border-radius:50%;width:
+42px;height:42px;cursor:pointer}
+> css\base\global-overrides.css:2:@keyframes
+ roomIn{from{opacity:0;transform:translateY(
+12px)}to{opacity:1;transform:none}}@keyframe
+s flicker{0%,100%{transform:scale(1) rotate(
+-2deg)}50%{transform:scale(1.08) rotate(2deg
+)}}
+> css\base\global-overrides.css:3:@media(min
+-width:700px){.app{padding-top:30px}.card{pa
+dding:50px 46px}.memory-grid{grid-template-c
+olumns:repeat(3,1fr)}.hero-title{font-size:8
+2px}.room{min-height:calc(100vh - 80px)}}
+  css\base\global-overrides.css:4:@media(pre
+fers-reduced-motion:reduce){*{animation-dura
+tion:.01ms!important;transition-duration:.01
+ms!important;scroll-behavior:auto!important}
+}
+  css\base\global-overrides.css:5:
+  css\base\legacy-components.css:1:/* Pering
+atan di atas tombol Mulai Ceritanya */
+  css\base\legacy-components.css:2:.countdow
+n-alert-wrap{width:100%;max-width:400px;marg
+in:0 auto 12px;display:flex;justify-content:
+center;align-items:center;pointer-events:non
+e}
+> css\base\legacy-components.css:3:.countdow
+n-alert{width:100%;padding:11px 16px;border-
+radius:16px;background:linear-gradient(135de
+g,rgba(25,58,97,.92),rgba(11,25,44,.95));bor
+der:1px solid var(--line);border-top-color:v
+ar(--shine);box-shadow:0 14px 32px rgba(3,8,
+15,.48),inset 0 1px 0 rgba(185,217,252,.24);
+backdrop-filter:blur(18px);-webkit-backdrop-
+filter:blur(18px);color:var(--cream);font-si
+ze:12px;line-height:1.55;text-align:center;o
+pacity:0;transform:translateY(8px) translate
+X(0);transition:opacity .28s var(--ease),tra
+nsform .28s var(--ease)}
+> css\base\legacy-components.css:4:.countdow
+n-alert.is-visible{opacity:1;transform:trans
+lateY(0) translateX(0)}
+> css\base\legacy-components.css:5:.countdow
+n-alert.is-sliding-right{opacity:0;transform
+:translateY(0) translateX(68px);transition:o
+pacity .45s ease,transform .45s cubic-bezier
+(.22,1,.36,1)}
+  css\base\legacy-components.css:6:
+  css\base\legacy-components.css:7:.wish{pos
+ition:relative;display:grid;place-items:cent
+er;margin:25px auto;width:190px;height:190px
+;border-radius:50%;overflow:hidden;border:1p
+x solid var(--line);border-top-color:var(--s
+hine);background:radial-gradient(circle at 4
+2% 35%,rgba(138,192,248,.28),rgba(47,104,168
+,.28) 54%,rgba(8,19,33,.54) 86%);backdrop-fi
+lter:blur(16px);box-shadow:inset 0 0 38px rg
+ba(185,217,252,.14),0 24px 56px rgba(3,8,15,
+.45)}
+  css\base\legacy-components.css:8:.wish-tri
+gger{width:100%;height:100%;display:flex;fle
+x-direction:column;align-items:center;justif
+y-content:center;padding:16px;background:non
+e;border:0;color:inherit;cursor:pointer}
+  css\base\legacy-components.css:9:.flame{fo
+nt-size:54px;filter:drop-shadow(0 0 20px rgb
+a(138,192,248,.65));animation:flicker 1.8s i
+nfinite}
+> css\base\legacy-components.css:10:.wish sm
+all{display:block;color:var(--muted);font-si
+ze:10px;font-weight:600;letter-spacing:.16em
+;text-transform:uppercase;margin-top:6px}
+  css\base\legacy-components.css:11:.wish-ci
+rcle-video{display:none;position:absolute;in
+set:0;width:100%;height:100%;object-fit:cove
+r;border-radius:50%;cursor:zoom-in;z-index:3
+;background:#081321}
+  css\base\legacy-components.css:12:.wish.vi
+deo-active .wish-trigger{visibility:hidden;p
+ointer-events:none}
+  css\base\legacy-components.css:13:.wish.vi
+deo-active .wish-circle-video{display:block}
+  css\base\legacy-components.css:14:.wish-hi
+nt{text-align:center;min-height:18px;margin:
+-10px auto 22px;font-size:11px;letter-spacin
+g:.08em;color:var(--muted)}
+  css\base\legacy-components.css:15:
+> css\base\legacy-components.css:16:.camera{
+border-radius:22px;overflow:hidden;border:1p
+x solid var(--line);border-top-color:var(--s
+hine);background:rgba(6,14,24,.78);aspect-ra
+tio:9/16;position:relative}.camera video{wid
+th:100%;height:100%;object-fit:cover;display
+:block}.camera video.is-front{transform:scal
+eX(-1)}.camera-flip{position:absolute;top:14
+px;right:14px;z-index:6;width:42px;height:42
+px;padding:0;border:1px solid var(--line);bo
+rder-top-color:var(--shine);border-radius:50
+%;background:rgba(14,32,56,.62);color:var(--
+cream);backdrop-filter:blur(16px);box-shadow
+:0 10px 24px rgba(3,8,15,.45),inset 0 1px 0 
+rgba(185,217,252,.24);display:inline-flex;al
+ign-items:center;justify-content:center;curs
+or:pointer;transition:.25s var(--ease)}.came
+ra-flip:hover{transform:translateY(-2px);bac
+kground:rgba(25,58,97,.78);border-color:var(
+--peach)}.camera-flip:active{transform:scale
+(.94)}.camera .camera-ui{position:absolute;l
+eft:14px;right:14px;bottom:14px;display:flex
+;justify-content:center;gap:10px}.shutter{wi
+dth:62px;height:62px;border-radius:50%;borde
+r:5px solid var(--champ);background:linear-g
+radient(135deg,#5FA2E8,#23528A);box-shadow:0
+ 0 0 5px rgba(138,192,248,.32),0 10px 24px r
+gba(3,8,15,.48);cursor:pointer}
+  css\base\legacy-components.css:17:
+> css\base\legacy-components.css:18:.selfie-
+preview{margin-top:20px;display:none;padding
+:16px;border-radius:22px;border:1px solid va
+r(--line);border-top-color:var(--shine);back
+ground:linear-gradient(155deg,rgba(28,64,106
+,.46),rgba(8,19,33,.64));backdrop-filter:blu
+r(20px);box-shadow:0 18px 44px rgba(3,8,15,.
+40),inset 0 1px 0 rgba(185,217,252,.20)}
+> css\base\legacy-components.css:19:.selfie-
+preview-label{display:flex;align-items:cente
+r;justify-content:space-between;margin-botto
+m:12px;font-size:11px;font-weight:700;letter
+-spacing:.14em;text-transform:uppercase;colo
+r:var(--champ)}
+  css\base\legacy-components.css:20:.selfie-
+preview img{width:100%;max-height:460px;obje
+ct-fit:contain;border-radius:16px;display:bl
+ock;border:1px solid var(--line);background:
+rgba(6,14,24,.65);cursor:zoom-in}
+  css\base\legacy-components.css:21:
+> css\base\legacy-components.css:22:.story-l
+ist{display:flex;flex-direction:column;gap:1
+6px;margin-top:22px}
+  css\base\legacy-components.css:23:.story-s
+lice{border:1px solid var(--line);border-top
+-color:var(--shine);border-radius:22px;overf
+low:hidden;background:linear-gradient(155deg
+,rgba(28,64,106,.44),rgba(8,19,33,.62));back
+drop-filter:blur(20px);box-shadow:0 18px 42p
+x rgba(3,8,15,.38),inset 0 1px 0 rgba(185,21
+7,252,.18)}
+> css\base\legacy-components.css:24:.story-s
+lice-head{display:flex;align-items:center;ju
+stify-content:space-between;padding:12px 16p
+x;border-bottom:1px solid rgba(138,192,248,.
+20);font-size:11px;color:var(--champ);letter
+-spacing:.12em;text-transform:uppercase;font
+-weight:700}
+  css\base\legacy-components.css:25:.story-s
+lice img{width:100%;max-height:360px;object-
+fit:cover;display:block;cursor:zoom-in}
+  css\base\legacy-components.css:26:.story-s
+lice-foot{padding:14px 16px;display:flex;fle
+x-direction:column;gap:12px}
+  css\base\legacy-components.css:27:.story-s
+lice-caption{margin:0;font-family:'Cormorant
+ Garamond',serif;font-size:20px;line-height:
+1.45;color:var(--cream)}
+  css\base\legacy-components.css:29:.story-s
+lice-actions .btn{flex:1;min-width:120px;pad
+ding:11px 14px}
+  css\base\legacy-components.css:30:
+> css\base\legacy-components.css:31:.media-s
+ubhead{display:flex;align-items:center;gap:1
+0px;margin:24px 0 14px;font-size:10.5px;font
+-weight:700;letter-spacing:.22em;text-transf
+orm:uppercase;color:var(--champ)}
+> css\base\legacy-components.css:32:.media-s
+ubhead:first-of-type{margin-top:6px}
+  css\base\legacy-components.css:33:.media-s
+ubhead:after{content:"";flex:1;height:1px;ba
+ckground:linear-gradient(90deg,rgba(138,192,
+248,.38),transparent)}
+  css\base\legacy-components.css:34:.story-s
+eparator{height:1px;margin:26px 0 22px;backg
+round:linear-gradient(90deg,transparent,rgba
+(185,217,252,.42),rgba(95,162,232,.32),trans
+parent)}
+  css\base\legacy-components.css:35:
+  css\components\nav.css:8:  left:auto;
+  css\components\nav.css:9:  bottom:auto;
+> css\components\nav.css:10:  transform:none
+;
+  css\components\nav.css:11:  width:calc(100
+% - 56px);
+  css\components\nav.css:12:  max-width:440p
+x;
+  css\components\nav.css:13:  margin:12px au
+to 0;
+  css\components\progress.css:1:/* =========
+============================
+> css\components\progress.css:2:   GLOBAL PR
+OGRESS BAR
+  css\components\progress.css:3:   =========
+============================ */
+  css\components\progress.css:4:
+> css\components\progress.css:5:.progress{
+  css\components\progress.css:6:  height:4px
+;
+  css\components\progress.css:7:  background
+:rgba(138,192,248,.18);
+  css\components\progress.css:8:  border-rad
+ius:9px;
+  css\components\progress.css:11:}
+  css\components\progress.css:12:
+> css\components\progress.css:13:/* POSISI P
+ROGRESS SETIAP ROOM */
+> css\components\progress.css:14:.app:has(.r
+oom-cover.active) .progress,
+> css\components\progress.css:15:.app:has(.r
+oom[data-room="1"].active) .progress,
+> css\components\progress.css:16:.app:has(.r
+oom[data-room="2"].active) .progress,
+> css\components\progress.css:17:.app:has(.r
+oom[data-room="3"].active) .progress,
+> css\components\progress.css:18:.app:has(.r
+oom[data-room="4"].active) .progress,
+> css\components\progress.css:19:.app:has(.r
+oom[data-room="5"].active) .progress,
+> css\components\progress.css:20:.app:has(.r
+oom[data-room="6"].active) .progress{
+> css\components\progress.css:21:  margin-to
+p:0px;
+> css\components\progress.css:22:  margin-bo
+ttom:-30px;
+  css\components\progress.css:23:}
+  css\components\progress.css:24:
+  css\components\toast.css:2:.toast{
+  css\components\toast.css:3:  position:fixe
+d;
+> css\components\toast.css:4:  left:50%; top
+:calc(50% - 200px);
+  css\components\toast.css:5:  bottom:auto;
+> css\components\toast.css:6:  transform:tra
+nslateX(-50%) translateY(20px);
+  css\components\toast.css:7:  padding:12px 
+16px;
+  css\components\toast.css:8:  border:1px so
+lid var(--line);
+  css\components\toast.css:9:  border-radius
+:999px;
+  css\components\toast.css:20:.toast.show{
+  css\components\toast.css:21:  opacity:1;
+> css\components\toast.css:22:  transform:tr
+anslateX(-50%) translateY(-12px);
+  css\components\toast.css:23:}
+  css\components\toast.css:24:
+  css\rooms\room-0-cover.css:33:/* RAPATKAN 
+AREA ATAS ROOM 0 */
+  css\rooms\room-0-cover.css:34:.app:has(.ro
+om-cover.active) .topbar{
+> css\rooms\room-0-cover.css:35:  top:0;
+> css\rooms\room-0-cover.css:36:  margin-bot
+tom:0;
+  css\rooms\room-0-cover.css:37:}
+  css\rooms\room-0-cover.css:38:
+  css\rooms\room-0-cover.css:39:/* POSISI CO
+VER */
+  css\rooms\room-0-cover.css:73:.room-cover 
+.eyebrow{
+  css\rooms\room-0-cover.css:74:  font-size:
+20px;
+> css\rooms\room-0-cover.css:75:  margin-bot
+tom:clamp(8px, 1.5vh, 13px);
+> css\rooms\room-0-cover.css:76:  transform:
+translateY(-20px);
+  css\rooms\room-0-cover.css:77:  border-bot
+tom:1px solid var(--shine);
+  css\rooms\room-0-cover.css:78:}
+  css\rooms\room-0-cover.css:79:
+  css\rooms\room-0-cover.css:94:
+  css\rooms\room-0-cover.css:95:.room-cover 
+.subtitle{
+> css\rooms\room-0-cover.css:96:  margin-top
+:0;
+  css\rooms\room-0-cover.css:97:  font-size:
+clamp(12px, 2.5vw, 14px);
+  css\rooms\room-0-cover.css:98:  line-heigh
+t:1.6;
+  css\rooms\room-0-cover.css:99:}
+  css\rooms\room-1-wish.css:38:
+  css\rooms\room-1-wish.css:39:.app:has(.roo
+m[data-room="1"].active) .topbar{
+> css\rooms\room-1-wish.css:40:  top:0;
+> css\rooms\room-1-wish.css:41:  margin-bott
+om:0;
+  css\rooms\room-1-wish.css:42:}
+  css\rooms\room-1-wish.css:43:
+  css\rooms\room-1-wish.css:44:.room[data-ro
+om="1"].active{
+  css\rooms\room-1-wish.css:74:.room[data-ro
+om="1"] #wishMainView .section-kicker{
+  css\rooms\room-1-wish.css:75:  text-align:
+center;
+> css\rooms\room-1-wish.css:76:  transform:t
+ranslateY(40px);
+  css\rooms\room-1-wish.css:77:  font-size:2
+0px;
+  css\rooms\room-1-wish.css:78:}
+  css\rooms\room-1-wish.css:79:
+  css\rooms\room-1-wish.css:80:.room[data-ro
+om="1"] #wishMainView .section-title{
+> css\rooms\room-1-wish.css:81:  transform:t
+ranslateY(30px);
+  css\rooms\room-1-wish.css:82:  font-size:1
+5px;
+  css\rooms\room-1-wish.css:83:  display:blo
+ck;
+  css\rooms\room-1-wish.css:84:  width:85%;
+  css\rooms\room-1-wish.css:90:
+  css\rooms\room-1-wish.css:91:.room[data-ro
+om="1"] #wishMainView .section-copy{
+> css\rooms\room-1-wish.css:92:  transform:t
+ranslateY(20px);
+  css\rooms\room-1-wish.css:93:     text-ali
+gn:justify;
+  css\rooms\room-1-wish.css:94:}
+  css\rooms\room-1-wish.css:95:
+  css\rooms\room-1-wish.css:98:  height:clam
+p(150px,24vh,190px);
+  css\rooms\room-1-wish.css:99:  margin:clam
+p(14px,3vh,25px) auto;
+> css\rooms\room-1-wish.css:100:  transform:
+translateX(0) translateY(10px);
+  css\rooms\room-1-wish.css:101:}
+  css\rooms\room-1-wish.css:102:  /*tekan aj
+a*/
+  css\rooms\room-1-wish.css:103:.room[data-r
+oom="1"] #wishMainView .wish-hint{
+> css\rooms\room-1-wish.css:104:  transform:
+translateY(-110px);
+  css\rooms\room-1-wish.css:105:  font-size:
+14px;
+  css\rooms\room-1-wish.css:106:}
+  css\rooms\room-1-wish.css:107:
+  css\rooms\room-1-wish.css:108:.room[data-r
+oom="1"] #wishMainView .actions{
+> css\rooms\room-1-wish.css:109:   padding-t
+op:px;
+> css\rooms\room-1-wish.css:110:  transform:
+translateY(-25px);
+  css\rooms\room-1-wish.css:111:  gap:12px;
+  css\rooms\room-1-wish.css:112:  width:100%
+;
+  css\rooms\room-1-wish.css:113:  justify-co
+ntent:center;
+  css\rooms\room-1-wish.css:167:  font-size:
+20px;
+  css\rooms\room-1-wish.css:168:  letter-spa
+cing:3px;
+> css\rooms\room-1-wish.css:169:  text-trans
+form:uppercase;
+  css\rooms\room-1-wish.css:170:}
+  css\rooms\room-1-wish.css:171:
+  css\rooms\room-1-wish.css:172:.room[data-r
+oom="1"] #wishMessageView .section-title{
+  css\rooms\room-1-wish.css:237:
+  css\rooms\room-1-wish.css:238:.room[data-r
+oom="1"] #wishMessageAdd:active{
+> css\rooms\room-1-wish.css:239:  transform:
+scale(.96);
+  css\rooms\room-1-wish.css:240:}
+  css\rooms\room-1-wish.css:241:/* =========
+============================
+  css\rooms\room-1-wish.css:242:   5. GRID K
+ARTU PESAN
+  css\rooms\room-1-wish.css:321:    inset 0 
+1px 0 rgba(255,255,255,.65);
+  css\rooms\room-1-wish.css:322:
+> css\rooms\room-1-wish.css:323:  transform:
+rotate(-1.5deg);
+  css\rooms\room-1-wish.css:324:
+  css\rooms\room-1-wish.css:325:  transition
+:
+> css\rooms\room-1-wish.css:326:    transfor
+m .3s ease,
+  css\rooms\room-1-wish.css:327:    box-shad
+ow .3s ease;
+  css\rooms\room-1-wish.css:328:}
+  css\rooms\room-1-wish.css:329:
+  css\rooms\room-1-wish.css:332:.room[data-r
+oom="1"] .wish-message-card:nth-child(4n+1){
+  css\rooms\room-1-wish.css:333:  --note-bg:
+#ffe4e5;
+> css\rooms\room-1-wish.css:334:  transform:
+rotate(-1.5deg);
+  css\rooms\room-1-wish.css:335:}
+  css\rooms\room-1-wish.css:336:
+  css\rooms\room-1-wish.css:337:.room[data-r
+oom="1"] .wish-message-card:nth-child(4n+2){
+  css\rooms\room-1-wish.css:338:  --note-bg:
+#fff0d9;
+> css\rooms\room-1-wish.css:339:  transform:
+rotate(1.3deg);
+  css\rooms\room-1-wish.css:340:}
+  css\rooms\room-1-wish.css:341:
+  css\rooms\room-1-wish.css:342:.room[data-r
+oom="1"] .wish-message-card:nth-child(4n+3){
+  css\rooms\room-1-wish.css:343:  --note-bg:
+#e4f0e5;
+> css\rooms\room-1-wish.css:344:  transform:
+rotate(-1deg);
+  css\rooms\room-1-wish.css:345:}
+  css\rooms\room-1-wish.css:346:
+  css\rooms\room-1-wish.css:347:.room[data-r
+oom="1"] .wish-message-card:nth-child(4n+4){
+  css\rooms\room-1-wish.css:348:  --note-bg:
+#e5e9f7;
+> css\rooms\room-1-wish.css:349:  transform:
+rotate(1.6deg);
+  css\rooms\room-1-wish.css:350:}
+  css\rooms\room-1-wish.css:351:
+  css\rooms\room-1-wish.css:352:/* SELOTIP K
+ERTAS */
+  css\rooms\room-1-wish.css:355:  content:""
+;
+  css\rooms\room-1-wish.css:356:  position:a
+bsolute;
+> css\rooms\room-1-wish.css:357:  top:7px;
+  css\rooms\room-1-wish.css:358:  left:50%;
+  css\rooms\room-1-wish.css:359:  z-index:2;
+  css\rooms\room-1-wish.css:360:
+  css\rooms\room-1-wish.css:367:  border-rig
+ht:1px solid rgba(255,255,255,.5);
+  css\rooms\room-1-wish.css:368:
+> css\rooms\room-1-wish.css:369:  transform:
+translateX(-50%) rotate(-3deg);
+  css\rooms\room-1-wish.css:370:  pointer-ev
+ents:none;
+  css\rooms\room-1-wish.css:371:}
+  css\rooms\room-1-wish.css:372:
+  css\rooms\room-1-wish.css:377:
+  css\rooms\room-1-wish.css:378:  position:a
+bsolute;
+> css\rooms\room-1-wish.css:379:  top:15px;
+  css\rooms\room-1-wish.css:380:  right:11px
+;
+  css\rooms\room-1-wish.css:381:
+  css\rooms\room-1-wish.css:382:  color:rgba
+(183,87,112,.35);
+  css\rooms\room-1-wish.css:463:  min-height
+:30px;
+  css\rooms\room-1-wish.css:464:
+> css\rooms\room-1-wish.css:465:  margin-top
+:auto;
+  css\rooms\room-1-wish.css:466:  padding:0;
+  css\rooms\room-1-wish.css:467:
+  css\rooms\room-1-wish.css:468:  display:fl
+ex;
+  css\rooms\room-1-wish.css:514:  transition
+:
+  css\rooms\room-1-wish.css:515:    backgrou
+nd .25s ease,
+> css\rooms\room-1-wish.css:516:    transfor
+m .25s ease,
+  css\rooms\room-1-wish.css:517:    box-shad
+ow .25s ease;
+  css\rooms\room-1-wish.css:518:}
+  css\rooms\room-1-wish.css:519:/* KEDUA TOM
+BOL - TENGAH DAN TIDAK KELUAR KARTU */
+  css\rooms\room-1-wish.css:535:.room[data-r
+oom="1"] .wish-message-card button:nth-of-ty
+pe(1){
+  css\rooms\room-1-wish.css:536:  left:calc(
+50% - 5px) !important;
+> css\rooms\room-1-wish.css:537:  transform:
+translateX(-100%);
+  css\rooms\room-1-wish.css:538:}
+  css\rooms\room-1-wish.css:539:
+  css\rooms\room-1-wish.css:540:/* HAPUS */
+  css\rooms\room-1-wish.css:541:.room[data-r
+oom="1"] .wish-message-card button:nth-of-ty
+pe(2){
+  css\rooms\room-1-wish.css:542:  left:calc(
+50% + 5px) !important;
+> css\rooms\room-1-wish.css:543:  transform:
+none;
+  css\rooms\room-1-wish.css:544:}
+  css\rooms\room-1-wish.css:545:
+  css\rooms\room-1-wish.css:546:/* =========
+============================
+  css\rooms\room-1-wish.css:551:
+  css\rooms\room-1-wish.css:552:  .room[data
+-room="1"] .wish-message-card:hover{
+> css\rooms\room-1-wish.css:553:    transfor
+m:rotate(0) translateY(-2px) scale(1.025);
+  css\rooms\room-1-wish.css:554:    z-index:
+3;
+  css\rooms\room-1-wish.css:555:
+  css\rooms\room-1-wish.css:556:    box-shad
+ow:
+  css\rooms\room-1-wish.css:561:  .room[data
+-room="1"] .wish-message-card button:hover{
+  css\rooms\room-1-wish.css:562:    backgrou
+nd:#fff;
+> css\rooms\room-1-wish.css:563:    transfor
+m:translateY(-1px);
+  css\rooms\room-1-wish.css:564:    box-shad
+ow:0 3px 8px rgba(0,0,0,.08);
+  css\rooms\room-1-wish.css:565:  }
+  css\rooms\room-1-wish.css:566:}
+  css\rooms\room-1-wish.css:569:
+  css\rooms\room-1-wish.css:570:.room[data-r
+oom="1"] .wish-message-card button:active{
+> css\rooms\room-1-wish.css:571:  transform:
+scale(.96);
+  css\rooms\room-1-wish.css:572:}
+  css\rooms\room-1-wish.css:573:
+  css\rooms\room-1-wish.css:574:/* AKSESIBIL
+ITAS */
+  css\rooms\room-1-wish.css:604:  position:s
+tatic !important;
+  css\rooms\room-1-wish.css:605:  inset:auto
+ !important;
+> css\rooms\room-1-wish.css:606:  transform:
+none !important;
+  css\rooms\room-1-wish.css:607:
+  css\rooms\room-1-wish.css:608:  display:bl
+ock !important;
+  css\rooms\room-1-wish.css:609:  width:180p
+x;
+  css\rooms\room-1-wish.css:787:.room[data-r
+oom="1"] #wishMessageSave:hover{
+  css\rooms\room-1-wish.css:788:  filter:bri
+ghtness(1.15);
+> css\rooms\room-1-wish.css:789:  transform:
+translateY(-1px);
+  css\rooms\room-1-wish.css:790:}
+  css\rooms\room-1-wish.css:791:
+  css\rooms\room-1-wish.css:792:.room[data-r
+oom="1"] #wishMessageDelete:hover{
+  css\rooms\room-1-wish.css:928:  from{
+  css\rooms\room-1-wish.css:929:    opacity:
+0;
+> css\rooms\room-1-wish.css:930:    transfor
+m:translateY(12px);
+  css\rooms\room-1-wish.css:931:  }
+  css\rooms\room-1-wish.css:932:
+  css\rooms\room-1-wish.css:933:  to{
+  css\rooms\room-1-wish.css:934:    opacity:
+1;
+> css\rooms\room-1-wish.css:935:    transfor
+m:translateY(0);
+  css\rooms\room-1-wish.css:936:  }
+  css\rooms\room-1-wish.css:937:}
+  css\rooms\room-1-wish.css:938:
+  css\rooms\room-1-wish.css:1127:
+  css\rooms\room-1-wish.css:1128:  .room[dat
+a-room="1"] #wishMainView .section-copy{
+> css\rooms\room-1-wish.css:1129:    margin-
+bottom:12px;
+  css\rooms\room-1-wish.css:1130:  }
+  css\rooms\room-1-wish.css:1131:
+  css\rooms\room-1-wish.css:1132:  .room[dat
+a-room="1"] #wishMessageView{
+> css\rooms\room-1-wish.css:1133:    padding
+-top:12px;
+  css\rooms\room-1-wish.css:1134:    padding
+-bottom:12px;
+  css\rooms\room-1-wish.css:1135:  }
+  css\rooms\room-1-wish.css:1136:
+  css\rooms\room-2-camera.css:35:
+  css\rooms\room-2-camera.css:36:.app:has(.r
+oom[data-room="2"].active) .topbar{
+> css\rooms\room-2-camera.css:37:  top:0;
+> css\rooms\room-2-camera.css:38:  margin-bo
+ttom:0;
+  css\rooms\room-2-camera.css:39:}
+  css\rooms\room-2-camera.css:40:
+  css\rooms\room-2-camera.css:41:/* ROOM 2 *
+/
+  css\rooms\room-2-camera.css:147:  position
+:relative;
+  css\rooms\room-2-camera.css:148:  flex-shr
+ink:0;
+> css\rooms\room-2-camera.css:149:  margin-t
+op:12px;
+  css\rooms\room-2-camera.css:150:}
+  css\rooms\room-2-camera.css:151:
+  css\rooms\room-2-camera.css:152:
+  css\rooms\room-2-camera.css:211:  overflow
+:hidden;
+  css\rooms\room-2-camera.css:212:  .room[da
+ta-room="2"] #cam{
+> css\rooms\room-2-camera.css:213:  transfor
+m:translateY(10px);
+  css\rooms\room-2-camera.css:214:.room[data
+-room="2"] #cam{
+  css\rooms\room-2-camera.css:215:  min-heig
+ht:px;
+  css\rooms\room-2-camera.css:216:  height:1
+0%;
+  css\rooms\room-2-camera.css:234:  .room[da
+ta-room="2"] .section-copy{
+  css\rooms\room-2-camera.css:235:    font-s
+ize:12px;
+> css\rooms\room-2-camera.css:236:    margin
+-bottom:8px;
+  css\rooms\room-2-camera.css:237:  }
+  css\rooms\room-2-camera.css:238:
+  css\rooms\room-2-camera.css:239:  .room[da
+ta-room="2"] .selfie-divider{
+  css\rooms\room-2-camera.css:330:
+  css\rooms\room-2-camera.css:331:[data-room
+="2"] #v.m {
+> css\rooms\room-2-camera.css:332:  transfor
+m: scaleX(-1);
+  css\rooms\room-2-camera.css:333:}
+  css\rooms\room-2-camera.css:334:
+  css\rooms\room-2-camera.css:335:/* GRID KA
+MERA */
+  css\rooms\room-2-camera.css:389:[data-room
+="2"] .top {
+  css\rooms\room-2-camera.css:390:  position
+: absolute;
+> css\rooms\room-2-camera.css:391:  top: cal
+c(14px + env(safe-area-inset-top,0px));
+  css\rooms\room-2-camera.css:392:  left: 0;
+  css\rooms\room-2-camera.css:393:  right: 0
+;
+  css\rooms\room-2-camera.css:394:  display:
+ flex;
+  css\rooms\room-2-camera.css:442:
+  css\rooms\room-2-camera.css:443:[data-room
+="2"] .nx:active {
+> css\rooms\room-2-camera.css:444:  transfor
+m: scale(.94);
+  css\rooms\room-2-camera.css:445:}
+  css\rooms\room-2-camera.css:446:
+  css\rooms\room-2-camera.css:447:/* KONTROL
+ KAMERA */
+  css\rooms\room-2-camera.css:491:  border-r
+adius: 50%;
+  css\rooms\room-2-camera.css:492:  backgrou
+nd: #fff;
+> css\rooms\room-2-camera.css:493:  transiti
+on: transform .12s;
+  css\rooms\room-2-camera.css:494:}
+  css\rooms\room-2-camera.css:495:
+  css\rooms\room-2-camera.css:496:[data-room
+="2"] .sh:active i {
+> css\rooms\room-2-camera.css:497:  transfor
+m: scale(.84);
+  css\rooms\room-2-camera.css:498:}
+  css\rooms\room-2-camera.css:499:
+  css\rooms\room-2-camera.css:500:/* THUMBNA
+IL DAN FLIP */
+  css\rooms\room-2-camera.css:537:
+  css\rooms\room-2-camera.css:538:[data-room
+="2"] .fl:active {
+> css\rooms\room-2-camera.css:539:  transfor
+m: rotate(180deg);
+  css\rooms\room-2-camera.css:540:}
+  css\rooms\room-2-camera.css:541:
+  css\rooms\room-2-camera.css:542:/* PESAN K
+AMERA */
+  css\rooms\room-2-camera.css:543:[data-room
+="2"] .msg {
+  css\rooms\room-2-camera.css:544:  position
+: absolute;
+> css\rooms\room-2-camera.css:545:  top: cal
+c(60px + env(safe-area-inset-top,0px));
+  css\rooms\room-2-camera.css:546:  left: 0;
+  css\rooms\room-2-camera.css:547:  right: 0
+;
+  css\rooms\room-2-camera.css:548:  bottom: 
+calc(130px + env(safe-area-inset-bottom,0px)
+);
+  css\rooms\room-2-camera.css:598:[data-room
+="2"] #toast {
+  css\rooms\room-2-camera.css:599:  position
+: absolute;
+> css\rooms\room-2-camera.css:600:  top: cal
+c(68px + env(safe-area-inset-top,0px));
+  css\rooms\room-2-camera.css:601:  left: 50
+%;
+> css\rooms\room-2-camera.css:602:  transfor
+m: translateX(-50%);
+  css\rooms\room-2-camera.css:603:  z-index:
+ 9;
+  css\rooms\room-2-camera.css:604:  padding:
+ 9px 18px;
+  css\rooms\room-2-camera.css:605:  font-wei
+ght: 600;
+  css\rooms\room-3-gallery.css:59:
+  css\rooms\room-3-gallery.css:60:.room[data
+-room="3"] .card{
+> css\rooms\room-3-gallery.css:61:   transfo
+rm: translateY(-0%);
+  css\rooms\room-3-gallery.css:62:  height:a
+uto;
+  css\rooms\room-3-gallery.css:63:  min-heig
+ht:0;
+  css\rooms\room-3-gallery.css:64:  max-heig
+ht:none;
+  css\rooms\room-3-gallery.css:117:.portrait
+-memory-head{
+  css\rooms\room-3-gallery.css:118:  positio
+n:absolute;
+> css\rooms\room-3-gallery.css:119:  top:0;
+  css\rooms\room-3-gallery.css:120:  left:0;
+  css\rooms\room-3-gallery.css:121:  right:0
+;
+  css\rooms\room-3-gallery.css:122:  z-index
+:2;
+  css\rooms\room-3-gallery.css:153:  bottom:
+50px;
+  css\rooms\room-3-gallery.css:154:  left:au
+to;
+> css\rooms\room-3-gallery.css:155:  top:aut
+o;
+  css\rooms\room-3-gallery.css:156:  z-index
+:2;
+  css\rooms\room-3-gallery.css:157:  display
+:flex;
+  css\rooms\room-3-gallery.css:158:  align-i
+tems:center;
+  css\rooms\room-3-gallery.css:159:  gap:5px
+;
+  css\rooms\room-3-gallery.css:160:  padding
+:0;
+> css\rooms\room-3-gallery.css:161:  transfo
+rm:translate(0,-20);
+  css\rooms\room-3-gallery.css:162:}
+  css\rooms\room-3-gallery.css:163:.portrait
+-icon-btn{
+  css\rooms\room-3-gallery.css:164:  width:2
+5px;
+  css\rooms\room-6-love-quest.css:3:   =====
+================================ */
+  css\rooms\room-6-love-quest.css:4:
+> css\rooms\room-6-love-quest.css:5:/* PROGR
+ESS */
+  css\rooms\room-6-love-quest.css:6:
+> css\rooms\room-6-love-quest.css:7:.love-pr
+ogress{
+> css\rooms\room-6-love-quest.css:8:  margin
+-top:24px;
+  css\rooms\room-6-love-quest.css:9:  paddin
+g:15px;
+  css\rooms\room-6-love-quest.css:10:  borde
+r:1px solid var(--line);
+  css\rooms\room-6-love-quest.css:11:  borde
+r-top-color:var(--shine);
+  css\rooms\room-6-love-quest.css:15:}
+  css\rooms\room-6-love-quest.css:16:
+> css\rooms\room-6-love-quest.css:17:.love-p
+rogress-info{
+  css\rooms\room-6-love-quest.css:18:  displ
+ay:flex;
+  css\rooms\room-6-love-quest.css:19:  justi
+fy-content:space-between;
+  css\rooms\room-6-love-quest.css:20:  gap:1
+0px;
+> css\rooms\room-6-love-quest.css:21:  margi
+n-bottom:10px;
+  css\rooms\room-6-love-quest.css:22:  color
+:var(--champ);
+  css\rooms\room-6-love-quest.css:23:  font-
+size:11px;
+  css\rooms\room-6-love-quest.css:24:  font-
+weight:700;
+  css\rooms\room-6-love-quest.css:25:}
+  css\rooms\room-6-love-quest.css:26:
+> css\rooms\room-6-love-quest.css:27:.love-p
+rogress-track{
+  css\rooms\room-6-love-quest.css:28:  heigh
+t:6px;
+  css\rooms\room-6-love-quest.css:29:  backg
+round:rgba(138,192,248,.16);
+  css\rooms\room-6-love-quest.css:30:  borde
+r-radius:20px;
+  css\rooms\room-6-love-quest.css:32:}
+  css\rooms\room-6-love-quest.css:33:
+> css\rooms\room-6-love-quest.css:34:#lovePr
+ogressBar{
+  css\rooms\room-6-love-quest.css:35:  width
+:0%;
+  css\rooms\room-6-love-quest.css:36:  heigh
+t:100%;
+  css\rooms\room-6-love-quest.css:37:  backg
+round:linear-gradient(90deg,var(--rose2),var
+(--champ));
+  css\rooms\room-6-love-quest.css:46:  grid-
+template-columns:repeat(3,minmax(0,1fr));
+  css\rooms\room-6-love-quest.css:47:  gap:1
+0px;
+> css\rooms\room-6-love-quest.css:48:  margi
+n-top:20px;
+  css\rooms\room-6-love-quest.css:49:}
+  css\rooms\room-6-love-quest.css:50:
+  css\rooms\room-6-love-quest.css:51:.love-l
+evel{
+  css\rooms\room-6-love-quest.css:79:
+  css\rooms\room-6-love-quest.css:80:.love-l
+evel.unlocked:active{
+> css\rooms\room-6-love-quest.css:81:  trans
+form:scale(.96);
+  css\rooms\room-6-love-quest.css:82:}
+  css\rooms\room-6-love-quest.css:83:
+  css\rooms\room-6-love-quest.css:84:.love-l
+evel-icon{
+  css\rooms\room-6-love-quest.css:107:.love-
+confirm{
+  css\rooms\room-6-love-quest.css:108:  min-
+height:320px;
+> css\rooms\room-6-love-quest.css:109:  marg
+in-top:22px;
+  css\rooms\room-6-love-quest.css:110:  padd
+ing:35px 20px;
+  css\rooms\room-6-love-quest.css:111:  bord
+er:1px solid var(--line);
+  css\rooms\room-6-love-quest.css:112:  bord
+er-top-color:var(--shine);
+  css\rooms\room-6-love-quest.css:140:  widt
+h:100%;
+  css\rooms\room-6-love-quest.css:141:  max-
+width:300px;
+> css\rooms\room-6-love-quest.css:142:  marg
+in-top:25px;
+  css\rooms\room-6-love-quest.css:143:}
+  css\rooms\room-6-love-quest.css:144:
+  css\rooms\room-6-love-quest.css:145:.love-
+confirm-actions button{
+  css\rooms\room-6-love-quest.css:168:
+  css\rooms\room-6-love-quest.css:169:.love-
+confirm-actions button:active{
+> css\rooms\room-6-love-quest.css:170:  tran
+sform:scale(.96);
+  css\rooms\room-6-love-quest.css:171:}
+  css\rooms\room-6-love-quest.css:172:
+  css\rooms\room-6-love-quest.css:173:/* KAR
+TU BACAAN */
+  css\rooms\room-6-love-quest.css:177:  widt
+h:100%;
+  css\rooms\room-6-love-quest.css:178:  heig
+ht:440px;
+> css\rooms\room-6-love-quest.css:179:  marg
+in-top:22px;
+  css\rooms\room-6-love-quest.css:180:  padd
+ing:22px 17px;
+  css\rooms\room-6-love-quest.css:181:  bord
+er:1px solid var(--line);
+  css\rooms\room-6-love-quest.css:182:  bord
+er-top-color:var(--shine);
+  css\rooms\room-6-love-quest.css:199:  from
+{
+  css\rooms\room-6-love-quest.css:200:    op
+acity:0;
+> css\rooms\room-6-love-quest.css:201:    tr
+ansform:translateY(12px);
+  css\rooms\room-6-love-quest.css:202:  }
+  css\rooms\room-6-love-quest.css:203:  to{
+  css\rooms\room-6-love-quest.css:204:    op
+acity:1;
+> css\rooms\room-6-love-quest.css:205:    tr
+ansform:translateY(0);
+  css\rooms\room-6-love-quest.css:206:  }
+  css\rooms\room-6-love-quest.css:207:}
+  css\rooms\room-6-love-quest.css:208:
+  css\rooms\room-6-love-quest.css:257:  colo
+r:var(--champ);
+  css\rooms\room-6-love-quest.css:258:  font
+-size:10px;
+> css\rooms\room-6-love-quest.css:259:  padd
+ing-top:12px;
+> css\rooms\room-6-love-quest.css:260:  bord
+er-top:1px solid var(--line);
+  css\rooms\room-6-love-quest.css:261:}
+  css\rooms\room-6-love-quest.css:262:
+  css\rooms\room-6-love-quest.css:263:.love-
+letter-actions{
+  css\rooms\room-6-love-quest.css:265:  flex
+-shrink:0;
+  css\rooms\room-6-love-quest.css:266:  gap:
+9px;
+> css\rooms\room-6-love-quest.css:267:  marg
+in-top:15px;
+  css\rooms\room-6-love-quest.css:268:}
+  css\rooms\room-6-love-quest.css:269:
+  css\rooms\room-6-love-quest.css:270:.love-
+letter-actions button{
+  css\rooms\room-6-love-quest.css:288:
+  css\rooms\room-6-love-quest.css:289:.love-
+footer{
+> css\rooms\room-6-love-quest.css:290:  marg
+in-top:22px;
+  css\rooms\room-6-love-quest.css:291:  text
+-align:center;
+  css\rooms\room-6-love-quest.css:292:  colo
+r:var(--muted);
+  css\rooms\room-6-love-quest.css:293:  font
+-size:10px;
+  css\rooms\room-6-love-quest.css:358:  bott
+om:76px;
+  css\rooms\room-6-love-quest.css:359:  left
+:50%;
+> css\rooms\room-6-love-quest.css:360:  tran
+sform:translateX(-50%);
+  css\rooms\room-6-love-quest.css:361:  colo
+r:rgba(185,217,252,.12);
+  css\rooms\room-6-love-quest.css:362:  font
+-size:22px;
+  css\rooms\room-6-love-quest.css:363:  poin
+ter-events:none;
+  css\main.css:3:@import url('base/legacy-co
+mponents.css');
+  css\main.css:4:@import url('components/nav
+.css');
+> css\main.css:5:@import url('components/pro
+gress.css');
+  css\main.css:6:@import url('components/toa
+st.css');
+  css\main.css:7:@import url('base/global-ov
+errides.css');
+  css\main.css:8:@import url('rooms/room-0-c
+over.css');
+  css\style.css:12: linear-gradient(150deg,#
+060E18 0%,#122A48 52%,#091627 100%);color:va
+r(--cream);font-family:'DM Sans',sans-serif;
+overflow-x:hidden}
+  css\style.css:13:body:before{content:"";po
+sition:fixed;inset:0;pointer-events:none;z-i
+ndex:-1;background:linear-gradient(120deg,tr
+ansparent 0 44%,rgba(138,192,248,.06) 50%,tr
+ansparent 56%)}
+> css\style.css:14:button{font:inherit}butto
+n,a{touch-action:manipulation;text-decoratio
+n:none}.app{width:min(100%,620px);margin:aut
+o;padding:22px 16px 70px}.topbar{position:re
+lative!important;top:20px!important;z-index:
+20;display:flex;justify-content:flex-end;mar
+gin-bottom:18px}.music{width:44px;height:44p
+x;border:1px solid var(--line);border-top-co
+lor:var(--shine);border-radius:50%;backgroun
+d:rgba(14,32,56,.56);color:var(--champ);back
+drop-filter:blur(20px);box-shadow:0 12px 30p
+x rgba(3,8,15,.48),inset 0 1px 0 var(--shine
+);cursor:pointer;font-weight:700;transition:
+.25s var(--ease);position:fixed;right:20px;b
+ottom:85px;z-index:999}.music:hover{transfor
+m:translateY(-2px);background:rgba(25,58,97,
+.68)}.music.playing{border-color:var(--peach
+);box-shadow:0 0 0 4px rgba(138,192,248,.16)
+,0 12px 30px rgba(3,8,15,.48)}.room{display:
+none;min-height:calc(100vh - 70px);align-ite
+ms:center;justify-content:center;padding:18p
+x 0}.room.active{display:flex;animation:room
+In .7s var(--ease)}
+> css\style.css:15:.card{position:relative;w
+idth:100%;padding:38px 26px;border:1px solid
+ var(--line);border-top-color:var(--shine);b
+order-left-color:rgba(185,217,252,.34);borde
+r-radius:var(--radius);background:linear-gra
+dient(145deg,rgba(28,64,106,.46),rgba(8,19,3
+3,.64) 55%,rgba(16,38,66,.50));box-shadow:va
+r(--shadow),inset 0 1px 0 var(--shine);overf
+low:hidden;backdrop-filter:blur(24px) satura
+te(135%)}.card:before{content:"";position:ab
+solute;width:260px;height:260px;right:-130px
+;top:-140px;border-radius:50%;background:rad
+ial-gradient(circle,rgba(138,192,248,.22),tr
+ansparent 70%);pointer-events:none}.card:aft
+er{content:"";position:absolute;width:240px;
+height:240px;left:-130px;bottom:-130px;borde
+r-radius:50%;background:radial-gradient(circ
+le,rgba(78,137,206,.22),transparent 70%);poi
+nter-events:none}
+> css\style.css:16:.content{position:relativ
+e;z-index:2}.eyebrow{margin:0 0 13px;color:v
+ar(--champ);font-size:10px;font-weight:700;l
+etter-spacing:.34em;text-transform:uppercase
+}.hero-title{margin:0;font-family:'Cormorant
+ Garamond',serif;font-size:clamp(48px,13vw,7
+6px);line-height:.86;font-weight:600;letter-
+spacing:-.035em;color:var(--cream);text-shad
+ow:0 8px 34px rgba(3,8,15,.48)}.hero-title e
+m{display:block;color:var(--peach);font-styl
+e:italic}.subtitle{margin:18px auto 0;max-wi
+dth:430px;color:var(--muted);font-size:14px;
+line-height:1.75}.divider{width:110px;height
+:1px;margin:25px auto;background:linear-grad
+ient(90deg,transparent,var(--peach),transpar
+ent)}
+> css\style.css:17:.profile{width:104px;heig
+ht:104px;margin:28px auto 22px;border-radius
+:50%;padding:4px;background:linear-gradient(
+135deg,var(--champ),var(--rose2),var(--rose)
+);box-shadow:0 0 0 7px rgba(138,192,248,.14)
+,0 18px 42px rgba(3,8,15,.45);transition:.25
+s var(--ease)}.profile:hover{transform:scale
+(1.04)}.profile img{width:100%;height:100%;b
+order-radius:50%;object-fit:cover;display:bl
+ock;background:#163254;cursor:zoom-in}.count
+down{display:grid;grid-template-columns:repe
+at(4,1fr);gap:8px;margin:24px 0}.time{paddin
+g:12px 5px;border:1px solid var(--line);bord
+er-top-color:var(--shine);border-radius:16px
+;background:rgba(25,58,97,.36);backdrop-filt
+er:blur(14px);box-shadow:inset 0 1px 0 rgba(
+185,217,252,.20)}.time b{display:block;font-
+family:'Cormorant Garamond',serif;font-size:
+27px;color:var(--cream);line-height:1}.time 
+span{font-size:8px;letter-spacing:.14em;text
+-transform:uppercase;color:var(--muted);font
+-weight:600}
+> css\style.css:18:.btn{border:0;border-radi
+us:999px;padding:13px 19px;cursor:pointer;tr
+ansition:.25s var(--ease);font-weight:700;di
+splay:inline-flex;align-items:center;justify
+-content:center;gap:8px;font-size:12.5px}.bt
+n-primary{color:var(--cream);background:line
+ar-gradient(135deg,#2F68A8 0%,#173961 100%);
+border:1px solid rgba(185,217,252,.34);box-s
+hadow:0 12px 28px rgba(23,57,97,.38),inset 0
+ 1px 0 rgba(185,217,252,.36)}.btn-secondary{
+color:var(--cream);background:rgba(25,58,97,
+.38);border:1px solid var(--line);backdrop-f
+ilter:blur(14px);box-shadow:inset 0 1px 0 rg
+ba(185,217,252,.22)}.btn-danger{color:var(--
+champ);background:rgba(10,23,41,.60);border:
+1px solid rgba(138,192,248,.28)}.btn:hover{t
+ransform:translateY(-2px);filter:brightness(
+1.08)}.btn.is-locked{opacity:.88}.actions{di
+splay:flex;justify-content:center;gap:10px;f
+lex-wrap:wrap}.section-title{text-align:cent
+er;margin:0;font-family:'Cormorant Garamond'
+,serif;font-size:43px;font-weight:600;color:
+var(--cream)}.section-kicker{text-align:cent
+er;color:var(--champ);font-size:10px;font-we
+ight:700;letter-spacing:.3em;text-transform:
+uppercase;margin-bottom:9px}.section-copy{te
+xt-align:center;color:var(--muted);line-heig
+ht:1.75;font-size:13px;margin:12px auto 25px
+;max-width:430px}
+  css\style.css:19:
+  css\style.css:20:/* Peringatan di atas tom
+bol Mulai Ceritanya */
+  css\style.css:21:.countdown-alert-wrap{wid
+th:100%;max-width:400px;margin:0 auto 12px;d
+isplay:flex;justify-content:center;align-ite
+ms:center;pointer-events:none}
+> css\style.css:22:.countdown-alert{width:10
+0%;padding:11px 16px;border-radius:16px;back
+ground:linear-gradient(135deg,rgba(25,58,97,
+.92),rgba(11,25,44,.95));border:1px solid va
+r(--line);border-top-color:var(--shine);box-
+shadow:0 14px 32px rgba(3,8,15,.48),inset 0 
+1px 0 rgba(185,217,252,.24);backdrop-filter:
+blur(18px);-webkit-backdrop-filter:blur(18px
+);color:var(--cream);font-size:12px;line-hei
+ght:1.55;text-align:center;opacity:0;transfo
+rm:translateY(8px) translateX(0);transition:
+opacity .28s var(--ease),transform .28s var(
+--ease)}
+> css\style.css:23:.countdown-alert.is-visib
+le{opacity:1;transform:translateY(0) transla
+teX(0)}
+> css\style.css:24:.countdown-alert.is-slidi
+ng-right{opacity:0;transform:translateY(0) t
+ranslateX(68px);transition:opacity .45s ease
+,transform .45s cubic-bezier(.22,1,.36,1)}
+  css\style.css:25:
+  css\style.css:26:.wish{position:relative;d
+isplay:grid;place-items:center;margin:25px a
+uto;width:190px;height:190px;border-radius:5
+0%;overflow:hidden;border:1px solid var(--li
+ne);border-top-color:var(--shine);background
+:radial-gradient(circle at 42% 35%,rgba(138,
+192,248,.28),rgba(47,104,168,.28) 54%,rgba(8
+,19,33,.54) 86%);backdrop-filter:blur(16px);
+box-shadow:inset 0 0 38px rgba(185,217,252,.
+14),0 24px 56px rgba(3,8,15,.45)}
+  css\style.css:27:.wish-trigger{width:100%;
+height:100%;display:flex;flex-direction:colu
+mn;align-items:center;justify-content:center
+;padding:16px;background:none;border:0;color
+:inherit;cursor:pointer}
+  css\style.css:28:.flame{font-size:54px;fil
+ter:drop-shadow(0 0 20px rgba(138,192,248,.6
+5));animation:flicker 1.8s infinite}
+> css\style.css:29:.wish small{display:block
+;color:var(--muted);font-size:10px;font-weig
+ht:600;letter-spacing:.16em;text-transform:u
+ppercase;margin-top:6px}
+  css\style.css:30:.wish-circle-video{displa
+y:none;position:absolute;inset:0;width:100%;
+height:100%;object-fit:cover;border-radius:5
+0%;cursor:zoom-in;z-index:3;background:#0813
+21}
+  css\style.css:31:.wish.video-active .wish-
+trigger{visibility:hidden;pointer-events:non
+e}
+  css\style.css:32:.wish.video-active .wish-
+circle-video{display:block}
+  css\style.css:33:.wish-hint{text-align:cen
+ter;min-height:18px;margin:-10px auto 22px;f
+ont-size:11px;letter-spacing:.08em;color:var
+(--muted)}
+  css\style.css:34:
+> css\style.css:35:.camera{border-radius:22p
+x;overflow:hidden;border:1px solid var(--lin
+e);border-top-color:var(--shine);background:
+rgba(6,14,24,.78);aspect-ratio:9/16;position
+:relative}.camera video{width:100%;height:10
+0%;object-fit:cover;display:block}.camera vi
+deo.is-front{transform:scaleX(-1)}.camera-fl
+ip{position:absolute;top:14px;right:14px;z-i
+ndex:6;width:42px;height:42px;padding:0;bord
+er:1px solid var(--line);border-top-color:va
+r(--shine);border-radius:50%;background:rgba
+(14,32,56,.62);color:var(--cream);backdrop-f
+ilter:blur(16px);box-shadow:0 10px 24px rgba
+(3,8,15,.45),inset 0 1px 0 rgba(185,217,252,
+.24);display:inline-flex;align-items:center;
+justify-content:center;cursor:pointer;transi
+tion:.25s var(--ease)}.camera-flip:hover{tra
+nsform:translateY(-2px);background:rgba(25,5
+8,97,.78);border-color:var(--peach)}.camera-
+flip:active{transform:scale(.94)}.camera .ca
+mera-ui{position:absolute;left:14px;right:14
+px;bottom:14px;display:flex;justify-content:
+center;gap:10px}.shutter{width:62px;height:6
+2px;border-radius:50%;border:5px solid var(-
+-champ);background:linear-gradient(135deg,#5
+FA2E8,#23528A);box-shadow:0 0 0 5px rgba(138
+,192,248,.32),0 10px 24px rgba(3,8,15,.48);c
+ursor:pointer}
+  css\style.css:36:
+> css\style.css:37:.selfie-preview{margin-to
+p:20px;display:none;padding:16px;border-radi
+us:22px;border:1px solid var(--line);border-
+top-color:var(--shine);background:linear-gra
+dient(155deg,rgba(28,64,106,.46),rgba(8,19,3
+3,.64));backdrop-filter:blur(20px);box-shado
+w:0 18px 44px rgba(3,8,15,.40),inset 0 1px 0
+ rgba(185,217,252,.20)}
+> css\style.css:38:.selfie-preview-label{dis
+play:flex;align-items:center;justify-content
+:space-between;margin-bottom:12px;font-size:
+11px;font-weight:700;letter-spacing:.14em;te
+xt-transform:uppercase;color:var(--champ)}
+  css\style.css:39:.selfie-preview img{width
+:100%;max-height:460px;object-fit:contain;bo
+rder-radius:16px;display:block;border:1px so
+lid var(--line);background:rgba(6,14,24,.65)
+;cursor:zoom-in}
+  css\style.css:40:
+> css\style.css:41:.story-list{display:flex;
+flex-direction:column;gap:16px;margin-top:22
+px}
+  css\style.css:42:.story-slice{border:1px s
+olid var(--line);border-top-color:var(--shin
+e);border-radius:22px;overflow:hidden;backgr
+ound:linear-gradient(155deg,rgba(28,64,106,.
+44),rgba(8,19,33,.62));backdrop-filter:blur(
+20px);box-shadow:0 18px 42px rgba(3,8,15,.38
+),inset 0 1px 0 rgba(185,217,252,.18)}
+> css\style.css:43:.story-slice-head{display
+:flex;align-items:center;justify-content:spa
+ce-between;padding:12px 16px;border-bottom:1
+px solid rgba(138,192,248,.20);font-size:11p
+x;color:var(--champ);letter-spacing:.12em;te
+xt-transform:uppercase;font-weight:700}
+  css\style.css:44:.story-slice img{width:10
+0%;max-height:360px;object-fit:cover;display
+:block;cursor:zoom-in}
+  css\style.css:45:.story-slice-foot{padding
+:14px 16px;display:flex;flex-direction:colum
+n;gap:12px}
+  css\style.css:46:.story-slice-caption{marg
+in:0;font-family:'Cormorant Garamond',serif;
+font-size:20px;line-height:1.45;color:var(--
+cream)}
+  css\style.css:48:.story-slice-actions .btn
+{flex:1;min-width:120px;padding:11px 14px}
+  css\style.css:49:
+> css\style.css:50:.media-subhead{display:fl
+ex;align-items:center;gap:10px;margin:24px 0
+ 14px;font-size:10.5px;font-weight:700;lette
+r-spacing:.22em;text-transform:uppercase;col
+or:var(--champ)}
+> css\style.css:51:.media-subhead:first-of-t
+ype{margin-top:6px}
+  css\style.css:52:.media-subhead:after{cont
+ent:"";flex:1;height:1px;background:linear-g
+radient(90deg,rgba(138,192,248,.38),transpar
+ent)}
+  css\style.css:53:.story-separator{height:1
+px;margin:26px 0 22px;background:linear-grad
+ient(90deg,transparent,rgba(185,217,252,.42)
+,rgba(95,162,232,.32),transparent)}
+  css\style.css:54:
+  css\style.css:79:  left:auto;
+  css\style.css:80:  bottom:auto;
+> css\style.css:81:  transform:none;
+  css\style.css:82:  width:calc(100% - 56px)
+;
+  css\style.css:83:  max-width:440px;
+  css\style.css:84:  margin:12px auto 0;
+  css\style.css:112:
+  css\style.css:113:/* =====================
+================
+> css\style.css:114:   GLOBAL PROGRESS BAR
+  css\style.css:115:   =====================
+================ */
+  css\style.css:116:
+> css\style.css:117:.progress{
+  css\style.css:118:  height:4px;
+  css\style.css:119:  background:rgba(138,19
+2,248,.18);
+  css\style.css:120:  border-radius:9px;
+  css\style.css:123:}
+  css\style.css:124:
+> css\style.css:125:/* POSISI PROGRESS SETIA
+P ROOM */
+> css\style.css:126:.app:has(.room-cover.act
+ive) .progress,
+> css\style.css:127:.app:has(.room[data-room
+="1"].active) .progress,
+> css\style.css:128:.app:has(.room[data-room
+="2"].active) .progress,
+> css\style.css:129:.app:has(.room[data-room
+="3"].active) .progress,
+> css\style.css:130:.app:has(.room[data-room
+="4"].active) .progress,
+> css\style.css:131:.app:has(.room[data-room
+="5"].active) .progress,
+> css\style.css:132:.app:has(.room[data-room
+="6"].active) .progress{
+> css\style.css:133:  margin-top:0px;
+> css\style.css:134:  margin-bottom:-30px;
+  css\style.css:135:}
+  css\style.css:136:
+  css\style.css:137:
+  css\style.css:139:.toast{
+  css\style.css:140:  position:fixed;
+> css\style.css:141:  left:50%; top:calc(50%
+ - 200px);
+  css\style.css:142:  bottom:auto;
+> css\style.css:143:  transform:translateX(-
+50%) translateY(20px);
+  css\style.css:144:  padding:12px 16px;
+  css\style.css:145:  border:1px solid var(-
+-line);
+  css\style.css:146:  border-radius:999px;
+  css\style.css:157:.toast.show{
+  css\style.css:158:  opacity:1;
+> css\style.css:159:  transform:translateX(-
+50%) translateY(-12px);
+  css\style.css:160:}
+  css\style.css:161:
+> css\style.css:162:.modal{position:fixed;in
+set:0;background:rgba(3,8,15,.90);display:no
+ne;align-items:center;justify-content:center
+;padding:20px;z-index:80;backdrop-filter:blu
+r(12px)}.modal.show{display:flex}.modal img,
+.modal video{max-width:100%;max-height:88vh;
+width:auto;height:auto;object-fit:contain;bo
+rder-radius:20px;border:2px solid var(--line
+);box-shadow:0 30px 80px #0009}.modal video{
+cursor:pointer}.close{position:absolute;righ
+t:20px;top:18px;border:1px solid var(--line)
+;background:rgba(14,32,56,.85);color:var(--c
+ream);border-radius:50%;width:42px;height:42
+px;cursor:pointer}
+> css\style.css:163:@keyframes roomIn{from{o
+pacity:0;transform:translateY(12px)}to{opaci
+ty:1;transform:none}}@keyframes flicker{0%,1
+00%{transform:scale(1) rotate(-2deg)}50%{tra
+nsform:scale(1.08) rotate(2deg)}}
+> css\style.css:164:@media(min-width:700px){
+.app{padding-top:30px}.card{padding:50px 46p
+x}.memory-grid{grid-template-columns:repeat(
+3,1fr)}.hero-title{font-size:82px}.room{min-
+height:calc(100vh - 80px)}}
+  css\style.css:165:@media(prefers-reduced-m
+otion:reduce){*{animation-duration:.01ms!imp
+ortant;transition-duration:.01ms!important;s
+croll-behavior:auto!important}}
+  css\style.css:166:
+  css\style.css:167:/* =====================
+================
+  css\style.css:282:.portrait-memory-head{
+  css\style.css:283:  position:absolute;
+> css\style.css:284:  top:0;
+  css\style.css:285:  left:0;
+  css\style.css:286:  right:0;
+  css\style.css:287:  z-index:2;
+  css\style.css:318:  bottom:50px;
+  css\style.css:319:  left:auto;
+> css\style.css:320:  top:auto;
+  css\style.css:321:  z-index:2;
+  css\style.css:322:  display:flex;
+  css\style.css:323:  align-items:center;
+  css\style.css:324:  gap:5px;
+  css\style.css:325:  padding:0;
+> css\style.css:326:  transform:translate(0,
+-20);
+  css\style.css:327:}
+  css\style.css:328:.portrait-icon-btn{
+  css\style.css:329:  width:25px;
+  css\style.css:362:   =====================
+================ */
+  css\style.css:363:
+> css\style.css:364:/* PROGRESS */
+  css\style.css:365:
+> css\style.css:366:.love-progress{
+> css\style.css:367:  margin-top:24px;
+  css\style.css:368:  padding:15px;
+  css\style.css:369:  border:1px solid var(-
+-line);
+  css\style.css:370:  border-top-color:var(-
+-shine);
+  css\style.css:374:}
+  css\style.css:375:
+> css\style.css:376:.love-progress-info{
+  css\style.css:377:  display:flex;
+  css\style.css:378:  justify-content:space-
+between;
+  css\style.css:379:  gap:10px;
+> css\style.css:380:  margin-bottom:10px;
+  css\style.css:381:  color:var(--champ);
+  css\style.css:382:  font-size:11px;
+  css\style.css:383:  font-weight:700;
+  css\style.css:384:}
+  css\style.css:385:
+> css\style.css:386:.love-progress-track{
+  css\style.css:387:  height:6px;
+  css\style.css:388:  background:rgba(138,19
+2,248,.16);
+  css\style.css:389:  border-radius:20px;
+  css\style.css:391:}
+  css\style.css:392:
+> css\style.css:393:#loveProgressBar{
+  css\style.css:394:  width:0%;
+  css\style.css:395:  height:100%;
+  css\style.css:396:  background:linear-grad
+ient(90deg,var(--rose2),var(--champ));
+  css\style.css:405:  grid-template-columns:
+repeat(3,minmax(0,1fr));
+  css\style.css:406:  gap:10px;
+> css\style.css:407:  margin-top:20px;
+  css\style.css:408:}
+  css\style.css:409:
+  css\style.css:410:.love-level{
+  css\style.css:438:
+  css\style.css:439:.love-level.unlocked:act
+ive{
+> css\style.css:440:  transform:scale(.96);
+  css\style.css:441:}
+  css\style.css:442:
+  css\style.css:443:.love-level-icon{
+  css\style.css:466:.love-confirm{
+  css\style.css:467:  min-height:320px;
+> css\style.css:468:  margin-top:22px;
+  css\style.css:469:  padding:35px 20px;
+  css\style.css:470:  border:1px solid var(-
+-line);
+  css\style.css:471:  border-top-color:var(-
+-shine);
+  css\style.css:499:  width:100%;
+  css\style.css:500:  max-width:300px;
+> css\style.css:501:  margin-top:25px;
+  css\style.css:502:}
+  css\style.css:503:
+  css\style.css:504:.love-confirm-actions bu
+tton{
+  css\style.css:527:
+  css\style.css:528:.love-confirm-actions bu
+tton:active{
+> css\style.css:529:  transform:scale(.96);
+  css\style.css:530:}
+  css\style.css:531:
+  css\style.css:532:/* KARTU BACAAN */
+  css\style.css:536:  width:100%;
+  css\style.css:537:  height:440px;
+> css\style.css:538:  margin-top:22px;
+  css\style.css:539:  padding:22px 17px;
+  css\style.css:540:  border:1px solid var(-
+-line);
+  css\style.css:541:  border-top-color:var(-
+-shine);
+  css\style.css:558:  from{
+  css\style.css:559:    opacity:0;
+> css\style.css:560:    transform:translateY
+(12px);
+  css\style.css:561:  }
+  css\style.css:562:  to{
+  css\style.css:563:    opacity:1;
+> css\style.css:564:    transform:translateY
+(0);
+  css\style.css:565:  }
+  css\style.css:566:}
+  css\style.css:567:
+  css\style.css:616:  color:var(--champ);
+  css\style.css:617:  font-size:10px;
+> css\style.css:618:  padding-top:12px;
+> css\style.css:619:  border-top:1px solid v
+ar(--line);
+  css\style.css:620:}
+  css\style.css:621:
+  css\style.css:622:.love-letter-actions{
+  css\style.css:624:  flex-shrink:0;
+  css\style.css:625:  gap:9px;
+> css\style.css:626:  margin-top:15px;
+  css\style.css:627:}
+  css\style.css:628:
+  css\style.css:629:.love-letter-actions but
+ton{
+  css\style.css:647:
+  css\style.css:648:.love-footer{
+> css\style.css:649:  margin-top:22px;
+  css\style.css:650:  text-align:center;
+  css\style.css:651:  color:var(--muted);
+  css\style.css:652:  font-size:10px;
+  css\style.css:717:  bottom:76px;
+  css\style.css:718:  left:50%;
+> css\style.css:719:  transform:translateX(-
+50%);
+  css\style.css:720:  color:rgba(185,217,252
+,.12);
+  css\style.css:721:  font-size:22px;
+  css\style.css:722:  pointer-events:none;
+  css\style.css:770:/* RAPATKAN AREA ATAS RO
+OM 0 */
+  css\style.css:771:.app:has(.room-cover.act
+ive) .topbar{
+> css\style.css:772:  top:0;
+> css\style.css:773:  margin-bottom:0;
+  css\style.css:774:}
+  css\style.css:775:
+  css\style.css:776:/* POSISI COVER */
+  css\style.css:810:.room-cover .eyebrow{
+  css\style.css:811:  font-size:20px;
+> css\style.css:812:  margin-bottom:clamp(8p
+x, 1.5vh, 13px);
+> css\style.css:813:  transform:translateY(-
+20px);
+  css\style.css:814:  border-bottom:1px soli
+d var(--shine);
+  css\style.css:815:}
+  css\style.css:816:
+  css\style.css:831:
+  css\style.css:832:.room-cover .subtitle{
+> css\style.css:833:  margin-top:0;
+  css\style.css:834:  font-size:clamp(12px, 
+2.5vw, 14px);
+  css\style.css:835:  line-height:1.6;
+  css\style.css:836:}
+  css\style.css:942:
+  css\style.css:943:.app:has(.room[data-room
+="1"].active) .topbar{
+> css\style.css:944:  top:0;
+> css\style.css:945:  margin-bottom:0;
+  css\style.css:946:}
+  css\style.css:947:
+  css\style.css:948:.room[data-room="1"].act
+ive{
+  css\style.css:978:.room[data-room="1"] #wi
+shMainView .section-kicker{
+  css\style.css:979:  text-align:center;
+> css\style.css:980:  transform:translateY(4
+0px);
+  css\style.css:981:  font-size:20px;
+  css\style.css:982:}
+  css\style.css:983:
+  css\style.css:984:.room[data-room="1"] #wi
+shMainView .section-title{
+> css\style.css:985:  transform:translateY(3
+0px);
+  css\style.css:986:  font-size:15px;
+  css\style.css:987:  display:block;
+  css\style.css:988:  width:85%;
+  css\style.css:994:
+  css\style.css:995:.room[data-room="1"] #wi
+shMainView .section-copy{
+> css\style.css:996:  transform:translateY(2
+0px);
+  css\style.css:997:     text-align:justify;
+  css\style.css:998:}
+  css\style.css:999:
+  css\style.css:1002:  height:clamp(150px,24
+vh,190px);
+  css\style.css:1003:  margin:clamp(14px,3vh
+,25px) auto;
+> css\style.css:1004:  transform:translateX(
+0) translateY(10px);
+  css\style.css:1005:}
+  css\style.css:1006:  /*tekan aja*/
+  css\style.css:1007:.room[data-room="1"] #w
+ishMainView .wish-hint{
+> css\style.css:1008:  transform:translateY(
+-110px);
+  css\style.css:1009:  font-size:14px;
+  css\style.css:1010:}
+  css\style.css:1011:
+  css\style.css:1012:.room[data-room="1"] #w
+ishMainView .actions{
+> css\style.css:1013:  transform:translateY(
+-25px);
+  css\style.css:1014:  gap:12px;
+  css\style.css:1015:  width:100%;
+  css\style.css:1016:  justify-content:cente
+r;
+  css\style.css:1070:  font-size:20px;
+  css\style.css:1071:  letter-spacing:3px;
+> css\style.css:1072:  text-transform:upperc
+ase;
+  css\style.css:1073:}
+  css\style.css:1074:
+  css\style.css:1075:.room[data-room="1"] #w
+ishMessageView .section-title{
+  css\style.css:1140:
+  css\style.css:1141:.room[data-room="1"] #w
+ishMessageAdd:active{
+> css\style.css:1142:  transform:scale(.96);
+  css\style.css:1143:}
+  css\style.css:1144:/* ====================
+=================
+  css\style.css:1145:   5. GRID KARTU PESAN
+  css\style.css:1224:    inset 0 1px 0 rgba(
+255,255,255,.65);
+  css\style.css:1225:
+> css\style.css:1226:  transform:rotate(-1.5
+deg);
+  css\style.css:1227:
+  css\style.css:1228:  transition:
+> css\style.css:1229:    transform .3s ease,
+  css\style.css:1230:    box-shadow .3s ease
+;
+  css\style.css:1231:}
+  css\style.css:1232:
+  css\style.css:1235:.room[data-room="1"] .w
+ish-message-card:nth-child(4n+1){
+  css\style.css:1236:  --note-bg:#ffe4e5;
+> css\style.css:1237:  transform:rotate(-1.5
+deg);
+  css\style.css:1238:}
+  css\style.css:1239:
+  css\style.css:1240:.room[data-room="1"] .w
+ish-message-card:nth-child(4n+2){
+  css\style.css:1241:  --note-bg:#fff0d9;
+> css\style.css:1242:  transform:rotate(1.3d
+eg);
+  css\style.css:1243:}
+  css\style.css:1244:
+  css\style.css:1245:.room[data-room="1"] .w
+ish-message-card:nth-child(4n+3){
+  css\style.css:1246:  --note-bg:#e4f0e5;
+> css\style.css:1247:  transform:rotate(-1de
+g);
+  css\style.css:1248:}
+  css\style.css:1249:
+  css\style.css:1250:.room[data-room="1"] .w
+ish-message-card:nth-child(4n+4){
+  css\style.css:1251:  --note-bg:#e5e9f7;
+> css\style.css:1252:  transform:rotate(1.6d
+eg);
+  css\style.css:1253:}
+  css\style.css:1254:
+  css\style.css:1255:/* SELOTIP KERTAS */
+  css\style.css:1258:  content:"";
+  css\style.css:1259:  position:absolute;
+> css\style.css:1260:  top:7px;
+  css\style.css:1261:  left:50%;
+  css\style.css:1262:  z-index:2;
+  css\style.css:1263:
+  css\style.css:1270:  border-right:1px soli
+d rgba(255,255,255,.5);
+  css\style.css:1271:
+> css\style.css:1272:  transform:translateX(
+-50%) rotate(-3deg);
+  css\style.css:1273:  pointer-events:none;
+  css\style.css:1274:}
+  css\style.css:1275:
+  css\style.css:1280:
+  css\style.css:1281:  position:absolute;
+> css\style.css:1282:  top:15px;
+  css\style.css:1283:  right:11px;
+  css\style.css:1284:
+  css\style.css:1285:  color:rgba(183,87,112
+,.35);
+  css\style.css:1366:  min-height:30px;
+  css\style.css:1367:
+> css\style.css:1368:  margin-top:auto;
+  css\style.css:1369:  padding:0;
+  css\style.css:1370:
+  css\style.css:1371:  display:flex;
+  css\style.css:1417:  transition:
+  css\style.css:1418:    background .25s eas
+e,
+> css\style.css:1419:    transform .25s ease
+,
+  css\style.css:1420:    box-shadow .25s eas
+e;
+  css\style.css:1421:}
+  css\style.css:1422:/* KEDUA TOMBOL - TENGA
+H DAN TIDAK KELUAR KARTU */
+  css\style.css:1438:.room[data-room="1"] .w
+ish-message-card button:nth-of-type(1){
+  css\style.css:1439:  left:calc(50% - 5px) 
+!important;
+> css\style.css:1440:  transform:translateX(
+-100%);
+  css\style.css:1441:}
+  css\style.css:1442:
+  css\style.css:1443:/* HAPUS */
+  css\style.css:1444:.room[data-room="1"] .w
+ish-message-card button:nth-of-type(2){
+  css\style.css:1445:  left:calc(50% + 5px) 
+!important;
+> css\style.css:1446:  transform:none;
+  css\style.css:1447:}
+  css\style.css:1448:
+  css\style.css:1449:/* ====================
+=================
+  css\style.css:1454:
+  css\style.css:1455:  .room[data-room="1"] 
+.wish-message-card:hover{
+> css\style.css:1456:    transform:rotate(0)
+ translateY(-2px) scale(1.025);
+  css\style.css:1457:    z-index:3;
+  css\style.css:1458:
+  css\style.css:1459:    box-shadow:
+  css\style.css:1464:  .room[data-room="1"] 
+.wish-message-card button:hover{
+  css\style.css:1465:    background:#fff;
+> css\style.css:1466:    transform:translate
+Y(-1px);
+  css\style.css:1467:    box-shadow:0 3px 8p
+x rgba(0,0,0,.08);
+  css\style.css:1468:  }
+  css\style.css:1469:}
+  css\style.css:1472:
+  css\style.css:1473:.room[data-room="1"] .w
+ish-message-card button:active{
+> css\style.css:1474:  transform:scale(.96);
+  css\style.css:1475:}
+  css\style.css:1476:
+  css\style.css:1477:/* AKSESIBILITAS */
+  css\style.css:1507:  position:static !impo
+rtant;
+  css\style.css:1508:  inset:auto !important
+;
+> css\style.css:1509:  transform:none !impor
+tant;
+  css\style.css:1510:
+  css\style.css:1511:  display:block !import
+ant;
+  css\style.css:1512:  width:180px;
+  css\style.css:1690:.room[data-room="1"] #w
+ishMessageSave:hover{
+  css\style.css:1691:  filter:brightness(1.1
+5);
+> css\style.css:1692:  transform:translateY(
+-1px);
+  css\style.css:1693:}
+  css\style.css:1694:
+  css\style.css:1695:.room[data-room="1"] #w
+ishMessageDelete:hover{
+  css\style.css:1831:  from{
+  css\style.css:1832:    opacity:0;
+> css\style.css:1833:    transform:translate
+Y(12px);
+  css\style.css:1834:  }
+  css\style.css:1835:
+  css\style.css:1836:  to{
+  css\style.css:1837:    opacity:1;
+> css\style.css:1838:    transform:translate
+Y(0);
+  css\style.css:1839:  }
+  css\style.css:1840:}
+  css\style.css:1841:
+  css\style.css:2030:
+  css\style.css:2031:  .room[data-room="1"] 
+#wishMainView .section-copy{
+> css\style.css:2032:    margin-bottom:12px;
+  css\style.css:2033:  }
+  css\style.css:2034:
+  css\style.css:2035:  .room[data-room="1"] 
+#wishMessageView{
+> css\style.css:2036:    padding-top:12px;
+  css\style.css:2037:    padding-bottom:12px
+;
+  css\style.css:2038:  }
+  css\style.css:2039:
+  css\style.css:2261:
+  css\style.css:2262:.app:has(.room[data-roo
+m="2"].active) .topbar{
+> css\style.css:2263:  top:0;
+> css\style.css:2264:  margin-bottom:0;
+  css\style.css:2265:}
+  css\style.css:2266:
+  css\style.css:2267:/* ROOM 2 */
+  css\style.css:2373:  position:relative;
+  css\style.css:2374:  flex-shrink:0;
+> css\style.css:2375:  margin-top:12px;
+  css\style.css:2376:}
+  css\style.css:2377:
+  css\style.css:2378:
+  css\style.css:2437:  overflow:hidden;
+  css\style.css:2438:  .room[data-room="2"] 
+#cam{
+> css\style.css:2439:  transform:translateY(
+10px);
+  css\style.css:2440:.room[data-room="2"] #c
+am{
+  css\style.css:2441:  min-height:px;
+  css\style.css:2442:  height:10%;
+  css\style.css:2460:  .room[data-room="2"] 
+.section-copy{
+  css\style.css:2461:    font-size:12px;
+> css\style.css:2462:    margin-bottom:8px;
+  css\style.css:2463:  }
+  css\style.css:2464:
+  css\style.css:2465:  .room[data-room="2"] 
+.selfie-divider{
+  css\style.css:2556:
+  css\style.css:2557:[data-room="2"] #v.m {
+> css\style.css:2558:  transform: scaleX(-1)
+;
+  css\style.css:2559:}
+  css\style.css:2560:
+  css\style.css:2561:/* GRID KAMERA */
+  css\style.css:2615:[data-room="2"] .top {
+  css\style.css:2616:  position: absolute;
+> css\style.css:2617:  top: calc(14px + env(
+safe-area-inset-top,0px));
+  css\style.css:2618:  left: 0;
+  css\style.css:2619:  right: 0;
+  css\style.css:2620:  display: flex;
+  css\style.css:2668:
+  css\style.css:2669:[data-room="2"] .nx:act
+ive {
+> css\style.css:2670:  transform: scale(.94)
+;
+  css\style.css:2671:}
+  css\style.css:2672:
+  css\style.css:2673:/* KONTROL KAMERA */
+  css\style.css:2717:  border-radius: 50%;
+  css\style.css:2718:  background: #fff;
+> css\style.css:2719:  transition: transform
+ .12s;
+  css\style.css:2720:}
+  css\style.css:2721:
+  css\style.css:2722:[data-room="2"] .sh:act
+ive i {
+> css\style.css:2723:  transform: scale(.84)
+;
+  css\style.css:2724:}
+  css\style.css:2725:
+  css\style.css:2726:/* THUMBNAIL DAN FLIP *
+/
+  css\style.css:2763:
+  css\style.css:2764:[data-room="2"] .fl:act
+ive {
+> css\style.css:2765:  transform: rotate(180
+deg);
+  css\style.css:2766:}
+  css\style.css:2767:
+  css\style.css:2768:/* PESAN KAMERA */
+  css\style.css:2769:[data-room="2"] .msg {
+  css\style.css:2770:  position: absolute;
+> css\style.css:2771:  top: calc(60px + env(
+safe-area-inset-top,0px));
+  css\style.css:2772:  left: 0;
+  css\style.css:2773:  right: 0;
+  css\style.css:2774:  bottom: calc(130px + 
+env(safe-area-inset-bottom,0px));
+  css\style.css:2824:[data-room="2"] #toast 
+{
+  css\style.css:2825:  position: absolute;
+> css\style.css:2826:  top: calc(68px + env(
+safe-area-inset-top,0px));
+  css\style.css:2827:  left: 50%;
+> css\style.css:2828:  transform: translateX
+(-50%);
+  css\style.css:2829:  z-index: 9;
+  css\style.css:2830:  padding: 9px 18px;
+  css\style.css:2831:  font-weight: 600;
+
+

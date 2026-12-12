@@ -1,0 +1,34 @@
+﻿
+  index.html:20:    <source src="asse
+ts/audio/videoplayback.weba" type="au
+dio/webm">
+  index.html:21:  </audio>
+  index.html:22:
+> index.html:23:  <div class="app">
+  index.html:24:
+  index.html:25:    <!-- TOP BAR -->
+> index.html:26:    <div class="topba
+r">
+  index.html:27:      <button
+  index.html:28:        type="button"
+  index.html:29:        class="music"
+  index.html:30:        id="musicBtn"
+  index.html:31:        aria-label="P
+utar atau jeda musik">
+  index.html:34:    </div>
+  index.html:35:
+  index.html:36:    <!-- PROGRESS -->
+> index.html:37:    <div class="progr
+ess">
+> index.html:38:      <i id="progress
+"></i>
+  index.html:39:    </div>
+  index.html:40:
+  index.html:41:    <main>
+  index.html:42:      <!-- ROOM 0: BI
+RTHDAY GREETING -->
+  index.html:43:        <section clas
+s="room room-cover active" data-room=
+"0">
+
+

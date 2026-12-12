@@ -1,0 +1,666 @@
+﻿
+  css\style.css:11: radial-gradient(circle a
+t 50% 88%,rgba(22,50,84,.42),transparent 42%
+),
+  css\style.css:12: linear-gradient(150deg,#
+060E18 0%,#122A48 52%,#091627 100%);color:va
+r(--cream);font-family:'DM Sans',sans-serif;
+overflow-x:hidden}
+  css\style.css:13:body:before{content:"";po
+sition:fixed;inset:0;pointer-events:none;z-i
+ndex:-1;background:linear-gradient(120deg,tr
+ansparent 0 44%,rgba(138,192,248,.06) 50%,tr
+ansparent 56%)}
+> css\style.css:14:button{font:inherit}butto
+n,a{touch-action:manipulation;text-decoratio
+n:none}.app{width:min(100%,620px);margin:aut
+o;padding:22px 16px 70px}.topbar{position:re
+lative!important;top:20px!important;z-index:
+20;display:flex;justify-content:flex-end;mar
+gin-bottom:18px}.music{width:44px;height:44p
+x;border:1px solid var(--line);border-top-co
+lor:var(--shine);border-radius:50%;backgroun
+d:rgba(14,32,56,.56);color:var(--champ);back
+drop-filter:blur(20px);box-shadow:0 12px 30p
+x rgba(3,8,15,.48),inset 0 1px 0 var(--shine
+);cursor:pointer;font-weight:700;transition:
+.25s var(--ease);position:fixed;right:20px;b
+ottom:85px;z-index:999}.music:hover{transfor
+m:translateY(-2px);background:rgba(25,58,97,
+.68)}.music.playing{border-color:var(--peach
+);box-shadow:0 0 0 4px rgba(138,192,248,.16)
+,0 12px 30px rgba(3,8,15,.48)}.room{display:
+none;min-height:calc(100vh - 70px);align-ite
+ms:center;justify-content:center;padding:18p
+x 0}.room.active{display:flex;animation:room
+In .7s var(--ease)}
+  css\style.css:15:.card{position:relative;w
+idth:100%;padding:38px 26px;border:1px solid
+ var(--line);border-top-color:var(--shine);b
+order-left-color:rgba(185,217,252,.34);borde
+r-radius:var(--radius);background:linear-gra
+dient(145deg,rgba(28,64,106,.46),rgba(8,19,3
+3,.64) 55%,rgba(16,38,66,.50));box-shadow:va
+r(--shadow),inset 0 1px 0 var(--shine);overf
+low:hidden;backdrop-filter:blur(24px) satura
+te(135%)}.card:before{content:"";position:ab
+solute;width:260px;height:260px;right:-130px
+;top:-140px;border-radius:50%;background:rad
+ial-gradient(circle,rgba(138,192,248,.22),tr
+ansparent 70%);pointer-events:none}.card:aft
+er{content:"";position:absolute;width:240px;
+height:240px;left:-130px;bottom:-130px;borde
+r-radius:50%;background:radial-gradient(circ
+le,rgba(78,137,206,.22),transparent 70%);poi
+nter-events:none}
+  css\style.css:16:.content{position:relativ
+e;z-index:2}.eyebrow{margin:0 0 13px;color:v
+ar(--champ);font-size:10px;font-weight:700;l
+etter-spacing:.34em;text-transform:uppercase
+}.hero-title{margin:0;font-family:'Cormorant
+ Garamond',serif;font-size:clamp(48px,13vw,7
+6px);line-height:.86;font-weight:600;letter-
+spacing:-.035em;color:var(--cream);text-shad
+ow:0 8px 34px rgba(3,8,15,.48)}.hero-title e
+m{display:block;color:var(--peach);font-styl
+e:italic}.subtitle{margin:18px auto 0;max-wi
+dth:430px;color:var(--muted);font-size:14px;
+line-height:1.75}.divider{width:110px;height
+:1px;margin:25px auto;background:linear-grad
+ient(90deg,transparent,var(--peach),transpar
+ent)}
+  css\style.css:17:.profile{width:104px;heig
+ht:104px;margin:28px auto 22px;border-radius
+:50%;padding:4px;background:linear-gradient(
+135deg,var(--champ),var(--rose2),var(--rose)
+);box-shadow:0 0 0 7px rgba(138,192,248,.14)
+,0 18px 42px rgba(3,8,15,.45);transition:.25
+s var(--ease)}.profile:hover{transform:scale
+(1.04)}.profile img{width:100%;height:100%;b
+order-radius:50%;object-fit:cover;display:bl
+ock;background:#163254;cursor:zoom-in}.count
+down{display:grid;grid-template-columns:repe
+at(4,1fr);gap:8px;margin:24px 0}.time{paddin
+g:12px 5px;border:1px solid var(--line);bord
+er-top-color:var(--shine);border-radius:16px
+;background:rgba(25,58,97,.36);backdrop-filt
+er:blur(14px);box-shadow:inset 0 1px 0 rgba(
+185,217,252,.20)}.time b{display:block;font-
+family:'Cormorant Garamond',serif;font-size:
+27px;color:var(--cream);line-height:1}.time 
+span{font-size:8px;letter-spacing:.14em;text
+-transform:uppercase;color:var(--muted);font
+-weight:600}
+  css\style.css:18:.btn{border:0;border-radi
+us:999px;padding:13px 19px;cursor:pointer;tr
+ansition:.25s var(--ease);font-weight:700;di
+splay:inline-flex;align-items:center;justify
+-content:center;gap:8px;font-size:12.5px}.bt
+n-primary{color:var(--cream);background:line
+ar-gradient(135deg,#2F68A8 0%,#173961 100%);
+border:1px solid rgba(185,217,252,.34);box-s
+hadow:0 12px 28px rgba(23,57,97,.38),inset 0
+ 1px 0 rgba(185,217,252,.36)}.btn-secondary{
+color:var(--cream);background:rgba(25,58,97,
+.38);border:1px solid var(--line);backdrop-f
+ilter:blur(14px);box-shadow:inset 0 1px 0 rg
+ba(185,217,252,.22)}.btn-danger{color:var(--
+champ);background:rgba(10,23,41,.60);border:
+1px solid rgba(138,192,248,.28)}.btn:hover{t
+ransform:translateY(-2px);filter:brightness(
+1.08)}.btn.is-locked{opacity:.88}.actions{di
+splay:flex;justify-content:center;gap:10px;f
+lex-wrap:wrap}.section-title{text-align:cent
+er;margin:0;font-family:'Cormorant Garamond'
+,serif;font-size:43px;font-weight:600;color:
+var(--cream)}.section-kicker{text-align:cent
+er;color:var(--champ);font-size:10px;font-we
+ight:700;letter-spacing:.3em;text-transform:
+uppercase;margin-bottom:9px}.section-copy{te
+xt-align:center;color:var(--muted);line-heig
+ht:1.75;font-size:13px;margin:12px auto 25px
+;max-width:430px}
+  css\style.css:19:
+  css\style.css:20:/* Peringatan di atas tom
+bol Mulai Ceritanya */
+  css\style.css:21:.countdown-alert-wrap{wid
+th:100%;max-width:400px;margin:0 auto 12px;d
+isplay:flex;justify-content:center;align-ite
+ms:center;pointer-events:none}
+  css\style.css:22:.countdown-alert{width:10
+0%;padding:11px 16px;border-radius:16px;back
+ground:linear-gradient(135deg,rgba(25,58,97,
+.92),rgba(11,25,44,.95));border:1px solid va
+r(--line);border-top-color:var(--shine);box-
+shadow:0 14px 32px rgba(3,8,15,.48),inset 0 
+1px 0 rgba(185,217,252,.24);backdrop-filter:
+blur(18px);-webkit-backdrop-filter:blur(18px
+);color:var(--cream);font-size:12px;line-hei
+ght:1.55;text-align:center;opacity:0;transfo
+rm:translateY(8px) translateX(0);transition:
+opacity .28s var(--ease),transform .28s var(
+--ease)}
+  css\style.css:114:   GLOBAL PROGRESS BAR
+  css\style.css:115:   =====================
+================ */
+  css\style.css:116:
+> css\style.css:117:.progress{
+  css\style.css:118:  height:4px;
+  css\style.css:119:  background:rgba(138,19
+2,248,.18);
+  css\style.css:120:  border-radius:9px;
+  css\style.css:121:  overflow:hidden;
+  css\style.css:122:  margin:0 0 18px;
+  css\style.css:123:}
+  css\style.css:124:
+  css\style.css:125:/* POSISI PROGRESS SETIA
+P ROOM */
+> css\style.css:126:.app:has(.room-cover.act
+ive) .progress,
+> css\style.css:127:.app:has(.room[data-room
+="1"].active) .progress,
+> css\style.css:128:.app:has(.room[data-room
+="2"].active) .progress,
+> css\style.css:129:.app:has(.room[data-room
+="3"].active) .progress,
+> css\style.css:130:.app:has(.room[data-room
+="4"].active) .progress,
+> css\style.css:131:.app:has(.room[data-room
+="5"].active) .progress,
+> css\style.css:132:.app:has(.room[data-room
+="6"].active) .progress{
+  css\style.css:133:  margin-top:0px;
+  css\style.css:134:  margin-bottom:-30px;
+  css\style.css:135:}
+  css\style.css:136:
+  css\style.css:137:
+  css\style.css:138:/* NOTIFIKASI DI ATAS VI
+DEO LILIN ROOM 1 */
+  css\style.css:139:.toast{
+  css\style.css:140:  position:fixed;
+  css\style.css:236:  overflow:visible;
+  css\style.css:237:}
+  css\style.css:238:
+> css\style.css:239:/* GRID ROOM 3 MENGIKUTI
+ ROOM 4 */
+  css\style.css:240:.portrait-grid{
+  css\style.css:241:  display:grid;
+  css\style.css:242:  grid-template-columns:
+repeat(2,minmax(0,1fr));
+  css\style.css:243:  gap:10px;
+  css\style.css:244:  margin: top 0;
+  css\style.css:245:  align-items:start;
+  css\style.css:246:  width:100%;
+  css\style.css:247:  min-width:0;
+  css\style.css:257:
+  css\style.css:258:}
+  css\style.css:259:
+> css\style.css:260:/* KARTU SAMA DENGAN ROO
+M 4 */
+  css\style.css:261:.portrait-memory{
+  css\style.css:262:  position:relative;
+  css\style.css:263:  min-width:0;
+  css\style.css:264:  border:1px solid var(-
+-line);
+  css\style.css:265:  border-top-color:var(-
+-shine);
+  css\style.css:266:  border-radius:18px;
+  css\style.css:267:  overflow:hidden;
+  css\style.css:268:  background:rgba(25,58,
+97,.36);
+  css\style.css:270:  cursor:default;
+  css\style.css:271:}
+  css\style.css:272:
+> css\style.css:273:/* FOTO SAMA DENGAN ROOM
+ 4 */
+  css\style.css:274:.portrait-memory img{
+  css\style.css:275:  display:block;
+  css\style.css:276:  width:100%;
+  css\style.css:277:  aspect-ratio:1;
+  css\style.css:278:  object-fit:cover;
+  css\style.css:279:}
+  css\style.css:280:
+  css\style.css:281:/* NOMOR DAN TANGGAL OVE
+RLAY */
+  css\style.css:768:  flex-direction:column;
+  css\style.css:769:}
+  css\style.css:770:/* RAPATKAN AREA ATAS RO
+OM 0 */
+> css\style.css:771:.app:has(.room-cover.act
+ive) .topbar{
+  css\style.css:772:  top:0;
+  css\style.css:773:  margin-bottom:0;
+  css\style.css:774:}
+  css\style.css:775:
+  css\style.css:776:/* POSISI COVER */
+  css\style.css:777:.room-cover.active{
+  css\style.css:778:  display:flex;
+  css\style.css:779:  flex:1 1 auto;
+  css\style.css:940:  flex-direction:column;
+  css\style.css:941:}
+  css\style.css:942:
+> css\style.css:943:.app:has(.room[data-room
+="1"].active) .topbar{
+  css\style.css:944:  top:0;
+  css\style.css:945:  margin-bottom:0;
+  css\style.css:946:}
+  css\style.css:947:
+  css\style.css:948:.room[data-room="1"].act
+ive{
+  css\style.css:949:  display:flex;
+  css\style.css:950:  flex:1 1 auto;
+  css\style.css:951:  width:100%;
+  css\style.css:1232:
+  css\style.css:1233:/* VARIASI WARNA */
+  css\style.css:1234:
+> css\style.css:1235:.room[data-room="1"] .w
+ish-message-card:nth-child(4n+1){
+  css\style.css:1236:  --note-bg:#ffe4e5;
+  css\style.css:1237:  transform:rotate(-1.5
+deg);
+  css\style.css:1238:}
+  css\style.css:1239:
+> css\style.css:1240:.room[data-room="1"] .w
+ish-message-card:nth-child(4n+2){
+  css\style.css:1241:  --note-bg:#fff0d9;
+  css\style.css:1242:  transform:rotate(1.3d
+eg);
+  css\style.css:1243:}
+  css\style.css:1244:
+> css\style.css:1245:.room[data-room="1"] .w
+ish-message-card:nth-child(4n+3){
+  css\style.css:1246:  --note-bg:#e4f0e5;
+  css\style.css:1247:  transform:rotate(-1de
+g);
+  css\style.css:1248:}
+  css\style.css:1249:
+> css\style.css:1250:.room[data-room="1"] .w
+ish-message-card:nth-child(4n+4){
+  css\style.css:1251:  --note-bg:#e5e9f7;
+  css\style.css:1252:  transform:rotate(1.6d
+eg);
+  css\style.css:1253:}
+  css\style.css:1254:
+  css\style.css:1255:/* SELOTIP KERTAS */
+  css\style.css:1256:
+  css\style.css:1257:.room[data-room="1"] .w
+ish-message-card::before{
+  css\style.css:1258:  content:"";
+  css\style.css:2182:  min-width:0;
+  css\style.css:2183:  max-width:100%;
+  css\style.css:2184:}
+> css\style.css:2185:/* ROOM 3 - LEBAR CARD 
+SAMA DENGAN ROOM 4 */
+  css\style.css:2186:.room[data-room="3"]{
+  css\style.css:2187:  width:100%;
+  css\style.css:2188:  box-sizing:border-box
+;
+  css\style.css:2189:  overflow-x:hidden;
+  css\style.css:2190:}
+  css\style.css:2191:
+  css\style.css:2192:.room[data-room="3"] .c
+ard{
+  css\style.css:2193:  width:100%;
+  css\style.css:2259:
+  css\style.css:2260:/* TOPBAR */
+  css\style.css:2261:
+> css\style.css:2262:.app:has(.room[data-roo
+m="2"].active) .topbar{
+  css\style.css:2263:  top:0;
+  css\style.css:2264:  margin-bottom:0;
+  css\style.css:2265:}
+  css\style.css:2266:
+  css\style.css:2267:/* ROOM 2 */
+  css\style.css:2268:
+  css\style.css:2269:.room[data-room="2"].ac
+tive{
+  css\style.css:2270:  display:flex;
+  css\base\base.css:11: radial-gradient(circ
+le at 50% 88%,rgba(22,50,84,.42),transparent
+ 42%),
+  css\base\base.css:12: linear-gradient(150d
+eg,#060E18 0%,#122A48 52%,#091627 100%);colo
+r:var(--cream);font-family:'DM Sans',sans-se
+rif;overflow-x:hidden}
+  css\base\base.css:13:body:before{content:"
+";position:fixed;inset:0;pointer-events:none
+;z-index:-1;background:linear-gradient(120de
+g,transparent 0 44%,rgba(138,192,248,.06) 50
+%,transparent 56%)}
+> css\base\base.css:14:button{font:inherit}b
+utton,a{touch-action:manipulation;text-decor
+ation:none}.app{width:min(100%,620px);margin
+:auto;padding:22px 16px 70px}.topbar{positio
+n:relative!important;top:20px!important;z-in
+dex:20;display:flex;justify-content:flex-end
+;margin-bottom:18px}.music{width:44px;height
+:44px;border:1px solid var(--line);border-to
+p-color:var(--shine);border-radius:50%;backg
+round:rgba(14,32,56,.56);color:var(--champ);
+backdrop-filter:blur(20px);box-shadow:0 12px
+ 30px rgba(3,8,15,.48),inset 0 1px 0 var(--s
+hine);cursor:pointer;font-weight:700;transit
+ion:.25s var(--ease);position:fixed;right:20
+px;bottom:85px;z-index:999}.music:hover{tran
+sform:translateY(-2px);background:rgba(25,58
+,97,.68)}.music.playing{border-color:var(--p
+each);box-shadow:0 0 0 4px rgba(138,192,248,
+.16),0 12px 30px rgba(3,8,15,.48)}.room{disp
+lay:none;min-height:calc(100vh - 70px);align
+-items:center;justify-content:center;padding
+:18px 0}.room.active{display:flex;animation:
+roomIn .7s var(--ease)}
+  css\base\base.css:15:.card{position:relati
+ve;width:100%;padding:38px 26px;border:1px s
+olid var(--line);border-top-color:var(--shin
+e);border-left-color:rgba(185,217,252,.34);b
+order-radius:var(--radius);background:linear
+-gradient(145deg,rgba(28,64,106,.46),rgba(8,
+19,33,.64) 55%,rgba(16,38,66,.50));box-shado
+w:var(--shadow),inset 0 1px 0 var(--shine);o
+verflow:hidden;backdrop-filter:blur(24px) sa
+turate(135%)}.card:before{content:"";positio
+n:absolute;width:260px;height:260px;right:-1
+30px;top:-140px;border-radius:50%;background
+:radial-gradient(circle,rgba(138,192,248,.22
+),transparent 70%);pointer-events:none}.card
+:after{content:"";position:absolute;width:24
+0px;height:240px;left:-130px;bottom:-130px;b
+order-radius:50%;background:radial-gradient(
+circle,rgba(78,137,206,.22),transparent 70%)
+;pointer-events:none}
+  css\base\base.css:16:.content{position:rel
+ative;z-index:2}.eyebrow{margin:0 0 13px;col
+or:var(--champ);font-size:10px;font-weight:7
+00;letter-spacing:.34em;text-transform:upper
+case}.hero-title{margin:0;font-family:'Cormo
+rant Garamond',serif;font-size:clamp(48px,13
+vw,76px);line-height:.86;font-weight:600;let
+ter-spacing:-.035em;color:var(--cream);text-
+shadow:0 8px 34px rgba(3,8,15,.48)}.hero-tit
+le em{display:block;color:var(--peach);font-
+style:italic}.subtitle{margin:18px auto 0;ma
+x-width:430px;color:var(--muted);font-size:1
+4px;line-height:1.75}.divider{width:110px;he
+ight:1px;margin:25px auto;background:linear-
+gradient(90deg,transparent,var(--peach),tran
+sparent)}
+  css\base\base.css:17:.profile{width:104px;
+height:104px;margin:28px auto 22px;border-ra
+dius:50%;padding:4px;background:linear-gradi
+ent(135deg,var(--champ),var(--rose2),var(--r
+ose));box-shadow:0 0 0 7px rgba(138,192,248,
+.14),0 18px 42px rgba(3,8,15,.45);transition
+:.25s var(--ease)}.profile:hover{transform:s
+cale(1.04)}.profile img{width:100%;height:10
+0%;border-radius:50%;object-fit:cover;displa
+y:block;background:#163254;cursor:zoom-in}.c
+ountdown{display:grid;grid-template-columns:
+repeat(4,1fr);gap:8px;margin:24px 0}.time{pa
+dding:12px 5px;border:1px solid var(--line);
+border-top-color:var(--shine);border-radius:
+16px;background:rgba(25,58,97,.36);backdrop-
+filter:blur(14px);box-shadow:inset 0 1px 0 r
+gba(185,217,252,.20)}.time b{display:block;f
+ont-family:'Cormorant Garamond',serif;font-s
+ize:27px;color:var(--cream);line-height:1}.t
+ime span{font-size:8px;letter-spacing:.14em;
+text-transform:uppercase;color:var(--muted);
+font-weight:600}
+  css\base\base.css:18:.btn{border:0;border-
+radius:999px;padding:13px 19px;cursor:pointe
+r;transition:.25s var(--ease);font-weight:70
+0;display:inline-flex;align-items:center;jus
+tify-content:center;gap:8px;font-size:12.5px
+}.btn-primary{color:var(--cream);background:
+linear-gradient(135deg,#2F68A8 0%,#173961 10
+0%);border:1px solid rgba(185,217,252,.34);b
+ox-shadow:0 12px 28px rgba(23,57,97,.38),ins
+et 0 1px 0 rgba(185,217,252,.36)}.btn-second
+ary{color:var(--cream);background:rgba(25,58
+,97,.38);border:1px solid var(--line);backdr
+op-filter:blur(14px);box-shadow:inset 0 1px 
+0 rgba(185,217,252,.22)}.btn-danger{color:va
+r(--champ);background:rgba(10,23,41,.60);bor
+der:1px solid rgba(138,192,248,.28)}.btn:hov
+er{transform:translateY(-2px);filter:brightn
+ess(1.08)}.btn.is-locked{opacity:.88}.action
+s{display:flex;justify-content:center;gap:10
+px;flex-wrap:wrap}.section-title{text-align:
+center;margin:0;font-family:'Cormorant Garam
+ond',serif;font-size:43px;font-weight:600;co
+lor:var(--cream)}.section-kicker{text-align:
+center;color:var(--champ);font-size:10px;fon
+t-weight:700;letter-spacing:.3em;text-transf
+orm:uppercase;margin-bottom:9px}.section-cop
+y{text-align:center;color:var(--muted);line-
+height:1.75;font-size:13px;margin:12px auto 
+25px;max-width:430px}
+  css\base\base.css:19:
+  css\components\progress.css:2:   GLOBAL PR
+OGRESS BAR
+  css\components\progress.css:3:   =========
+============================ */
+  css\components\progress.css:4:
+> css\components\progress.css:5:.progress{
+  css\components\progress.css:6:  height:4px
+;
+  css\components\progress.css:7:  background
+:rgba(138,192,248,.18);
+  css\components\progress.css:8:  border-rad
+ius:9px;
+  css\components\progress.css:9:  overflow:h
+idden;
+  css\components\progress.css:10:  margin:0 
+0 18px;
+  css\components\progress.css:11:}
+  css\components\progress.css:12:
+  css\components\progress.css:13:/* POSISI P
+ROGRESS SETIAP ROOM */
+> css\components\progress.css:14:.app:has(.r
+oom-cover.active) .progress,
+> css\components\progress.css:15:.app:has(.r
+oom[data-room="1"].active) .progress,
+> css\components\progress.css:16:.app:has(.r
+oom[data-room="2"].active) .progress,
+> css\components\progress.css:17:.app:has(.r
+oom[data-room="3"].active) .progress,
+> css\components\progress.css:18:.app:has(.r
+oom[data-room="4"].active) .progress,
+> css\components\progress.css:19:.app:has(.r
+oom[data-room="5"].active) .progress,
+> css\components\progress.css:20:.app:has(.r
+oom[data-room="6"].active) .progress,
+> css\components\progress.css:21:.app:has(.r
+oom[data-room="7"].active) .progress{
+  css\components\progress.css:22:  margin-to
+p:0px;
+  css\components\progress.css:23:  margin-bo
+ttom:-30px;
+  css\components\progress.css:24:}
+  css\components\progress.css:25:
+  css\rooms\room-0-cover.css:31:  flex-direc
+tion:column;
+  css\rooms\room-0-cover.css:32:}
+  css\rooms\room-0-cover.css:33:/* RAPATKAN 
+AREA ATAS ROOM 0 */
+> css\rooms\room-0-cover.css:34:.app:has(.ro
+om-cover.active) .topbar{
+  css\rooms\room-0-cover.css:35:  top:0;
+  css\rooms\room-0-cover.css:36:  margin-bot
+tom:0;
+  css\rooms\room-0-cover.css:37:}
+  css\rooms\room-0-cover.css:38:
+  css\rooms\room-0-cover.css:39:/* POSISI CO
+VER */
+  css\rooms\room-0-cover.css:40:.room-cover.
+active{
+  css\rooms\room-0-cover.css:41:  display:fl
+ex;
+  css\rooms\room-0-cover.css:42:  flex:1 1 a
+uto;
+  css\rooms\room-1-wish.css:36:  flex-direct
+ion:column;
+  css\rooms\room-1-wish.css:37:}
+  css\rooms\room-1-wish.css:38:
+> css\rooms\room-1-wish.css:39:.app:has(.roo
+m[data-room="1"].active) .topbar{
+  css\rooms\room-1-wish.css:40:  top:0;
+  css\rooms\room-1-wish.css:41:  margin-bott
+om:0;
+  css\rooms\room-1-wish.css:42:}
+  css\rooms\room-1-wish.css:43:
+  css\rooms\room-1-wish.css:44:.room[data-ro
+om="1"].active{
+  css\rooms\room-1-wish.css:45:  display:fle
+x;
+  css\rooms\room-1-wish.css:46:  flex:1 1 au
+to;
+  css\rooms\room-1-wish.css:47:  width:100%;
+  css\rooms\room-1-wish.css:329:
+  css\rooms\room-1-wish.css:330:/* VARIASI W
+ARNA */
+  css\rooms\room-1-wish.css:331:
+> css\rooms\room-1-wish.css:332:.room[data-r
+oom="1"] .wish-message-card:nth-child(4n+1){
+  css\rooms\room-1-wish.css:333:  --note-bg:
+#ffe4e5;
+  css\rooms\room-1-wish.css:334:  transform:
+rotate(-1.5deg);
+  css\rooms\room-1-wish.css:335:}
+  css\rooms\room-1-wish.css:336:
+> css\rooms\room-1-wish.css:337:.room[data-r
+oom="1"] .wish-message-card:nth-child(4n+2){
+  css\rooms\room-1-wish.css:338:  --note-bg:
+#fff0d9;
+  css\rooms\room-1-wish.css:339:  transform:
+rotate(1.3deg);
+  css\rooms\room-1-wish.css:340:}
+  css\rooms\room-1-wish.css:341:
+> css\rooms\room-1-wish.css:342:.room[data-r
+oom="1"] .wish-message-card:nth-child(4n+3){
+  css\rooms\room-1-wish.css:343:  --note-bg:
+#e4f0e5;
+  css\rooms\room-1-wish.css:344:  transform:
+rotate(-1deg);
+  css\rooms\room-1-wish.css:345:}
+  css\rooms\room-1-wish.css:346:
+> css\rooms\room-1-wish.css:347:.room[data-r
+oom="1"] .wish-message-card:nth-child(4n+4){
+  css\rooms\room-1-wish.css:348:  --note-bg:
+#e5e9f7;
+  css\rooms\room-1-wish.css:349:  transform:
+rotate(1.6deg);
+  css\rooms\room-1-wish.css:350:}
+  css\rooms\room-1-wish.css:351:
+  css\rooms\room-1-wish.css:352:/* SELOTIP K
+ERTAS */
+  css\rooms\room-1-wish.css:353:
+  css\rooms\room-1-wish.css:354:.room[data-r
+oom="1"] .wish-message-card::before{
+  css\rooms\room-1-wish.css:355:  content:""
+;
+  css\rooms\room-2-camera.css:33:
+  css\rooms\room-2-camera.css:34:/* TOPBAR *
+/
+  css\rooms\room-2-camera.css:35:
+> css\rooms\room-2-camera.css:36:.app:has(.r
+oom[data-room="2"].active) .topbar{
+  css\rooms\room-2-camera.css:37:  top:0;
+  css\rooms\room-2-camera.css:38:  margin-bo
+ttom:0;
+  css\rooms\room-2-camera.css:39:}
+  css\rooms\room-2-camera.css:40:
+  css\rooms\room-2-camera.css:41:/* ROOM 2 *
+/
+  css\rooms\room-2-camera.css:42:
+  css\rooms\room-2-camera.css:43:.room[data-
+room="2"].active{
+  css\rooms\room-2-camera.css:44:  display:f
+lex;
+  css\rooms\room-3-gallery.css:71:  overflow
+:visible;
+  css\rooms\room-3-gallery.css:72:}
+  css\rooms\room-3-gallery.css:73:
+> css\rooms\room-3-gallery.css:74:/* GRID RO
+OM 3 MENGIKUTI ROOM 4 */
+  css\rooms\room-3-gallery.css:75:.portrait-
+grid{
+  css\rooms\room-3-gallery.css:76:  display:
+grid;
+  css\rooms\room-3-gallery.css:77:  grid-tem
+plate-columns:repeat(2,minmax(0,1fr));
+  css\rooms\room-3-gallery.css:78:  gap:10px
+;
+  css\rooms\room-3-gallery.css:79:  margin: 
+top 0;
+  css\rooms\room-3-gallery.css:80:  align-it
+ems:start;
+  css\rooms\room-3-gallery.css:81:  width:10
+0%;
+  css\rooms\room-3-gallery.css:82:  min-widt
+h:0;
+  css\rooms\room-3-gallery.css:92:
+  css\rooms\room-3-gallery.css:93:}
+  css\rooms\room-3-gallery.css:94:
+> css\rooms\room-3-gallery.css:95:/* KARTU S
+AMA DENGAN ROOM 4 */
+  css\rooms\room-3-gallery.css:96:.portrait-
+memory{
+  css\rooms\room-3-gallery.css:97:  position
+:relative;
+  css\rooms\room-3-gallery.css:98:  min-widt
+h:0;
+  css\rooms\room-3-gallery.css:99:  border:1
+px solid var(--line);
+  css\rooms\room-3-gallery.css:100:  border-
+top-color:var(--shine);
+  css\rooms\room-3-gallery.css:101:  border-
+radius:18px;
+  css\rooms\room-3-gallery.css:102:  overflo
+w:hidden;
+  css\rooms\room-3-gallery.css:103:  backgro
+und:rgba(25,58,97,.36);
+  css\rooms\room-3-gallery.css:105:  cursor:
+default;
+  css\rooms\room-3-gallery.css:106:}
+  css\rooms\room-3-gallery.css:107:
+> css\rooms\room-3-gallery.css:108:/* FOTO S
+AMA DENGAN ROOM 4 */
+  css\rooms\room-3-gallery.css:109:.portrait
+-memory img{
+  css\rooms\room-3-gallery.css:110:  display
+:block;
+  css\rooms\room-3-gallery.css:111:  width:1
+00%;
+  css\rooms\room-3-gallery.css:112:  aspect-
+ratio:1;
+  css\rooms\room-3-gallery.css:113:  object-
+fit:cover;
+  css\rooms\room-3-gallery.css:114:}
+  css\rooms\room-3-gallery.css:115:
+  css\rooms\room-3-gallery.css:116:/* NOMOR 
+DAN TANGGAL OVERLAY */
+  css\rooms\room-3-gallery.css:303:  min-wid
+th:0;
+  css\rooms\room-3-gallery.css:304:  max-wid
+th:100%;
+  css\rooms\room-3-gallery.css:305:}
+> css\rooms\room-3-gallery.css:306:/* ROOM 3
+ - LEBAR CARD SAMA DENGAN ROOM 4 */
+  css\rooms\room-3-gallery.css:307:.room[dat
+a-room="3"]{
+  css\rooms\room-3-gallery.css:308:  width:1
+00%;
+  css\rooms\room-3-gallery.css:309:  box-siz
+ing:border-box;
+  css\rooms\room-3-gallery.css:310:  overflo
+w-x:hidden;
+  css\rooms\room-3-gallery.css:311:}
+  css\rooms\room-3-gallery.css:312:
+  css\rooms\room-3-gallery.css:313:.room[dat
+a-room="3"] .card{
+  css\rooms\room-3-gallery.css:314:  width:1
+00%;
+
+

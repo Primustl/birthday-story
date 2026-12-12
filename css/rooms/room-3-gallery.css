@@ -1,0 +1,379 @@
+/* =====================================
+   ROOM 3 - SAVED PORTRAIT GALLERY
+   ===================================== */
+
+
+   /* =====================================
+   ROOM 3 - CARD MENGIKUTI KONTEN
+   ===================================== */
+
+.room[data-room="3"]{
+  display:none;
+  min-height:0;
+  height:auto;
+  align-items:flex-start;
+  justify-content:flex-start;
+  padding:18px 0;
+  overflow:visible;
+}
+
+.room[data-room="3"].active{
+  display:flex;
+}
+
+.room[data-room="3"] .card{
+  position:relative;
+  width:100%;
+  height:auto;
+  min-height:0;
+  max-height:none;
+  overflow:visible;
+}
+
+.room[data-room="3"] .content{
+  position:relative;
+  height:auto;
+  min-height:0;
+  overflow:visible;
+}
+
+.room[data-room="3"] #gallery{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+  width:100%;
+  height:auto;
+  max-height:none;
+  overflow:visible;
+}
+/* ROOM 3 - CARD DAN SCROLL */
+.room[data-room="3"].active{
+  display:flex;
+  align-items:flex-start;
+  justify-content:flex-start;
+  height:auto;
+  min-height:calc(100vh - 70px);
+  overflow:visible;
+  padding:18px 0;
+}
+
+.room[data-room="3"] .card{
+   transform: translateY(-0%);
+  height:auto;
+  min-height:0;
+  max-height:none;
+  overflow:visible;
+}
+
+.room[data-room="3"] .content{
+  height:auto;
+  min-height:0;
+  overflow:visible;
+}
+
+/* GRID ROOM 3 MENGIKUTI ROOM 4 */
+.portrait-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+  margin: top 0;
+  align-items:start;
+  width:100%;
+  min-width:0;
+  height:auto;
+  max-height:none;
+  overflow:visible;
+.portrait-memory img{
+  display:block;
+  width:100%;
+  aspect-ratio:1;
+  object-fit:cover;
+}
+
+}
+
+/* KARTU SAMA DENGAN ROOM 4 */
+.portrait-memory{
+  position:relative;
+  min-width:0;
+  border:1px solid var(--line);
+  border-top-color:var(--shine);
+  border-radius:18px;
+  overflow:hidden;
+  background:rgba(25,58,97,.36);
+  backdrop-filter:blur(16px);
+  cursor:default;
+}
+
+/* FOTO SAMA DENGAN ROOM 4 */
+.portrait-memory img{
+  display:block;
+  width:100%;
+  aspect-ratio:1;
+  object-fit:cover;
+}
+
+/* NOMOR DAN TANGGAL OVERLAY */
+.portrait-memory-head{
+  position:absolute;
+  top:0;
+  left:0;
+  right:0;
+  z-index:2;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:3px;
+  padding:7px 9px;
+  background:linear-gradient(
+    180deg,
+    rgba(5,15,29,.85),
+    transparent
+  );
+}
+
+.portrait-memory-head span:first-child{
+  color:#e2c58b;
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:.10em;
+}
+
+.portrait-memory-head span:last-child{
+  color:#fff;
+  font-size:9px;
+  text-align:right;
+}
+
+/* TOMBOL OVERLAY */
+/* POSISI SIMBOL SIMPAN DAN HAPUS */
+.portrait-memory-actions{
+  position:absolute;
+  right: 5px;
+  bottom:50px;
+  left:auto;
+  top:auto;
+  z-index:2;
+  display:flex;
+  align-items:center;
+  gap:5px;
+  padding:0;
+  transform:translate(0,-20);
+}
+.portrait-icon-btn{
+  width:25px;
+  height:25px;
+  min-height:25px;
+  padding:0;
+  border:1px solid rgba(185,217,252,.25);
+  border-radius:8px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  font-size:13px;
+  line-height:1;
+}
+
+.portrait-save-btn{
+  color:#f5e5c3;
+  background:linear-gradient(135deg,#2f68a8,#173961);
+  border-color:rgba(185,217,252,.35);
+}
+
+.portrait-delete-btn{
+  color:#e8c995;
+  background:rgba(10,23,41,.8);
+}
+
+/* PESAN KOSONG */
+.portrait-empty{
+  grid-column:1/-1;
+  
+}
+
+/* =====================================
+   ROOM 3 - POSISI CARD TETAP STABIL
+   ===================================== */
+
+@media(max-width:480px){
+
+  .room[data-room="3"]{
+    height:calc(100dvh - 110px);
+    min-height:0;
+    align-items:center;
+    justify-content:center;
+    padding:0;
+  }
+
+  .room[data-room="3"] .card{
+    height:100%;
+    max-height:100%;
+    display:flex;
+    flex-direction:column;
+    overflow:hidden;
+  }
+
+  .room[data-room="3"] .content{
+    min-height:0;
+    display:flex;
+    flex-direction:column;
+    flex:1;
+    overflow:hidden;
+  }
+
+  .room[data-room="3"] #gallery{
+    min-height:0;
+    flex:1;
+    overflow-y:auto;
+    overscroll-behavior:contain;
+    padding-bottom:8px;
+  }
+
+}
+
+
+/* =====================================
+   ROOM 3 - NATURAL PAGE SCROLL
+   ===================================== */
+
+.room[data-room="3"]{
+  min-height:0;
+  height:auto;
+  padding:18px 0;
+  align-items:flex-start;
+  justify-content:flex-start;
+  overflow:visible;
+}
+
+.room[data-room="3"].active{
+  display:flex;
+}
+
+.room[data-room="3"] .card{
+  width:100%;
+  height:auto;
+  min-height:0;
+  max-height:none;
+  flex:none;
+  overflow:visible;
+}
+
+.room[data-room="3"] .content{
+  width:100%;
+  height:auto;
+  min-height:0;
+  overflow:visible;
+}
+
+.room[data-room="3"] #gallery{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+  width:100%;
+  height:auto;
+  max-height:none;
+  overflow:visible;
+}
+/* ROOM 3 - FIX HORIZONTAL SCROLL */
+.room[data-room="3"]{
+  width:100%;
+  max-width:100%;
+  box-sizing:border-box;
+  overflow-x:hidden;
+  overflow-y:visible;
+}
+
+.room[data-room="3"] .card{
+  width:100%;
+  max-width:100%;
+  min-width:0;
+  box-sizing:border-box;
+}
+
+.room[data-room="3"] .content,
+.room[data-room="3"] #gallery{
+  width:100%;
+  max-width:100%;
+  min-width:0;
+  box-sizing:border-box;
+}
+
+.room[data-room="3"] .portrait-memory{
+  min-width:0;
+  max-width:100%;
+}
+/* ROOM 3 - LEBAR CARD SAMA DENGAN ROOM 4 */
+.room[data-room="3"]{
+  width:100%;
+  box-sizing:border-box;
+  overflow-x:hidden;
+}
+
+.room[data-room="3"] .card{
+  width:100%;
+  max-width:100%;
+  box-sizing:border-box;
+}
+
+.room[data-room="3"] .portrait-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  width:100%;
+  min-width:0;
+}
+
+.room[data-room="3"] .portrait-memory{
+  min-width:0;
+  width:100%;
+}
+
+/* ROOM 3 - KUNCI LEBAR CARD */
+.room[data-room="3"]{
+  width:100%;
+  max-width:100%;
+  min-width:0;
+  box-sizing:border-box;
+  overflow-x:hidden;
+}
+
+.room[data-room="3"] .card{
+  width:100%;
+  max-width:100%;
+  min-width:0;
+  box-sizing:border-box;
+  overflow:hidden;
+}
+
+.room[data-room="3"] .content,
+.room[data-room="3"] #gallery,
+.room[data-room="3"] .portrait-grid,
+.room[data-room="3"] .portrait-memory{
+  max-width:100%;
+  min-width:0;
+  box-sizing:border-box;
+  
+}
+
+/* ROOM 3 - TYPOGRAPHY */
+section.room[data-room="3"] .section-kicker{
+  font-size:30px;
+}
+
+section.room[data-room="3"] .section-title{
+  font-size:25px;
+}
+
+section.room[data-room="3"] .section-title::after{
+  content:"";
+  display:block;
+  width:100%;
+  height:2px;
+  margin:12px auto 0;
+  border-radius:2px;
+  background:linear-gradient(90deg,transparent,var(--shine),transparent);
+}
+
+section.room[data-room="3"] .section-copy{
+  font-size:13px;
+  line-height:1.7;
+}

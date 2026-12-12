@@ -1,0 +1,1482 @@
+﻿
+  css\base\base.css:11: radial-gradient(circ
+le at 50% 88%,rgba(22,50,84,.42),transparent
+ 42%),
+  css\base\base.css:12: linear-gradient(150d
+eg,#060E18 0%,#122A48 52%,#091627 100%);colo
+r:var(--cream);font-family:'DM Sans',sans-se
+rif;overflow-x:hidden}
+  css\base\base.css:13:body:before{content:"
+";position:fixed;inset:0;pointer-events:none
+;z-index:-1;background:linear-gradient(120de
+g,transparent 0 44%,rgba(138,192,248,.06) 50
+%,transparent 56%)}
+> css\base\base.css:14:button{font:inherit}b
+utton,a{touch-action:manipulation;text-decor
+ation:none}.app{width:min(100%,620px);margin
+:auto;padding:22px 16px 70px}.topbar{positio
+n:relative!important;top:20px!important;z-in
+dex:20;display:flex;justify-content:flex-end
+;margin-bottom:18px}.music{width:44px;height
+:44px;border:1px solid var(--line);border-to
+p-color:var(--shine);border-radius:50%;backg
+round:rgba(14,32,56,.56);color:var(--champ);
+backdrop-filter:blur(20px);box-shadow:0 12px
+ 30px rgba(3,8,15,.48),inset 0 1px 0 var(--s
+hine);cursor:pointer;font-weight:700;transit
+ion:.25s var(--ease);position:fixed;right:20
+px;bottom:85px;z-index:999}.music:hover{tran
+sform:translateY(-2px);background:rgba(25,58
+,97,.68)}.music.playing{border-color:var(--p
+each);box-shadow:0 0 0 4px rgba(138,192,248,
+.16),0 12px 30px rgba(3,8,15,.48)}.room{disp
+lay:none;min-height:calc(100vh - 70px);align
+-items:center;justify-content:center;padding
+:18px 0}.room.active{display:flex;animation:
+roomIn .7s var(--ease)}
+  css\base\base.css:15:.card{position:relati
+ve;width:100%;padding:38px 26px;border:1px s
+olid var(--line);border-top-color:var(--shin
+e);border-left-color:rgba(185,217,252,.34);b
+order-radius:var(--radius);background:linear
+-gradient(145deg,rgba(28,64,106,.46),rgba(8,
+19,33,.64) 55%,rgba(16,38,66,.50));box-shado
+w:var(--shadow),inset 0 1px 0 var(--shine);o
+verflow:hidden;backdrop-filter:blur(24px) sa
+turate(135%)}.card:before{content:"";positio
+n:absolute;width:260px;height:260px;right:-1
+30px;top:-140px;border-radius:50%;background
+:radial-gradient(circle,rgba(138,192,248,.22
+),transparent 70%);pointer-events:none}.card
+:after{content:"";position:absolute;width:24
+0px;height:240px;left:-130px;bottom:-130px;b
+order-radius:50%;background:radial-gradient(
+circle,rgba(78,137,206,.22),transparent 70%)
+;pointer-events:none}
+  css\base\base.css:16:.content{position:rel
+ative;z-index:2}.eyebrow{margin:0 0 13px;col
+or:var(--champ);font-size:10px;font-weight:7
+00;letter-spacing:.34em;text-transform:upper
+case}.hero-title{margin:0;font-family:'Cormo
+rant Garamond',serif;font-size:clamp(48px,13
+vw,76px);line-height:.86;font-weight:600;let
+ter-spacing:-.035em;color:var(--cream);text-
+shadow:0 8px 34px rgba(3,8,15,.48)}.hero-tit
+le em{display:block;color:var(--peach);font-
+style:italic}.subtitle{margin:18px auto 0;ma
+x-width:430px;color:var(--muted);font-size:1
+4px;line-height:1.75}.divider{width:110px;he
+ight:1px;margin:25px auto;background:linear-
+gradient(90deg,transparent,var(--peach),tran
+sparent)}
+  css\base\base.css:17:.profile{width:104px;
+height:104px;margin:28px auto 22px;border-ra
+dius:50%;padding:4px;background:linear-gradi
+ent(135deg,var(--champ),var(--rose2),var(--r
+ose));box-shadow:0 0 0 7px rgba(138,192,248,
+.14),0 18px 42px rgba(3,8,15,.45);transition
+:.25s var(--ease)}.profile:hover{transform:s
+cale(1.04)}.profile img{width:100%;height:10
+0%;border-radius:50%;object-fit:cover;displa
+y:block;background:#163254;cursor:zoom-in}.c
+ountdown{display:grid;grid-template-columns:
+repeat(4,1fr);gap:8px;margin:24px 0}.time{pa
+dding:12px 5px;border:1px solid var(--line);
+border-top-color:var(--shine);border-radius:
+16px;background:rgba(25,58,97,.36);backdrop-
+filter:blur(14px);box-shadow:inset 0 1px 0 r
+gba(185,217,252,.20)}.time b{display:block;f
+ont-family:'Cormorant Garamond',serif;font-s
+ize:27px;color:var(--cream);line-height:1}.t
+ime span{font-size:8px;letter-spacing:.14em;
+text-transform:uppercase;color:var(--muted);
+font-weight:600}
+  css\base\base.css:18:.btn{border:0;border-
+radius:999px;padding:13px 19px;cursor:pointe
+r;transition:.25s var(--ease);font-weight:70
+0;display:inline-flex;align-items:center;jus
+tify-content:center;gap:8px;font-size:12.5px
+}.btn-primary{color:var(--cream);background:
+linear-gradient(135deg,#2F68A8 0%,#173961 10
+0%);border:1px solid rgba(185,217,252,.34);b
+ox-shadow:0 12px 28px rgba(23,57,97,.38),ins
+et 0 1px 0 rgba(185,217,252,.36)}.btn-second
+ary{color:var(--cream);background:rgba(25,58
+,97,.38);border:1px solid var(--line);backdr
+op-filter:blur(14px);box-shadow:inset 0 1px 
+0 rgba(185,217,252,.22)}.btn-danger{color:va
+r(--champ);background:rgba(10,23,41,.60);bor
+der:1px solid rgba(138,192,248,.28)}.btn:hov
+er{transform:translateY(-2px);filter:brightn
+ess(1.08)}.btn.is-locked{opacity:.88}.action
+s{display:flex;justify-content:center;gap:10
+px;flex-wrap:wrap}.section-title{text-align:
+center;margin:0;font-family:'Cormorant Garam
+ond',serif;font-size:43px;font-weight:600;co
+lor:var(--cream)}.section-kicker{text-align:
+center;color:var(--champ);font-size:10px;fon
+t-weight:700;letter-spacing:.3em;text-transf
+orm:uppercase;margin-bottom:9px}.section-cop
+y{text-align:center;color:var(--muted);line-
+height:1.75;font-size:13px;margin:12px auto 
+25px;max-width:430px}
+  css\base\base.css:19:
+  css\components\progress.css:2:   GLOBAL PR
+OGRESS BAR
+  css\components\progress.css:3:   =========
+============================ */
+  css\components\progress.css:4:
+> css\components\progress.css:5:.progress{
+  css\components\progress.css:6:  height:4px
+;
+  css\components\progress.css:7:  background
+:rgba(138,192,248,.18);
+  css\components\progress.css:8:  border-rad
+ius:9px;
+  css\components\progress.css:9:  overflow:h
+idden;
+  css\components\progress.css:10:  margin:0 
+0 18px;
+  css\components\progress.css:11:}
+  css\components\progress.css:12:
+  css\components\progress.css:13:/* POSISI P
+ROGRESS SETIAP ROOM */
+> css\components\progress.css:14:.app:has(.r
+oom-cover.active) .progress,
+> css\components\progress.css:15:.app:has(.r
+oom[data-room="1"].active) .progress,
+> css\components\progress.css:16:.app:has(.r
+oom[data-room="2"].active) .progress,
+> css\components\progress.css:17:.app:has(.r
+oom[data-room="3"].active) .progress,
+> css\components\progress.css:18:.app:has(.r
+oom[data-room="4"].active) .progress,
+> css\components\progress.css:19:.app:has(.r
+oom[data-room="5"].active) .progress,
+> css\components\progress.css:20:.app:has(.r
+oom[data-room="6"].active) .progress,
+> css\components\progress.css:21:.app:has(.r
+oom[data-room="7"].active) .progress{
+  css\components\progress.css:22:  margin-to
+p:0px;
+  css\components\progress.css:23:  margin-bo
+ttom:-30px;
+  css\components\progress.css:24:}
+  css\components\progress.css:25:
+  css\rooms\room-0-cover.css:3:   ==========
+=========================== */
+  css\rooms\room-0-cover.css:4:
+  css\rooms\room-0-cover.css:5:/* KUNCI HALA
+MAN SAAT ROOM 0 AKTIF */
+> css\rooms\room-0-cover.css:6:html:has(.roo
+m-cover.active),
+> css\rooms\room-0-cover.css:7:body:has(.roo
+m-cover.active){
+  css\rooms\room-0-cover.css:8:  width:100%;
+  css\rooms\room-0-cover.css:9:  height:100%
+;
+  css\rooms\room-0-cover.css:10:  overflow:h
+idden;
+  css\rooms\room-0-cover.css:11:}
+  css\rooms\room-0-cover.css:12:
+  css\rooms\room-0-cover.css:13:/* AREA APLI
+KASI */
+> css\rooms\room-0-cover.css:14:.app:has(.ro
+om-cover.active){
+  css\rooms\room-0-cover.css:15:  width:min(
+100%,620px);
+  css\rooms\room-0-cover.css:16:  height:100
+vh;
+  css\rooms\room-0-cover.css:17:  height:100
+svh;
+  css\rooms\room-0-cover.css:18:  min-height
+:0;
+  css\rooms\room-0-cover.css:19:  padding:6p
+x 16px 12px;
+  css\rooms\room-0-cover.css:23:}
+  css\rooms\room-0-cover.css:24:
+  css\rooms\room-0-cover.css:25:/* AREA MAIN
+ MENGISI SISA TINGGI LAYAR */
+> css\rooms\room-0-cover.css:26:.app:has(.ro
+om-cover.active) main{
+  css\rooms\room-0-cover.css:27:  flex:1 1 a
+uto;
+  css\rooms\room-0-cover.css:28:  min-height
+:0;
+  css\rooms\room-0-cover.css:29:  width:100%
+;
+  css\rooms\room-0-cover.css:30:  display:fl
+ex;
+  css\rooms\room-0-cover.css:31:  flex-direc
+tion:column;
+  css\rooms\room-0-cover.css:32:}
+  css\rooms\room-0-cover.css:33:/* RAPATKAN 
+AREA ATAS ROOM 0 */
+> css\rooms\room-0-cover.css:34:.app:has(.ro
+om-cover.active) .topbar{
+  css\rooms\room-0-cover.css:35:  top:0;
+  css\rooms\room-0-cover.css:36:  margin-bot
+tom:0;
+  css\rooms\room-0-cover.css:37:}
+  css\rooms\room-0-cover.css:38:
+  css\rooms\room-0-cover.css:39:/* POSISI CO
+VER */
+> css\rooms\room-0-cover.css:40:.room-cover.
+active{
+  css\rooms\room-0-cover.css:41:  display:fl
+ex;
+  css\rooms\room-0-cover.css:42:  flex:1 1 a
+uto;
+  css\rooms\room-0-cover.css:43:  width:100%
+;
+  css\rooms\room-0-cover.css:44:  min-height
+:0;
+  css\rooms\room-0-cover.css:45: padding:35p
+x 0 0;
+  css\rooms\room-0-cover.css:48:}
+  css\rooms\room-0-cover.css:49:
+  css\rooms\room-0-cover.css:50:/* KARTU COV
+ER */
+> css\rooms\room-0-cover.css:51:.room-cover 
+.card{
+  css\rooms\room-0-cover.css:52:  position:r
+elative;
+  css\rooms\room-0-cover.css:53:  flex:1 1 a
+uto;
+  css\rooms\room-0-cover.css:54:  width:100%
+;
+  css\rooms\room-0-cover.css:55:  height:100
+%;
+  css\rooms\room-0-cover.css:56:  min-height
+:0;
+  css\rooms\room-0-cover.css:65:}
+  css\rooms\room-0-cover.css:66:
+  css\rooms\room-0-cover.css:67:/* ISI COVER
+ */
+> css\rooms\room-0-cover.css:68:.room-cover 
+.content{
+  css\rooms\room-0-cover.css:69:  width:100%
+;
+  css\rooms\room-0-cover.css:70:  text-align
+:center;
+  css\rooms\room-0-cover.css:71:}
+  css\rooms\room-0-cover.css:72:
+> css\rooms\room-0-cover.css:73:.room-cover 
+.eyebrow{
+  css\rooms\room-0-cover.css:74:  font-size:
+20px;
+  css\rooms\room-0-cover.css:75:  margin-bot
+tom:clamp(8px, 1.5vh, 13px);
+  css\rooms\room-0-cover.css:76:  transform:
+translateY(-20px);
+  css\rooms\room-0-cover.css:77:  border-bot
+tom:1px solid var(--shine);
+  css\rooms\room-0-cover.css:78:}
+  css\rooms\room-0-cover.css:79:
+> css\rooms\room-0-cover.css:80:.room-cover 
+.profile{
+  css\rooms\room-0-cover.css:81:  width:clam
+p(60px, 11vh, 104px);
+  css\rooms\room-0-cover.css:82:  height:cla
+mp(60px, 11vh, 104px);
+  css\rooms\room-0-cover.css:83:  margin:cla
+mp(8px, 2vh, 22px) auto;
+  css\rooms\room-0-cover.css:84:}
+  css\rooms\room-0-cover.css:85:
+> css\rooms\room-0-cover.css:86:.room-cover 
+.hero-title{
+  css\rooms\room-0-cover.css:87:  font-size:
+clamp(40px, 10vw, 76px);
+  css\rooms\room-0-cover.css:88:  line-heigh
+t:.9;
+  css\rooms\room-0-cover.css:89:}
+  css\rooms\room-0-cover.css:90:
+> css\rooms\room-0-cover.css:91:.room-cover 
+.divider{
+  css\rooms\room-0-cover.css:92:  margin:cla
+mp(10px, 2vh, 22px) auto;
+  css\rooms\room-0-cover.css:93:}
+  css\rooms\room-0-cover.css:94:
+> css\rooms\room-0-cover.css:95:.room-cover 
+.subtitle{
+  css\rooms\room-0-cover.css:96:  margin-top
+:0;
+  css\rooms\room-0-cover.css:97:  font-size:
+clamp(12px, 2.5vw, 14px);
+  css\rooms\room-0-cover.css:98:  line-heigh
+t:1.6;
+  css\rooms\room-0-cover.css:99:}
+  css\rooms\room-0-cover.css:100:
+> css\rooms\room-0-cover.css:101:.room-cover
+ .countdown{
+  css\rooms\room-0-cover.css:102:  margin:cl
+amp(10px, 2vh, 20px) 0;
+  css\rooms\room-0-cover.css:103:  gap:8px;
+  css\rooms\room-0-cover.css:104:}
+  css\rooms\room-0-cover.css:105:
+> css\rooms\room-0-cover.css:106:.room-cover
+ .time{
+  css\rooms\room-0-cover.css:107:  padding:c
+lamp(8px, 1.5vh, 12px) 5px;
+  css\rooms\room-0-cover.css:108:}
+  css\rooms\room-0-cover.css:109:
+> css\rooms\room-0-cover.css:110:.room-cover
+ .time b{
+  css\rooms\room-0-cover.css:111:  font-size
+:clamp(21px, 4vw, 27px);
+  css\rooms\room-0-cover.css:112:}
+  css\rooms\room-0-cover.css:113:
+  css\rooms\room-0-cover.css:114:/* HP KECIL
+ */
+  css\rooms\room-0-cover.css:115:@media(max-
+width:380px){
+> css\rooms\room-0-cover.css:116:  .room-cov
+er .card{
+  css\rooms\room-0-cover.css:117:    padding
+:14px 12px;
+  css\rooms\room-0-cover.css:118:  }
+  css\rooms\room-0-cover.css:119:
+> css\rooms\room-0-cover.css:120:  .room-cov
+er .hero-title{
+  css\rooms\room-0-cover.css:121:    font-si
+ze:40px;
+  css\rooms\room-0-cover.css:122:  }
+  css\rooms\room-0-cover.css:123:
+> css\rooms\room-0-cover.css:124:  .room-cov
+er .countdown{
+  css\rooms\room-0-cover.css:125:    gap:5px
+;
+  css\rooms\room-0-cover.css:126:  }
+  css\rooms\room-0-cover.css:127:}
+  css\rooms\room-0-cover.css:128:
+  css\rooms\room-0-cover.css:129:/* LAYAR PE
+NDEK */
+  css\rooms\room-0-cover.css:130:@media(max-
+height:650px){
+> css\rooms\room-0-cover.css:131:  .room-cov
+er .card{
+  css\rooms\room-0-cover.css:132:    padding
+:10px 18px;
+  css\rooms\room-0-cover.css:133:  }
+  css\rooms\room-0-cover.css:134:
+> css\rooms\room-0-cover.css:135:  .room-cov
+er .profile{
+  css\rooms\room-0-cover.css:136:    width:5
+4px;
+  css\rooms\room-0-cover.css:137:    height:
+54px;
+  css\rooms\room-0-cover.css:138:    margin:
+6px auto;
+  css\rooms\room-0-cover.css:139:  }
+  css\rooms\room-0-cover.css:140:
+> css\rooms\room-0-cover.css:141:  .room-cov
+er .divider{
+  css\rooms\room-0-cover.css:142:    margin:
+8px auto;
+  css\rooms\room-0-cover.css:143:  }
+  css\rooms\room-0-cover.css:144:
+> css\rooms\room-0-cover.css:145:  .room-cov
+er .countdown{
+  css\rooms\room-0-cover.css:146:    margin:
+8px 0;
+  css\rooms\room-0-cover.css:147:  }
+  css\rooms\room-0-cover.css:148:}
+  css\rooms\room-0-cover.css:149:
+  css\rooms\room-0-cover.css:150:/* HP LANDS
+CAPE */
+  css\rooms\room-0-cover.css:151:@media(max-
+height:500px) and (orientation:landscape){
+> css\rooms\room-0-cover.css:152:  .room-cov
+er .hero-title{
+  css\rooms\room-0-cover.css:153:    font-si
+ze:36px;
+  css\rooms\room-0-cover.css:154:  }
+  css\rooms\room-0-cover.css:155:
+> css\rooms\room-0-cover.css:156:  .room-cov
+er .profile{
+  css\rooms\room-0-cover.css:157:    width:4
+4px;
+  css\rooms\room-0-cover.css:158:    height:
+44px;
+  css\rooms\room-0-cover.css:159:    margin:
+4px auto;
+  css\rooms\room-0-cover.css:160:  }
+  css\rooms\room-0-cover.css:161:
+> css\rooms\room-0-cover.css:162:  .room-cov
+er .card{
+  css\rooms\room-0-cover.css:163:    padding
+:8px 16px;
+  css\rooms\room-0-cover.css:164:  }
+  css\rooms\room-0-cover.css:165:}
+  css\rooms\room-0-cover.css:166:
+  css\rooms\room-0-cover.css:167:
+  css\rooms\room-1-wish.css:36:  flex-direct
+ion:column;
+  css\rooms\room-1-wish.css:37:}
+  css\rooms\room-1-wish.css:38:
+> css\rooms\room-1-wish.css:39:.app:has(.roo
+m[data-room="1"].active) .topbar{
+  css\rooms\room-1-wish.css:40:  top:0;
+  css\rooms\room-1-wish.css:41:  margin-bott
+om:0;
+  css\rooms\room-1-wish.css:42:}
+  css\rooms\room-1-wish.css:43:
+  css\rooms\room-1-wish.css:44:.room[data-ro
+om="1"].active{
+  css\rooms\room-2-camera.css:33:
+  css\rooms\room-2-camera.css:34:/* TOPBAR *
+/
+  css\rooms\room-2-camera.css:35:
+> css\rooms\room-2-camera.css:36:.app:has(.r
+oom[data-room="2"].active) .topbar{
+  css\rooms\room-2-camera.css:37:  top:0;
+  css\rooms\room-2-camera.css:38:  margin-bo
+ttom:0;
+  css\rooms\room-2-camera.css:39:}
+  css\rooms\room-2-camera.css:40:
+  css\rooms\room-2-camera.css:41:/* ROOM 2 *
+/
+  css\rooms\room-3-gallery.css:7:   ROOM 3 -
+ CARD MENGIKUTI KONTEN
+  css\rooms\room-3-gallery.css:8:   ========
+============================= */
+  css\rooms\room-3-gallery.css:9:
+> css\rooms\room-3-gallery.css:10:.room[data
+-room="3"]{
+  css\rooms\room-3-gallery.css:11:  display:
+none;
+  css\rooms\room-3-gallery.css:12:  min-heig
+ht:0;
+  css\rooms\room-3-gallery.css:13:  height:a
+uto;
+  css\rooms\room-3-gallery.css:14:  align-it
+ems:flex-start;
+  css\rooms\room-3-gallery.css:15:  justify-
+content:flex-start;
+  css\rooms\room-3-gallery.css:17:  overflow
+:visible;
+  css\rooms\room-3-gallery.css:18:}
+  css\rooms\room-3-gallery.css:19:
+> css\rooms\room-3-gallery.css:20:.room[data
+-room="3"].active{
+  css\rooms\room-3-gallery.css:21:  display:
+flex;
+  css\rooms\room-3-gallery.css:22:}
+  css\rooms\room-3-gallery.css:23:
+> css\rooms\room-3-gallery.css:24:.room[data
+-room="3"] .card{
+  css\rooms\room-3-gallery.css:25:  position
+:relative;
+  css\rooms\room-3-gallery.css:26:  width:10
+0%;
+  css\rooms\room-3-gallery.css:27:  height:a
+uto;
+  css\rooms\room-3-gallery.css:28:  min-heig
+ht:0;
+  css\rooms\room-3-gallery.css:29:  max-heig
+ht:none;
+  css\rooms\room-3-gallery.css:30:  overflow
+:visible;
+  css\rooms\room-3-gallery.css:31:}
+  css\rooms\room-3-gallery.css:32:
+> css\rooms\room-3-gallery.css:33:.room[data
+-room="3"] .content{
+  css\rooms\room-3-gallery.css:34:  position
+:relative;
+  css\rooms\room-3-gallery.css:35:  height:a
+uto;
+  css\rooms\room-3-gallery.css:36:  min-heig
+ht:0;
+  css\rooms\room-3-gallery.css:37:  overflow
+:visible;
+  css\rooms\room-3-gallery.css:38:}
+  css\rooms\room-3-gallery.css:39:
+> css\rooms\room-3-gallery.css:40:.room[data
+-room="3"] #gallery{
+  css\rooms\room-3-gallery.css:41:  display:
+grid;
+  css\rooms\room-3-gallery.css:42:  grid-tem
+plate-columns:repeat(2,minmax(0,1fr));
+  css\rooms\room-3-gallery.css:43:  gap:10px
+;
+  css\rooms\room-3-gallery.css:44:  width:10
+0%;
+  css\rooms\room-3-gallery.css:45:  height:a
+uto;
+  css\rooms\room-3-gallery.css:47:  overflow
+:visible;
+  css\rooms\room-3-gallery.css:48:}
+  css\rooms\room-3-gallery.css:49:/* ROOM 3 
+- CARD DAN SCROLL */
+> css\rooms\room-3-gallery.css:50:.room[data
+-room="3"].active{
+  css\rooms\room-3-gallery.css:51:  display:
+flex;
+  css\rooms\room-3-gallery.css:52:  align-it
+ems:flex-start;
+  css\rooms\room-3-gallery.css:53:  justify-
+content:flex-start;
+  css\rooms\room-3-gallery.css:54:  height:a
+uto;
+  css\rooms\room-3-gallery.css:55:  min-heig
+ht:calc(100vh - 70px);
+  css\rooms\room-3-gallery.css:57:  padding:
+18px 0;
+  css\rooms\room-3-gallery.css:58:}
+  css\rooms\room-3-gallery.css:59:
+> css\rooms\room-3-gallery.css:60:.room[data
+-room="3"] .card{
+  css\rooms\room-3-gallery.css:61:   transfo
+rm: translateY(-0%);
+  css\rooms\room-3-gallery.css:62:  height:a
+uto;
+  css\rooms\room-3-gallery.css:63:  min-heig
+ht:0;
+  css\rooms\room-3-gallery.css:64:  max-heig
+ht:none;
+  css\rooms\room-3-gallery.css:65:  overflow
+:visible;
+  css\rooms\room-3-gallery.css:66:}
+  css\rooms\room-3-gallery.css:67:
+> css\rooms\room-3-gallery.css:68:.room[data
+-room="3"] .content{
+  css\rooms\room-3-gallery.css:69:  height:a
+uto;
+  css\rooms\room-3-gallery.css:70:  min-heig
+ht:0;
+  css\rooms\room-3-gallery.css:71:  overflow
+:visible;
+  css\rooms\room-3-gallery.css:72:}
+  css\rooms\room-3-gallery.css:73:
+  css\rooms\room-3-gallery.css:198:
+  css\rooms\room-3-gallery.css:199:@media(ma
+x-width:480px){
+  css\rooms\room-3-gallery.css:200:
+> css\rooms\room-3-gallery.css:201:  .room[d
+ata-room="3"]{
+  css\rooms\room-3-gallery.css:202:    heigh
+t:calc(100dvh - 110px);
+  css\rooms\room-3-gallery.css:203:    min-h
+eight:0;
+  css\rooms\room-3-gallery.css:204:    align
+-items:center;
+  css\rooms\room-3-gallery.css:205:    justi
+fy-content:center;
+  css\rooms\room-3-gallery.css:206:    paddi
+ng:0;
+  css\rooms\room-3-gallery.css:207:  }
+  css\rooms\room-3-gallery.css:208:
+> css\rooms\room-3-gallery.css:209:  .room[d
+ata-room="3"] .card{
+  css\rooms\room-3-gallery.css:210:    heigh
+t:100%;
+  css\rooms\room-3-gallery.css:211:    max-h
+eight:100%;
+  css\rooms\room-3-gallery.css:212:    displ
+ay:flex;
+  css\rooms\room-3-gallery.css:213:    flex-
+direction:column;
+  css\rooms\room-3-gallery.css:214:    overf
+low:hidden;
+  css\rooms\room-3-gallery.css:215:  }
+  css\rooms\room-3-gallery.css:216:
+> css\rooms\room-3-gallery.css:217:  .room[d
+ata-room="3"] .content{
+  css\rooms\room-3-gallery.css:218:    min-h
+eight:0;
+  css\rooms\room-3-gallery.css:219:    displ
+ay:flex;
+  css\rooms\room-3-gallery.css:220:    flex-
+direction:column;
+  css\rooms\room-3-gallery.css:221:    flex:
+1;
+  css\rooms\room-3-gallery.css:222:    overf
+low:hidden;
+  css\rooms\room-3-gallery.css:223:  }
+  css\rooms\room-3-gallery.css:224:
+> css\rooms\room-3-gallery.css:225:  .room[d
+ata-room="3"] #gallery{
+  css\rooms\room-3-gallery.css:226:    min-h
+eight:0;
+  css\rooms\room-3-gallery.css:227:    flex:
+1;
+  css\rooms\room-3-gallery.css:228:    overf
+low-y:auto;
+  css\rooms\room-3-gallery.css:229:    overs
+croll-behavior:contain;
+  css\rooms\room-3-gallery.css:230:    paddi
+ng-bottom:8px;
+  css\rooms\room-3-gallery.css:237:   ROOM 3
+ - NATURAL PAGE SCROLL
+  css\rooms\room-3-gallery.css:238:   ======
+=============================== */
+  css\rooms\room-3-gallery.css:239:
+> css\rooms\room-3-gallery.css:240:.room[dat
+a-room="3"]{
+  css\rooms\room-3-gallery.css:241:  min-hei
+ght:0;
+  css\rooms\room-3-gallery.css:242:  height:
+auto;
+  css\rooms\room-3-gallery.css:243:  padding
+:18px 0;
+  css\rooms\room-3-gallery.css:244:  align-i
+tems:flex-start;
+  css\rooms\room-3-gallery.css:245:  justify
+-content:flex-start;
+  css\rooms\room-3-gallery.css:246:  overflo
+w:visible;
+  css\rooms\room-3-gallery.css:247:}
+  css\rooms\room-3-gallery.css:248:
+> css\rooms\room-3-gallery.css:249:.room[dat
+a-room="3"].active{
+  css\rooms\room-3-gallery.css:250:  display
+:flex;
+  css\rooms\room-3-gallery.css:251:}
+  css\rooms\room-3-gallery.css:252:
+> css\rooms\room-3-gallery.css:253:.room[dat
+a-room="3"] .card{
+  css\rooms\room-3-gallery.css:254:  width:1
+00%;
+  css\rooms\room-3-gallery.css:255:  height:
+auto;
+  css\rooms\room-3-gallery.css:256:  min-hei
+ght:0;
+  css\rooms\room-3-gallery.css:257:  max-hei
+ght:none;
+  css\rooms\room-3-gallery.css:258:  flex:no
+ne;
+  css\rooms\room-3-gallery.css:259:  overflo
+w:visible;
+  css\rooms\room-3-gallery.css:260:}
+  css\rooms\room-3-gallery.css:261:
+> css\rooms\room-3-gallery.css:262:.room[dat
+a-room="3"] .content{
+  css\rooms\room-3-gallery.css:263:  width:1
+00%;
+  css\rooms\room-3-gallery.css:264:  height:
+auto;
+  css\rooms\room-3-gallery.css:265:  min-hei
+ght:0;
+  css\rooms\room-3-gallery.css:266:  overflo
+w:visible;
+  css\rooms\room-3-gallery.css:267:}
+  css\rooms\room-3-gallery.css:268:
+> css\rooms\room-3-gallery.css:269:.room[dat
+a-room="3"] #gallery{
+  css\rooms\room-3-gallery.css:270:  display
+:grid;
+  css\rooms\room-3-gallery.css:271:  grid-te
+mplate-columns:repeat(2,minmax(0,1fr));
+  css\rooms\room-3-gallery.css:272:  gap:10p
+x;
+  css\rooms\room-3-gallery.css:273:  width:1
+00%;
+  css\rooms\room-3-gallery.css:274:  height:
+auto;
+  css\rooms\room-3-gallery.css:276:  overflo
+w:visible;
+  css\rooms\room-3-gallery.css:277:}
+  css\rooms\room-3-gallery.css:278:/* ROOM 3
+ - FIX HORIZONTAL SCROLL */
+> css\rooms\room-3-gallery.css:279:.room[dat
+a-room="3"]{
+  css\rooms\room-3-gallery.css:280:  width:1
+00%;
+  css\rooms\room-3-gallery.css:281:  max-wid
+th:100%;
+  css\rooms\room-3-gallery.css:282:  box-siz
+ing:border-box;
+  css\rooms\room-3-gallery.css:283:  overflo
+w-x:hidden;
+  css\rooms\room-3-gallery.css:284:  overflo
+w-y:visible;
+  css\rooms\room-3-gallery.css:285:}
+  css\rooms\room-3-gallery.css:286:
+> css\rooms\room-3-gallery.css:287:.room[dat
+a-room="3"] .card{
+  css\rooms\room-3-gallery.css:288:  width:1
+00%;
+  css\rooms\room-3-gallery.css:289:  max-wid
+th:100%;
+  css\rooms\room-3-gallery.css:290:  min-wid
+th:0;
+  css\rooms\room-3-gallery.css:291:  box-siz
+ing:border-box;
+  css\rooms\room-3-gallery.css:292:}
+  css\rooms\room-3-gallery.css:293:
+> css\rooms\room-3-gallery.css:294:.room[dat
+a-room="3"] .content,
+> css\rooms\room-3-gallery.css:295:.room[dat
+a-room="3"] #gallery{
+  css\rooms\room-3-gallery.css:296:  width:1
+00%;
+  css\rooms\room-3-gallery.css:297:  max-wid
+th:100%;
+  css\rooms\room-3-gallery.css:298:  min-wid
+th:0;
+  css\rooms\room-3-gallery.css:299:  box-siz
+ing:border-box;
+  css\rooms\room-3-gallery.css:300:}
+  css\rooms\room-3-gallery.css:301:
+> css\rooms\room-3-gallery.css:302:.room[dat
+a-room="3"] .portrait-memory{
+  css\rooms\room-3-gallery.css:303:  min-wid
+th:0;
+  css\rooms\room-3-gallery.css:304:  max-wid
+th:100%;
+  css\rooms\room-3-gallery.css:305:}
+  css\rooms\room-3-gallery.css:306:/* ROOM 3
+ - LEBAR CARD SAMA DENGAN ROOM 4 */
+> css\rooms\room-3-gallery.css:307:.room[dat
+a-room="3"]{
+  css\rooms\room-3-gallery.css:308:  width:1
+00%;
+  css\rooms\room-3-gallery.css:309:  box-siz
+ing:border-box;
+  css\rooms\room-3-gallery.css:310:  overflo
+w-x:hidden;
+  css\rooms\room-3-gallery.css:311:}
+  css\rooms\room-3-gallery.css:312:
+> css\rooms\room-3-gallery.css:313:.room[dat
+a-room="3"] .card{
+  css\rooms\room-3-gallery.css:314:  width:1
+00%;
+  css\rooms\room-3-gallery.css:315:  max-wid
+th:100%;
+  css\rooms\room-3-gallery.css:316:  box-siz
+ing:border-box;
+  css\rooms\room-3-gallery.css:317:}
+  css\rooms\room-3-gallery.css:318:
+> css\rooms\room-3-gallery.css:319:.room[dat
+a-room="3"] .portrait-grid{
+  css\rooms\room-3-gallery.css:320:  grid-te
+mplate-columns:repeat(2,minmax(0,1fr));
+  css\rooms\room-3-gallery.css:321:  width:1
+00%;
+  css\rooms\room-3-gallery.css:322:  min-wid
+th:0;
+  css\rooms\room-3-gallery.css:323:}
+  css\rooms\room-3-gallery.css:324:
+> css\rooms\room-3-gallery.css:325:.room[dat
+a-room="3"] .portrait-memory{
+  css\rooms\room-3-gallery.css:326:  min-wid
+th:0;
+  css\rooms\room-3-gallery.css:327:  width:1
+00%;
+  css\rooms\room-3-gallery.css:328:}
+  css\rooms\room-3-gallery.css:329:
+  css\rooms\room-3-gallery.css:330:/* ROOM 3
+ - KUNCI LEBAR CARD */
+> css\rooms\room-3-gallery.css:331:.room[dat
+a-room="3"]{
+  css\rooms\room-3-gallery.css:332:  width:1
+00%;
+  css\rooms\room-3-gallery.css:333:  max-wid
+th:100%;
+  css\rooms\room-3-gallery.css:334:  min-wid
+th:0;
+  css\rooms\room-3-gallery.css:335:  box-siz
+ing:border-box;
+  css\rooms\room-3-gallery.css:336:  overflo
+w-x:hidden;
+  css\rooms\room-3-gallery.css:337:}
+  css\rooms\room-3-gallery.css:338:
+> css\rooms\room-3-gallery.css:339:.room[dat
+a-room="3"] .card{
+  css\rooms\room-3-gallery.css:340:  width:1
+00%;
+  css\rooms\room-3-gallery.css:341:  max-wid
+th:100%;
+  css\rooms\room-3-gallery.css:342:  min-wid
+th:0;
+  css\rooms\room-3-gallery.css:343:  box-siz
+ing:border-box;
+  css\rooms\room-3-gallery.css:344:  overflo
+w:hidden;
+  css\rooms\room-3-gallery.css:345:}
+  css\rooms\room-3-gallery.css:346:
+> css\rooms\room-3-gallery.css:347:.room[dat
+a-room="3"] .content,
+> css\rooms\room-3-gallery.css:348:.room[dat
+a-room="3"] #gallery,
+> css\rooms\room-3-gallery.css:349:.room[dat
+a-room="3"] .portrait-grid,
+> css\rooms\room-3-gallery.css:350:.room[dat
+a-room="3"] .portrait-memory{
+  css\rooms\room-3-gallery.css:351:  max-wid
+th:100%;
+  css\rooms\room-3-gallery.css:352:  min-wid
+th:0;
+  css\rooms\room-3-gallery.css:353:  box-siz
+ing:border-box;
+  css\rooms\room-3-gallery.css:354:  
+  css\rooms\room-3-gallery.css:355:}
+  css\style.css:11: radial-gradient(circle a
+t 50% 88%,rgba(22,50,84,.42),transparent 42%
+),
+  css\style.css:12: linear-gradient(150deg,#
+060E18 0%,#122A48 52%,#091627 100%);color:va
+r(--cream);font-family:'DM Sans',sans-serif;
+overflow-x:hidden}
+  css\style.css:13:body:before{content:"";po
+sition:fixed;inset:0;pointer-events:none;z-i
+ndex:-1;background:linear-gradient(120deg,tr
+ansparent 0 44%,rgba(138,192,248,.06) 50%,tr
+ansparent 56%)}
+> css\style.css:14:button{font:inherit}butto
+n,a{touch-action:manipulation;text-decoratio
+n:none}.app{width:min(100%,620px);margin:aut
+o;padding:22px 16px 70px}.topbar{position:re
+lative!important;top:20px!important;z-index:
+20;display:flex;justify-content:flex-end;mar
+gin-bottom:18px}.music{width:44px;height:44p
+x;border:1px solid var(--line);border-top-co
+lor:var(--shine);border-radius:50%;backgroun
+d:rgba(14,32,56,.56);color:var(--champ);back
+drop-filter:blur(20px);box-shadow:0 12px 30p
+x rgba(3,8,15,.48),inset 0 1px 0 var(--shine
+);cursor:pointer;font-weight:700;transition:
+.25s var(--ease);position:fixed;right:20px;b
+ottom:85px;z-index:999}.music:hover{transfor
+m:translateY(-2px);background:rgba(25,58,97,
+.68)}.music.playing{border-color:var(--peach
+);box-shadow:0 0 0 4px rgba(138,192,248,.16)
+,0 12px 30px rgba(3,8,15,.48)}.room{display:
+none;min-height:calc(100vh - 70px);align-ite
+ms:center;justify-content:center;padding:18p
+x 0}.room.active{display:flex;animation:room
+In .7s var(--ease)}
+  css\style.css:15:.card{position:relative;w
+idth:100%;padding:38px 26px;border:1px solid
+ var(--line);border-top-color:var(--shine);b
+order-left-color:rgba(185,217,252,.34);borde
+r-radius:var(--radius);background:linear-gra
+dient(145deg,rgba(28,64,106,.46),rgba(8,19,3
+3,.64) 55%,rgba(16,38,66,.50));box-shadow:va
+r(--shadow),inset 0 1px 0 var(--shine);overf
+low:hidden;backdrop-filter:blur(24px) satura
+te(135%)}.card:before{content:"";position:ab
+solute;width:260px;height:260px;right:-130px
+;top:-140px;border-radius:50%;background:rad
+ial-gradient(circle,rgba(138,192,248,.22),tr
+ansparent 70%);pointer-events:none}.card:aft
+er{content:"";position:absolute;width:240px;
+height:240px;left:-130px;bottom:-130px;borde
+r-radius:50%;background:radial-gradient(circ
+le,rgba(78,137,206,.22),transparent 70%);poi
+nter-events:none}
+  css\style.css:16:.content{position:relativ
+e;z-index:2}.eyebrow{margin:0 0 13px;color:v
+ar(--champ);font-size:10px;font-weight:700;l
+etter-spacing:.34em;text-transform:uppercase
+}.hero-title{margin:0;font-family:'Cormorant
+ Garamond',serif;font-size:clamp(48px,13vw,7
+6px);line-height:.86;font-weight:600;letter-
+spacing:-.035em;color:var(--cream);text-shad
+ow:0 8px 34px rgba(3,8,15,.48)}.hero-title e
+m{display:block;color:var(--peach);font-styl
+e:italic}.subtitle{margin:18px auto 0;max-wi
+dth:430px;color:var(--muted);font-size:14px;
+line-height:1.75}.divider{width:110px;height
+:1px;margin:25px auto;background:linear-grad
+ient(90deg,transparent,var(--peach),transpar
+ent)}
+  css\style.css:17:.profile{width:104px;heig
+ht:104px;margin:28px auto 22px;border-radius
+:50%;padding:4px;background:linear-gradient(
+135deg,var(--champ),var(--rose2),var(--rose)
+);box-shadow:0 0 0 7px rgba(138,192,248,.14)
+,0 18px 42px rgba(3,8,15,.45);transition:.25
+s var(--ease)}.profile:hover{transform:scale
+(1.04)}.profile img{width:100%;height:100%;b
+order-radius:50%;object-fit:cover;display:bl
+ock;background:#163254;cursor:zoom-in}.count
+down{display:grid;grid-template-columns:repe
+at(4,1fr);gap:8px;margin:24px 0}.time{paddin
+g:12px 5px;border:1px solid var(--line);bord
+er-top-color:var(--shine);border-radius:16px
+;background:rgba(25,58,97,.36);backdrop-filt
+er:blur(14px);box-shadow:inset 0 1px 0 rgba(
+185,217,252,.20)}.time b{display:block;font-
+family:'Cormorant Garamond',serif;font-size:
+27px;color:var(--cream);line-height:1}.time 
+span{font-size:8px;letter-spacing:.14em;text
+-transform:uppercase;color:var(--muted);font
+-weight:600}
+  css\style.css:18:.btn{border:0;border-radi
+us:999px;padding:13px 19px;cursor:pointer;tr
+ansition:.25s var(--ease);font-weight:700;di
+splay:inline-flex;align-items:center;justify
+-content:center;gap:8px;font-size:12.5px}.bt
+n-primary{color:var(--cream);background:line
+ar-gradient(135deg,#2F68A8 0%,#173961 100%);
+border:1px solid rgba(185,217,252,.34);box-s
+hadow:0 12px 28px rgba(23,57,97,.38),inset 0
+ 1px 0 rgba(185,217,252,.36)}.btn-secondary{
+color:var(--cream);background:rgba(25,58,97,
+.38);border:1px solid var(--line);backdrop-f
+ilter:blur(14px);box-shadow:inset 0 1px 0 rg
+ba(185,217,252,.22)}.btn-danger{color:var(--
+champ);background:rgba(10,23,41,.60);border:
+1px solid rgba(138,192,248,.28)}.btn:hover{t
+ransform:translateY(-2px);filter:brightness(
+1.08)}.btn.is-locked{opacity:.88}.actions{di
+splay:flex;justify-content:center;gap:10px;f
+lex-wrap:wrap}.section-title{text-align:cent
+er;margin:0;font-family:'Cormorant Garamond'
+,serif;font-size:43px;font-weight:600;color:
+var(--cream)}.section-kicker{text-align:cent
+er;color:var(--champ);font-size:10px;font-we
+ight:700;letter-spacing:.3em;text-transform:
+uppercase;margin-bottom:9px}.section-copy{te
+xt-align:center;color:var(--muted);line-heig
+ht:1.75;font-size:13px;margin:12px auto 25px
+;max-width:430px}
+  css\style.css:19:
+  css\style.css:114:   GLOBAL PROGRESS BAR
+  css\style.css:115:   =====================
+================ */
+  css\style.css:116:
+> css\style.css:117:.progress{
+  css\style.css:118:  height:4px;
+  css\style.css:119:  background:rgba(138,19
+2,248,.18);
+  css\style.css:120:  border-radius:9px;
+  css\style.css:121:  overflow:hidden;
+  css\style.css:122:  margin:0 0 18px;
+  css\style.css:123:}
+  css\style.css:124:
+  css\style.css:125:/* POSISI PROGRESS SETIA
+P ROOM */
+> css\style.css:126:.app:has(.room-cover.act
+ive) .progress,
+> css\style.css:127:.app:has(.room[data-room
+="1"].active) .progress,
+> css\style.css:128:.app:has(.room[data-room
+="2"].active) .progress,
+> css\style.css:129:.app:has(.room[data-room
+="3"].active) .progress,
+> css\style.css:130:.app:has(.room[data-room
+="4"].active) .progress,
+> css\style.css:131:.app:has(.room[data-room
+="5"].active) .progress,
+> css\style.css:132:.app:has(.room[data-room
+="6"].active) .progress{
+  css\style.css:133:  margin-top:0px;
+  css\style.css:134:  margin-bottom:-30px;
+  css\style.css:135:}
+  css\style.css:136:
+  css\style.css:137:
+  css\style.css:173:   ROOM 3 - CARD MENGIKU
+TI KONTEN
+  css\style.css:174:   =====================
+================ */
+  css\style.css:175:
+> css\style.css:176:.room[data-room="3"]{
+  css\style.css:177:  display:none;
+  css\style.css:178:  min-height:0;
+  css\style.css:179:  height:auto;
+  css\style.css:180:  align-items:flex-start
+;
+  css\style.css:181:  justify-content:flex-s
+tart;
+  css\style.css:183:  overflow:visible;
+  css\style.css:184:}
+  css\style.css:185:
+> css\style.css:186:.room[data-room="3"].act
+ive{
+  css\style.css:187:  display:flex;
+  css\style.css:188:}
+  css\style.css:189:
+> css\style.css:190:.room[data-room="3"] .ca
+rd{
+  css\style.css:191:  position:relative;
+  css\style.css:192:  width:100%;
+  css\style.css:193:  height:auto;
+  css\style.css:194:  min-height:0;
+  css\style.css:195:  max-height:none;
+  css\style.css:196:  overflow:visible;
+  css\style.css:197:}
+  css\style.css:198:
+> css\style.css:199:.room[data-room="3"] .co
+ntent{
+  css\style.css:200:  position:relative;
+  css\style.css:201:  height:auto;
+  css\style.css:202:  min-height:0;
+  css\style.css:203:  overflow:visible;
+  css\style.css:204:}
+  css\style.css:205:
+> css\style.css:206:.room[data-room="3"] #ga
+llery{
+  css\style.css:207:  display:grid;
+  css\style.css:208:  grid-template-columns:
+repeat(2,minmax(0,1fr));
+  css\style.css:209:  gap:10px;
+  css\style.css:210:  width:100%;
+  css\style.css:211:  height:auto;
+  css\style.css:213:  overflow:visible;
+  css\style.css:214:}
+  css\style.css:215:/* ROOM 3 - CARD DAN SCR
+OLL */
+> css\style.css:216:.room[data-room="3"].act
+ive{
+  css\style.css:217:  display:flex;
+  css\style.css:218:  align-items:flex-start
+;
+  css\style.css:219:  justify-content:flex-s
+tart;
+  css\style.css:220:  height:auto;
+  css\style.css:221:  min-height:calc(100vh 
+- 70px);
+  css\style.css:223:  padding:18px 0;
+  css\style.css:224:}
+  css\style.css:225:
+> css\style.css:226:.room[data-room="3"] .ca
+rd{
+  css\style.css:227:  height:auto;
+  css\style.css:228:  min-height:0;
+  css\style.css:229:  max-height:none;
+  css\style.css:230:  overflow:visible;
+  css\style.css:231:}
+  css\style.css:232:
+> css\style.css:233:.room[data-room="3"] .co
+ntent{
+  css\style.css:234:  height:auto;
+  css\style.css:235:  min-height:0;
+  css\style.css:236:  overflow:visible;
+  css\style.css:237:}
+  css\style.css:238:
+  css\style.css:740:   =====================
+================ */
+  css\style.css:741:
+  css\style.css:742:/* KUNCI HALAMAN SAAT RO
+OM 0 AKTIF */
+> css\style.css:743:html:has(.room-cover.act
+ive),
+> css\style.css:744:body:has(.room-cover.act
+ive){
+  css\style.css:745:  width:100%;
+  css\style.css:746:  height:100%;
+  css\style.css:747:  overflow:hidden;
+  css\style.css:748:}
+  css\style.css:749:
+  css\style.css:750:/* AREA APLIKASI */
+> css\style.css:751:.app:has(.room-cover.act
+ive){
+  css\style.css:752:  width:min(100%,620px);
+  css\style.css:753:  height:100vh;
+  css\style.css:754:  height:100svh;
+  css\style.css:755:  min-height:0;
+  css\style.css:756:  padding:6px 16px 12px;
+  css\style.css:760:}
+  css\style.css:761:
+  css\style.css:762:/* AREA MAIN MENGISI SIS
+A TINGGI LAYAR */
+> css\style.css:763:.app:has(.room-cover.act
+ive) main{
+  css\style.css:764:  flex:1 1 auto;
+  css\style.css:765:  min-height:0;
+  css\style.css:766:  width:100%;
+  css\style.css:767:  display:flex;
+  css\style.css:768:  flex-direction:column;
+  css\style.css:769:}
+  css\style.css:770:/* RAPATKAN AREA ATAS RO
+OM 0 */
+> css\style.css:771:.app:has(.room-cover.act
+ive) .topbar{
+  css\style.css:772:  top:0;
+  css\style.css:773:  margin-bottom:0;
+  css\style.css:774:}
+  css\style.css:775:
+  css\style.css:776:/* POSISI COVER */
+> css\style.css:777:.room-cover.active{
+  css\style.css:778:  display:flex;
+  css\style.css:779:  flex:1 1 auto;
+  css\style.css:780:  width:100%;
+  css\style.css:781:  min-height:0;
+  css\style.css:782: padding:35px 0 0;
+  css\style.css:785:}
+  css\style.css:786:
+  css\style.css:787:/* KARTU COVER */
+> css\style.css:788:.room-cover .card{
+  css\style.css:789:  position:relative;
+  css\style.css:790:  flex:1 1 auto;
+  css\style.css:791:  width:100%;
+  css\style.css:792:  height:100%;
+  css\style.css:793:  min-height:0;
+  css\style.css:802:}
+  css\style.css:803:
+  css\style.css:804:/* ISI COVER */
+> css\style.css:805:.room-cover .content{
+  css\style.css:806:  width:100%;
+  css\style.css:807:  text-align:center;
+  css\style.css:808:}
+  css\style.css:809:
+> css\style.css:810:.room-cover .eyebrow{
+  css\style.css:811:  font-size:20px;
+  css\style.css:812:  margin-bottom:clamp(8p
+x, 1.5vh, 13px);
+  css\style.css:813:  transform:translateY(-
+20px);
+  css\style.css:814:  border-bottom:1px soli
+d var(--shine);
+  css\style.css:815:}
+  css\style.css:816:
+> css\style.css:817:.room-cover .profile{
+  css\style.css:818:  width:clamp(60px, 11vh
+, 104px);
+  css\style.css:819:  height:clamp(60px, 11v
+h, 104px);
+  css\style.css:820:  margin:clamp(8px, 2vh,
+ 22px) auto;
+  css\style.css:821:}
+  css\style.css:822:
+> css\style.css:823:.room-cover .hero-title{
+  css\style.css:824:  font-size:clamp(40px, 
+10vw, 76px);
+  css\style.css:825:  line-height:.9;
+  css\style.css:826:}
+  css\style.css:827:
+> css\style.css:828:.room-cover .divider{
+  css\style.css:829:  margin:clamp(10px, 2vh
+, 22px) auto;
+  css\style.css:830:}
+  css\style.css:831:
+> css\style.css:832:.room-cover .subtitle{
+  css\style.css:833:  margin-top:0;
+  css\style.css:834:  font-size:clamp(12px, 
+2.5vw, 14px);
+  css\style.css:835:  line-height:1.6;
+  css\style.css:836:}
+  css\style.css:837:
+> css\style.css:838:.room-cover .countdown{
+  css\style.css:839:  margin:clamp(10px, 2vh
+, 20px) 0;
+  css\style.css:840:  gap:8px;
+  css\style.css:841:}
+  css\style.css:842:
+> css\style.css:843:.room-cover .time{
+  css\style.css:844:  padding:clamp(8px, 1.5
+vh, 12px) 5px;
+  css\style.css:845:}
+  css\style.css:846:
+> css\style.css:847:.room-cover .time b{
+  css\style.css:848:  font-size:clamp(21px, 
+4vw, 27px);
+  css\style.css:849:}
+  css\style.css:850:
+  css\style.css:851:/* HP KECIL */
+  css\style.css:852:@media(max-width:380px){
+> css\style.css:853:  .room-cover .card{
+  css\style.css:854:    padding:14px 12px;
+  css\style.css:855:  }
+  css\style.css:856:
+> css\style.css:857:  .room-cover .hero-titl
+e{
+  css\style.css:858:    font-size:40px;
+  css\style.css:859:  }
+  css\style.css:860:
+> css\style.css:861:  .room-cover .countdown
+{
+  css\style.css:862:    gap:5px;
+  css\style.css:863:  }
+  css\style.css:864:}
+  css\style.css:865:
+  css\style.css:866:/* LAYAR PENDEK */
+  css\style.css:867:@media(max-height:650px)
+{
+> css\style.css:868:  .room-cover .card{
+  css\style.css:869:    padding:10px 18px;
+  css\style.css:870:  }
+  css\style.css:871:
+> css\style.css:872:  .room-cover .profile{
+  css\style.css:873:    width:54px;
+  css\style.css:874:    height:54px;
+  css\style.css:875:    margin:6px auto;
+  css\style.css:876:  }
+  css\style.css:877:
+> css\style.css:878:  .room-cover .divider{
+  css\style.css:879:    margin:8px auto;
+  css\style.css:880:  }
+  css\style.css:881:
+> css\style.css:882:  .room-cover .countdown
+{
+  css\style.css:883:    margin:8px 0;
+  css\style.css:884:  }
+  css\style.css:885:}
+  css\style.css:886:
+  css\style.css:887:/* HP LANDSCAPE */
+  css\style.css:888:@media(max-height:500px)
+ and (orientation:landscape){
+> css\style.css:889:  .room-cover .hero-titl
+e{
+  css\style.css:890:    font-size:36px;
+  css\style.css:891:  }
+  css\style.css:892:
+> css\style.css:893:  .room-cover .profile{
+  css\style.css:894:    width:44px;
+  css\style.css:895:    height:44px;
+  css\style.css:896:    margin:4px auto;
+  css\style.css:897:  }
+  css\style.css:898:
+> css\style.css:899:  .room-cover .card{
+  css\style.css:900:    padding:8px 16px;
+  css\style.css:901:  }
+  css\style.css:902:}
+  css\style.css:903:
+  css\style.css:904:
+  css\style.css:940:  flex-direction:column;
+  css\style.css:941:}
+  css\style.css:942:
+> css\style.css:943:.app:has(.room[data-room
+="1"].active) .topbar{
+  css\style.css:944:  top:0;
+  css\style.css:945:  margin-bottom:0;
+  css\style.css:946:}
+  css\style.css:947:
+  css\style.css:948:.room[data-room="1"].act
+ive{
+  css\style.css:2070:
+  css\style.css:2071:@media(max-width:480px)
+{
+  css\style.css:2072:
+> css\style.css:2073:  .room[data-room="3"]{
+  css\style.css:2074:    height:calc(100dvh 
+- 110px);
+  css\style.css:2075:    min-height:0;
+  css\style.css:2076:    align-items:center;
+  css\style.css:2077:    justify-content:cen
+ter;
+  css\style.css:2078:    padding:0;
+  css\style.css:2079:  }
+  css\style.css:2080:
+> css\style.css:2081:  .room[data-room="3"] 
+.card{
+  css\style.css:2082:    height:100%;
+  css\style.css:2083:    max-height:100%;
+  css\style.css:2084:    display:flex;
+  css\style.css:2085:    flex-direction:colu
+mn;
+  css\style.css:2086:    overflow:hidden;
+  css\style.css:2087:  }
+  css\style.css:2088:
+> css\style.css:2089:  .room[data-room="3"] 
+.content{
+  css\style.css:2090:    min-height:0;
+  css\style.css:2091:    display:flex;
+  css\style.css:2092:    flex-direction:colu
+mn;
+  css\style.css:2093:    flex:1;
+  css\style.css:2094:    overflow:hidden;
+  css\style.css:2095:  }
+  css\style.css:2096:
+> css\style.css:2097:  .room[data-room="3"] 
+#gallery{
+  css\style.css:2098:    min-height:0;
+  css\style.css:2099:    flex:1;
+  css\style.css:2100:    overflow-y:auto;
+  css\style.css:2101:    overscroll-behavior
+:contain;
+  css\style.css:2102:    padding-bottom:8px;
+  css\style.css:2116:   ROOM 3 - NATURAL PAG
+E SCROLL
+  css\style.css:2117:   ====================
+================= */
+  css\style.css:2118:
+> css\style.css:2119:.room[data-room="3"]{
+  css\style.css:2120:  min-height:0;
+  css\style.css:2121:  height:auto;
+  css\style.css:2122:  padding:18px 0;
+  css\style.css:2123:  align-items:flex-star
+t;
+  css\style.css:2124:  justify-content:flex-
+start;
+  css\style.css:2125:  overflow:visible;
+  css\style.css:2126:}
+  css\style.css:2127:
+> css\style.css:2128:.room[data-room="3"].ac
+tive{
+  css\style.css:2129:  display:flex;
+  css\style.css:2130:}
+  css\style.css:2131:
+> css\style.css:2132:.room[data-room="3"] .c
+ard{
+  css\style.css:2133:  width:100%;
+  css\style.css:2134:  height:auto;
+  css\style.css:2135:  min-height:0;
+  css\style.css:2136:  max-height:none;
+  css\style.css:2137:  flex:none;
+  css\style.css:2138:  overflow:visible;
+  css\style.css:2139:}
+  css\style.css:2140:
+> css\style.css:2141:.room[data-room="3"] .c
+ontent{
+  css\style.css:2142:  width:100%;
+  css\style.css:2143:  height:auto;
+  css\style.css:2144:  min-height:0;
+  css\style.css:2145:  overflow:visible;
+  css\style.css:2146:}
+  css\style.css:2147:
+> css\style.css:2148:.room[data-room="3"] #g
+allery{
+  css\style.css:2149:  display:grid;
+  css\style.css:2150:  grid-template-columns
+:repeat(2,minmax(0,1fr));
+  css\style.css:2151:  gap:10px;
+  css\style.css:2152:  width:100%;
+  css\style.css:2153:  height:auto;
+  css\style.css:2155:  overflow:visible;
+  css\style.css:2156:}
+  css\style.css:2157:/* ROOM 3 - FIX HORIZON
+TAL SCROLL */
+> css\style.css:2158:.room[data-room="3"]{
+  css\style.css:2159:  width:100%;
+  css\style.css:2160:  max-width:100%;
+  css\style.css:2161:  box-sizing:border-box
+;
+  css\style.css:2162:  overflow-x:hidden;
+  css\style.css:2163:  overflow-y:visible;
+  css\style.css:2164:}
+  css\style.css:2165:
+> css\style.css:2166:.room[data-room="3"] .c
+ard{
+  css\style.css:2167:  width:100%;
+  css\style.css:2168:  max-width:100%;
+  css\style.css:2169:  min-width:0;
+  css\style.css:2170:  box-sizing:border-box
+;
+  css\style.css:2171:}
+  css\style.css:2172:
+> css\style.css:2173:.room[data-room="3"] .c
+ontent,
+> css\style.css:2174:.room[data-room="3"] #g
+allery{
+  css\style.css:2175:  width:100%;
+  css\style.css:2176:  max-width:100%;
+  css\style.css:2177:  min-width:0;
+  css\style.css:2178:  box-sizing:border-box
+;
+  css\style.css:2179:}
+  css\style.css:2180:
+> css\style.css:2181:.room[data-room="3"] .p
+ortrait-memory{
+  css\style.css:2182:  min-width:0;
+  css\style.css:2183:  max-width:100%;
+  css\style.css:2184:}
+  css\style.css:2185:/* ROOM 3 - LEBAR CARD 
+SAMA DENGAN ROOM 4 */
+> css\style.css:2186:.room[data-room="3"]{
+  css\style.css:2187:  width:100%;
+  css\style.css:2188:  box-sizing:border-box
+;
+  css\style.css:2189:  overflow-x:hidden;
+  css\style.css:2190:}
+  css\style.css:2191:
+> css\style.css:2192:.room[data-room="3"] .c
+ard{
+  css\style.css:2193:  width:100%;
+  css\style.css:2194:  max-width:100%;
+  css\style.css:2195:  box-sizing:border-box
+;
+  css\style.css:2196:}
+  css\style.css:2197:
+> css\style.css:2198:.room[data-room="3"] .p
+ortrait-grid{
+  css\style.css:2199:  grid-template-columns
+:repeat(2,minmax(0,1fr));
+  css\style.css:2200:  width:100%;
+  css\style.css:2201:  min-width:0;
+  css\style.css:2202:}
+  css\style.css:2203:
+> css\style.css:2204:.room[data-room="3"] .p
+ortrait-memory{
+  css\style.css:2205:  min-width:0;
+  css\style.css:2206:  width:100%;
+  css\style.css:2207:}
+  css\style.css:2208:
+  css\style.css:2209:/* ROOM 3 - KUNCI LEBAR
+ CARD */
+> css\style.css:2210:.room[data-room="3"]{
+  css\style.css:2211:  width:100%;
+  css\style.css:2212:  max-width:100%;
+  css\style.css:2213:  min-width:0;
+  css\style.css:2214:  box-sizing:border-box
+;
+  css\style.css:2215:  overflow-x:hidden;
+  css\style.css:2216:}
+  css\style.css:2217:
+> css\style.css:2218:.room[data-room="3"] .c
+ard{
+  css\style.css:2219:  width:100%;
+  css\style.css:2220:  max-width:100%;
+  css\style.css:2221:  min-width:0;
+  css\style.css:2222:  box-sizing:border-box
+;
+  css\style.css:2223:  overflow:hidden;
+  css\style.css:2224:}
+  css\style.css:2225:
+> css\style.css:2226:.room[data-room="3"] .c
+ontent,
+> css\style.css:2227:.room[data-room="3"] #g
+allery,
+> css\style.css:2228:.room[data-room="3"] .p
+ortrait-grid,
+> css\style.css:2229:.room[data-room="3"] .p
+ortrait-memory{
+  css\style.css:2230:  max-width:100%;
+  css\style.css:2231:  min-width:0;
+  css\style.css:2232:  box-sizing:border-box
+;
+  css\style.css:2233:}
+  css\style.css:2234:/* AREA APLIKASI */
+  css\style.css:2259:
+  css\style.css:2260:/* TOPBAR */
+  css\style.css:2261:
+> css\style.css:2262:.app:has(.room[data-roo
+m="2"].active) .topbar{
+  css\style.css:2263:  top:0;
+  css\style.css:2264:  margin-bottom:0;
+  css\style.css:2265:}
+  css\style.css:2266:
+  css\style.css:2267:/* ROOM 2 */
+  index.html:40:
+  index.html:41:    <main>
+  index.html:42:      <!-- ROOM 0: BIRTHDAY 
+GREETING -->
+> index.html:43:        <section class="room
+ room-cover active" data-room="0">
+  index.html:44:          <div class="card">
+  index.html:45:           <div class="conte
+nt" style="text-align: center;">
+  index.html:46:            <p class="eyebro
+w">A Little Surprise For You</p>
+  index.html:47:
+  index.html:48:            <div class="prof
+ile">
+  index.html:374:  
+  index.html:375:
+  index.html:376:<!-- ROOM 3: SAVED PORTRAIT
+ STORY -->
+> index.html:377:<section class="room" data-
+room="3">
+  index.html:378:  <div class="card">
+  index.html:379:    <div class="content">
+  index.html:380:
+  index.html:381:      <p class="section-kic
+ker">Saved Portrait Story</p>
+  index.html:382:
+  index.html:399:</section>
+  index.html:400:
+  index.html:401:      <!-- ROOM 4: OUR MEMO
+RIES -->
+> index.html:402:      <section class="room"
+ data-room="4">
+  index.html:403:        <div class="card">
+  index.html:404:          <div class="conte
+nt">
+  index.html:405:
+  index.html:406:            <p class="secti
+on-kicker">Our Memories</p>
+  index.html:407:
+
+

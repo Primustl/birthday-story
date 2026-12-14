@@ -565,7 +565,6 @@ document.querySelector('#waLink').addEventListener('click',()=>stopMusicAndReset
 const target=resolveCountdownTarget(COUNTDOWN_CONFIG);
 const PREVIEW_MODE=true;
 let countdownFinished=false;
-
 function tick(){
   const remaining=Math.max(0,target.getTime()-Date.now());
   countdownFinished=remaining<=0;

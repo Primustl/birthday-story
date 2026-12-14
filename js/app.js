@@ -563,7 +563,7 @@ document.querySelector('#restart').onclick=()=>stopMusicAndGoHome();
 document.querySelector('#waLink').addEventListener('click',()=>stopMusicAndReset());
 
 const target=resolveCountdownTarget(COUNTDOWN_CONFIG);
-const PREVIEW_MODE=true;
+const PREVIEW_MODE=false;
 let countdownFinished=false;
 function tick(){
   const remaining=Math.max(0,target.getTime()-Date.now());
